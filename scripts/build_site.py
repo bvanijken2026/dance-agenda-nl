@@ -32,7 +32,15 @@ GENRE_TXT = {
 }
 MONTHS = "januari februari maart april mei juni juli augustus september oktober november december".split()
 DAYS = "maandag dinsdag woensdag donderdag vrijdag zaterdag zondag".split()
-AGG = re.compile(r"djguide\.nl|technoairlines\.com|podiuminfo\.nl|festivalinfo\.nl|rts\.fm|trance-family\.com|partyflock\.nl")
+AGG = re.compile(r"djguide\.nl|technoairlines\.com|podiuminfo\.nl|festivalinfo\.nl|rts\.fm|trance-family\.com|partyflock\.nl|ra\.co/|residentadvisor")
+SOURCES = json.loads((ROOT / "data" / "sources.json").read_text())["bronnen"] if (ROOT / "data" / "sources.json").exists() else []
+VENUE_SITE = {}
+for _s in SOURCES:
+    if _s.get("url") and not re.search(r"thisiseindhoven|uitagenda|discover-utrecht|denhaag\.com", _s["url"]):
+        _p = urllib.parse.urlsplit(_s["url"])
+        VENUE_SITE[re.sub(r"[^a-z0-9]+", "-", _s["naam"].lower()).strip("-")] = f"{_p.scheme}://{_p.netloc}/"
+ICON_FILTER = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>'
+ICON_SEARCH = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 e_ = lambda s: html.escape(str(s or ""), quote=True)  # noqa: E731
 
 
@@ -55,18 +63,29 @@ def nice_date(e: dict) -> str:
     return s
 
 
+def ok(u: str | None) -> str | None:
+    return u if u and not AGG.search(u) else None
+
+
 def ticket_url(e: dict) -> str | None:
-    if e.get("tickets"):
-        return e["tickets"]
-    if e.get("url") and not AGG.search(e["url"]):
-        return e["url"]
-    return e.get("website")
+    return ok(e.get("tickets")) or (ok(e.get("url")) if e.get("url") != e.get("website") else None)
+
+
+def website_url(e: dict) -> str | None:
+    """Site van de organisator, anders van de club."""
+    return ok(e.get("website")) or ok(e.get("url")) or VENUE_SITE.get(slug(e.get("venue") or "")) or VENUE_SITE.get(slug(e.get("source") or ""))
+
+
+def ticketswap_url(e: dict) -> str:
+    return e.get("ticketswap") or "https://www.ticketswap.com/search?query=" + urllib.parse.quote(e["name"])
 
 
 # ------------------------------------------------------------------ layout
 
 def page(title: str, body: str, *, root: str, desc: str = "", path: str = "", head: str = "",
-         preset: dict | None = None, home: bool = False, app: bool = False) -> str:
+         preset: dict | None = None, home: bool = False, app: bool = False, active: str = "") -> str:
+    def cur(k: str) -> str:
+        return ' aria-current="page"' if k == active else ""
     form = CONFIG.get("formulier_url")
     nav_add = f'<a href="{e_(form)}" target="_blank" rel="noopener">Feest toevoegen</a>' if form else ""
     foot_add = (f'<p><a href="{e_(form)}" target="_blank" rel="noopener">Zet je feest gratis in de agenda</a></p>'
@@ -94,22 +113,20 @@ def page(title: str, body: str, *, root: str, desc: str = "", path: str = "", he
 <body data-root="{root}" data-preset='{e_(json.dumps(preset or {}))}' data-home="{1 if home else 0}">
 <header><div class="wrap"><nav aria-label="Hoofdmenu">
   <a class="logo" href="{root}"><span class="dots" aria-hidden="true"><i style="--c:var(--accent)"></i><i style="--c:var(--trance)"></i><i style="--c:var(--techno)"></i></span>Dance Agenda NL</a>
-  <div class="links">
-    <a href="{root}">Dit weekend</a>
-    <a href="{root}?wanneer=all">Agenda</a>
-    <a href="{root}?wanneer=all&amp;soort=fest">Festivals</a>
-    <a href="{root}steden/">Steden</a>
-    <a href="{root}clubs/">Clubs</a>
-    <a href="{root}genres/">Genres</a>
+  <div class="tabs">
+    <a href="{root}"{cur('agenda')}>Agenda</a>
+    <a href="{root}festivals/"{cur('festivals')}>Festivals</a>
+    <a href="{root}steden/"{cur('steden')}>Steden</a>
+    <a href="{root}clubs/"{cur('clubs')}>Clubs</a>
     {nav_add}
   </div>
-  <a class="btn" href="{root}?wanneer=all#agenda">Zoek een feest</a>
+  <form class="hsearch" role="search" action="{root}" method="get"><label>{ICON_SEARCH}<input id="q" name="q" type="search" placeholder="Zoeken" aria-label="Zoek feest, artiest of club"></label></form>
 </nav></div></header>
 {body}
 <footer id="over"><div class="wrap">
   <div class="fgrid">
     <div><h4>Dance Agenda NL</h4><p>Alle house, hard house, trance en techno feesten in Nederland op één plek, met directe links naar tickets.</p></div>
-    <div><h4>Ontdek</h4><p><a href="{root}steden/">Per stad</a></p><p><a href="{root}clubs/">Per club</a></p><p><a href="{root}genres/">Per genre</a></p></div>
+    <div><h4>Ontdek</h4><p><a href="{root}festivals/">Festivals</a></p><p><a href="{root}steden/">Per stad</a></p><p><a href="{root}clubs/">Per club</a></p><p><a href="{root}genres/">Per genre</a></p></div>
     {('<div><h4>Organisator?</h4>' + foot_add + foot_contact + '</div>') if (foot_add or foot_contact) else ''}
   </div>
   <p class="small" id="upd">Elke week bijgewerkt. Laatst bijgewerkt op {UPDATED}.</p>
@@ -140,8 +157,8 @@ def agenda_body(h1: str, intro: str, *, home: bool) -> str:
 </div></section>
 <section id="festivals"><div class="wrap">
   <div class="head"><div><h2>Festivals die eraan komen</h2><p class="sub">De grote dagen van het jaar, op datum.</p></div>
-  <a class="btn ghost" href="?wanneer=all&amp;soort=fest#agenda">Alle festivals →</a></div>
-  <div id="festList"></div>
+  <a class="btn ghost" href="festivals/">Alle festivals →</a></div>
+  <div class="fests" id="festList"></div>
 </div></section>
 <section class="soft" id="steden"><div class="wrap">
   <div class="head"><div><h2>Uitgaan per stad</h2><p class="sub">Kies je stad en zie direct wat er te doen is.</p></div><a class="btn ghost" href="steden/">Alle steden →</a></div>
@@ -160,18 +177,21 @@ def agenda_body(h1: str, intro: str, *, home: bool) -> str:
 
 <div class="bar" id="agenda-bar"><div class="wrap">
   <div class="row">
-    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Zoek feest, artiest, club of stad" aria-label="Zoeken"></label>
-    <select id="mwhen" class="mwhen" aria-label="Wanneer"></select>
-    <button class="mfilters" id="mfBtn" type="button" aria-expanded="false" aria-controls="agenda-bar">Filters</button>
-    <select id="place" aria-label="Stad of provincie"></select>
     <div class="seg" role="group" aria-label="Wanneer" id="when"></div>
+    <select id="mwhen" class="mwhen" aria-label="Wanneer"></select>
+    <button class="fbtn" id="mfBtn" type="button" aria-expanded="false" aria-controls="fpanel">{ICON_FILTER}<span>Filters</span></button>
+    <div class="active" id="activeF"></div>
   </div>
-  <div class="chips" id="genreChips"></div>
+  <div class="fpanel" id="fpanel" hidden>
+    <div class="fgroup"><span class="flabel">Stad of provincie</span><select id="place" aria-label="Stad of provincie"></select></div>
+    <div class="fgroup"><span class="flabel">Genre</span><div class="chips" id="genreChips"></div></div>
+    <div class="fgroup"><span class="flabel">Soort</span><div class="seg small" role="group" aria-label="Soort" id="typeSeg"></div></div>
+    <div class="fgroup fend"><button class="clear" type="button" data-reset>Wis filters</button><button class="btn" type="button" id="fDone">Toon feesten</button></div>
+  </div>
 </div></div>
 
 <section id="agenda"><div class="wrap">
-  <div class="head"><div><h2 id="resTitle">Dit weekend</h2><p class="sub" id="resSub"></p></div>
-    <select id="type" aria-label="Soort"><option value="">Clubnachten en festivals</option><option value="club">Alleen clubnachten</option><option value="fest">Alleen festivals</option></select></div>
+  <div class="head"><div><h2 id="resTitle">Dit weekend</h2><p class="sub" id="resSub"></p></div></div>
   <div id="list"><p class="empty">Agenda laden…</p></div>
   <div class="more"><button class="btn" id="moreBtn" type="button" hidden>Meer feesten laden</button></div>
 </div></section>
@@ -204,21 +224,25 @@ def event_page(e: dict, events: list[dict]) -> str:
     if place:
         loc = (f'<a class="plink" href="{root}locatie/{vkey}/">{e_(e.get("venue"))}</a><br>' if e.get("venue") else "")
         loc += f'<a href="{e_(maps)}" target="_blank" rel="noopener">{e_(e.get("address") or e.get("city"))}</a>'
+    web = website_url(e)
+    tsw = ticketswap_url(e)
     btns = ""
-    if tk and not e.get("sold_out"):
+    if e.get("sold_out"):
+        btns += f'<a class="btn" href="{e_(tsw)}" target="_blank" rel="noopener">Uitverkocht · Zoek op TicketSwap</a>'
+    elif tk:
         btns += f'<a class="btn" href="{e_(tk)}" target="_blank" rel="noopener">Tickets</a>'
-    if e.get("website") and e.get("website") != tk:
-        btns += f'<a class="btn line" href="{e_(e["website"])}" target="_blank" rel="noopener">Website</a>'
-    if e.get("instagram"):
-        btns += f'<a class="btn line" href="{e_(e["instagram"])}" target="_blank" rel="noopener">Instagram</a>'
-    if e.get("url") and e["url"] not in (tk, e.get("website")):
-        host = urllib.parse.urlsplit(e["url"]).netloc.replace("www.", "")
-        btns += f'<a class="btn line" href="{e_(e["url"])}" target="_blank" rel="noopener">Meer info ({e_(host)})</a>'
+    if web:
+        btns += f'<a class="btn {"line" if (tk or e.get("sold_out")) else ""}" href="{e_(web)}" target="_blank" rel="noopener">Website</a>'
+    if not e.get("sold_out"):
+        btns += f'<a class="btn line" href="{e_(tsw)}" target="_blank" rel="noopener">TicketSwap</a>'
+    insta = ok(e.get("instagram"))
+    if insta:
+        btns += f'<a class="btn line" href="{e_(insta)}" target="_blank" rel="noopener">Instagram</a>'
     lineup = e.get("lineup") or []
     lu = ('<ul class="lineup">' + "".join(
         f'<li><a href="{root}artiest/{slug(artist(a))}/">{e_(a)}</a></li>' for a in lineup) + "</ul>") if lineup else ""
     tt = "".join(f'<tr><td>{e_(t.get("tijd"))}</td><td>{e_(t.get("artiest"))}</td></tr>' for t in e.get("timetable") or [])
-    img = (f'<img src="{e_(e["image"])}" alt="{e_(e["name"])}">' if e.get("image") else art_svg(e))
+    img = art_svg(e) + (f'<img src="{e_(e["image"])}" alt="Flyer van {e_(e["name"])}" referrerpolicy="no-referrer" onerror="this.remove()">' if e.get("image") else "")
     rel = [x for x in events if x["id"] != e["id"] and x.get("city") == e.get("city")][:4]
     right = ""
     if tt:
@@ -256,37 +280,50 @@ def event_page(e: dict, events: list[dict]) -> str:
         ld["performer"] = [{"@type": "PerformingGroup", "name": artist(a)} for a in lineup[:20]]
     if e.get("image"):
         ld["image"] = [e["image"]]
-    if tk:
-        ld["offers"] = {"@type": "Offer", "url": tk,
+    if tk or e.get("sold_out"):
+        ld["offers"] = {"@type": "Offer", "url": tk or ticketswap_url(e),
                         "availability": "https://schema.org/SoldOut" if e.get("sold_out") else "https://schema.org/InStock"}
     ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     head = f'<script type="application/ld+json">{ld_json}</script>'
     desc = f"{e['name']}: {nice_date(e)}{' in ' + e['venue'] if e.get('venue') else ''}, {e.get('city') or ''}. " + \
            (f"Met {', '.join(artist(a) for a in lineup[:5])}. " if lineup else "") + "Tickets, tijden en line-up."
+    if e.get("image"):
+        head += f'<meta property="og:image" content="{e_(e["image"])}">'
     return page(f"{e['name']} · {e.get('city') or ''} · Dance Agenda NL", body, root=root, desc=desc,
-                path=f"feest/{e['id']}/", head=head)
+                path=f"feest/{e['id']}/", head=head, active="festivals" if e.get("festival") else "agenda")
+
+
+def thumb(e: dict) -> str:
+    g = (e.get("genres") or ["techno"])[0]
+    img = (f'<img src="{e_(e["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+           if e.get("image") else "")
+    return f'<span class="th" style="--c:var(--{g})" aria-hidden="true">{img}</span>'
 
 
 def static_row(e: dict, root: str) -> str:
     d = dt.date.fromisoformat(e["start"])
     where = ", ".join(e_(x) for x in [e.get("venue"), e.get("city")] if x)
+    when = f"{DAYS[d.weekday()][:2]} {d.day} {MONTHS[d.month-1][:3]}" + (f" · {e['time_start']}" if e.get("time_start") else "")
     tk = ticket_url(e)
     tags = "".join(f'<span class="tag" style="--c:var(--{g})">{GENRES[g]}</span>' for g in e["genres"] if g in GENRES)
-    so = '<span class="so">Uitverkocht</span>' if e.get("sold_out") else ""
-    tkb = f'<a class="tk" href="{e_(tk)}" target="_blank" rel="noopener">Tickets →</a>' if tk and not e.get("sold_out") else ""
-    return (f'<div class="lrow has-t"><span class="t">{d.day} {MONTHS[d.month-1][:3]}</span>'
-            f'<a class="main" href="{root}feest/{e["id"]}/"><b>{e_(e["name"])}</b><span class="meta">{where}</span></a>'
-            f'<div class="side">{tags}{so}{tkb}</div></div>')
+    if e.get("sold_out"):
+        act = f'<a class="so" href="{e_(ticketswap_url(e))}" target="_blank" rel="noopener">Uitverkocht → TicketSwap</a>'
+    else:
+        act = f'<a class="tk" href="{e_(tk)}" target="_blank" rel="noopener">Tickets →</a>' if tk else ""
+    return (f'<div class="lrow">{thumb(e)}'
+            f'<a class="main" href="{root}feest/{e["id"]}/"><b>{e_(e["name"])}</b><span class="meta">{when} · {where}</span></a>'
+            f'<div class="side">{tags}{act}</div></div>')
 
 
-def list_page(title: str, h1: str, sub: str, items: list[dict], root: str, path: str, desc: str, extra: str = "") -> str:
+def list_page(title: str, h1: str, sub: str, items: list[dict], root: str, path: str, desc: str, extra: str = "",
+              active: str = "") -> str:
     rows = "".join(static_row(x, root) for x in items) or '<p class="empty">Geen komende feesten gevonden.</p>'
     body = f"""<main><section><div class="wrap">
   <p class="crumbs"><a href="{root}">Agenda</a></p>
   <h1 style="font-size:clamp(32px,4vw,46px)">{e_(h1)}</h1><p class="sub">{sub}</p>{extra}
   <div class="dlist">{rows}</div>
 </div></section></main>"""
-    return page(title, body, root=root, desc=desc, path=path)
+    return page(title, body, root=root, desc=desc, path=path, active=active)
 
 
 def ics(e: dict) -> str:
@@ -353,22 +390,28 @@ def main() -> None:
     OUT.mkdir(parents=True)
     shutil.copytree(SRC / "assets", OUT / "assets")
     shutil.copy(SRC / "events.json", OUT / "events.json")
-    urls = [""]
 
     write("index.html", page("Dance Agenda NL · House, hard house, trance en techno in Nederland",
                              agenda_body("Waar ga jij dit weekend dansen?",
                                          "Alle house, hard house, trance en techno feesten in Nederland op één plek. Van kleine clubnacht tot groot festival.",
                                          home=True),
-                             root="./", home=True, app=True, preset={"when": "weekend"},
+                             root="./", home=True, app=True, preset={"when": "weekend"}, active="agenda",
                              desc="Alle house, hard house, trance en techno feesten en festivals in Nederland. Bekijk wat er dit weekend te doen is."))
 
+    nf = sum(bool(e.get("festival")) for e in events)
+    write("festivals/index.html", page(
+        "Dance festivals in Nederland · Dance Agenda NL",
+        agenda_body("Festivals", f"Alle {nf} komende house, hard house, trance en techno festivals in Nederland, op datum.", home=False),
+        root="../", app=True, preset={"when": "all", "type": "fest"}, path="festivals/", active="festivals",
+        desc="Alle house, techno, trance en hard house festivals in Nederland, met line-ups en tickets."))
+    urls = ["", "festivals/"]
     cities = sorted({e["city"] for e in events if e.get("city")}, key=str.lower)
     for c in cities:
         n = sum(e.get("city") == c for e in events)
         write(f"stad/{slug(c)}/index.html", page(
             f"Feesten in {c}: house, techno, trance · Dance Agenda NL",
             agenda_body(f"Uitgaan in {c}", f"Alle {n} komende house, hard house, trance en techno feesten in {c}.", home=False),
-            root="../../", app=True, preset={"when": "all", "place": "c:" + c}, path=f"stad/{slug(c)}/",
+            root="../../", app=True, preset={"when": "all", "place": "c:" + c}, path=f"stad/{slug(c)}/", active="steden",
             desc=f"Feesten en festivals in {c}: house, hard house, trance en techno. {n} komende feesten met tickets en line-ups."))
         urls.append(f"stad/{slug(c)}/")
     provs = sorted({e.get("region") for e in events if e.get("region") and e.get("region") != "Onbekend"})
@@ -376,14 +419,14 @@ def main() -> None:
         write(f"provincie/{slug(p)}/index.html", page(
             f"Feesten in {p} · Dance Agenda NL",
             agenda_body(f"Uitgaan in {p}", f"House, hard house, trance en techno in heel {p}.", home=False),
-            root="../../", app=True, preset={"when": "all", "place": "p:" + p}, path=f"provincie/{slug(p)}/",
+            root="../../", app=True, preset={"when": "all", "place": "p:" + p}, path=f"provincie/{slug(p)}/", active="steden",
             desc=f"Alle house, hard house, trance en techno feesten in {p}."))
         urls.append(f"provincie/{slug(p)}/")
     for g, label in GENRES.items():
         write(f"genre/{g}/index.html", page(
             f"{label} feesten in Nederland · Dance Agenda NL",
             agenda_body(f"{label} in Nederland", GENRE_TXT[g], home=False),
-            root="../../", app=True, preset={"when": "all", "g": [g]}, path=f"genre/{g}/",
+            root="../../", app=True, preset={"when": "all", "g": [g]}, path=f"genre/{g}/", active="agenda",
             desc=f"Alle {label.lower()} feesten en festivals in Nederland, met tickets en line-ups."))
         urls.append(f"genre/{g}/")
 
@@ -400,8 +443,9 @@ def main() -> None:
         v = items[0]
         write(f"locatie/{k}/index.html", list_page(
             f"{v['venue']} {v.get('city') or ''}: agenda · Dance Agenda NL", v["venue"],
-            e_(", ".join(x for x in [v.get("address"), v.get("city")] if x)) + f" · {len(items)} komende feesten",
-            items, "../../", f"locatie/{k}/", f"Agenda van {v['venue']} in {v.get('city') or ''}: alle komende feesten."))
+            e_(", ".join(x for x in [v.get("address"), v.get("city")] if x)) + f" · {len(items)} komende feesten"
+            + (f' · <a href="{e_(VENUE_SITE[k])}" target="_blank" rel="noopener">Website</a>' if k in VENUE_SITE else ""),
+            items, "../../", f"locatie/{k}/", f"Agenda van {v['venue']} in {v.get('city') or ''}: alle komende feesten.", active="clubs"))
         urls.append(f"locatie/{k}/")
     artists: dict[str, list] = {}
     names: dict[str, str] = {}
@@ -422,11 +466,11 @@ def main() -> None:
     write("clubs/index.html", page("Clubs en locaties · Dance Agenda NL", f"""<main><section><div class="wrap">
   <h1 style="font-size:clamp(32px,4vw,46px)">Clubs en locaties</h1><p class="sub">Alle komende nachten per club.</p>
   {tiles(sorted(((f'../locatie/{k}/', f"{v[0]['venue']}, {v[0].get('city') or ''}", len(v)) for k, v in venues.items()), key=lambda r: r[1].lower()))}
-</div></section></main>""", root="../", path="clubs/", desc="Alle clubs en locaties met house, hard house, trance en techno in Nederland."))
+</div></section></main>""", root="../", path="clubs/", active="clubs", desc="Alle clubs en locaties met house, hard house, trance en techno in Nederland."))
     write("steden/index.html", page("Steden · Dance Agenda NL", f"""<main><section><div class="wrap">
   <h1 style="font-size:clamp(32px,4vw,46px)">Uitgaan per stad</h1><p class="sub">Of kies een provincie: {' · '.join(f'<a href="../provincie/{slug(p)}/">{e_(p)}</a>' for p in provs)}</p>
   {tiles((f'../stad/{slug(c)}/', c, sum(e.get('city') == c for e in events)) for c in cities)}
-</div></section></main>""", root="../", path="steden/", desc="Feesten per stad in Nederland."))
+</div></section></main>""", root="../", path="steden/", active="steden", desc="Feesten per stad in Nederland."))
     write("genres/index.html", page("Genres · Dance Agenda NL", """<main><section><div class="wrap">
   <h1 style="font-size:clamp(32px,4vw,46px)">Kies je sound</h1><p class="sub">Vier genres, van warme grooves tot snelle kicks.</p>
   <div class="genres">""" + "".join(

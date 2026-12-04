@@ -40,3 +40,21 @@ class Fallback(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Links(unittest.TestCase):
+    def test_clean(self):
+        e = u.clean_links({"url": "https://www.djguide.nl/event.p?x=1", "tickets": "https://shop.weeztix.com/x"})
+        self.assertIsNone(e["url"])
+        self.assertEqual(e["source_url"], "https://www.djguide.nl/event.p?x=1")
+        self.assertEqual(e["tickets"], "https://shop.weeztix.com/x")
+
+    def test_same_party(self):
+        a = {"start": "2026-12-12", "name": "Herrensauna", "venue": "Lofi"}
+        self.assertTrue(u.same_party(a, {"start": "2026-12-12", "name": "Herrensauna w/ CEM", "venue": "Lofi Amsterdam", "source": "Lofi"}))
+        self.assertFalse(u.same_party(a, {"start": "2026-12-12", "name": "Sven Väth", "venue": "Lofi", "source": "Lofi"}))
+
+    def test_og_image(self):
+        page = '<meta property="og:image" content="/img/flyer.jpg">'
+        self.assertEqual(u.og_image(page, "https://club.nl/event/x"), "https://club.nl/img/flyer.jpg")
+        self.assertIsNone(u.og_image('<meta property="og:image" content="https://club.nl/logo.png">', "https://club.nl/"))

@@ -34,7 +34,10 @@ USER_AGENT = "DanceAgendaNL/1.0 (+https://github.com/bvanijken2026/dance-agenda-
 DELAY = 2.0  # seconden tussen verzoeken naar dezelfde site
 MAX_DETAIL_PAGES = 20  # per bron, als de agenda zelf geen eventdata bevat
 KEEP_DAYS = 28
-DETAIL_FIELDS = ("time_start", "time_end", "address", "tickets", "price", "lineup", "image",
+AGG = re.compile(r"djguide\.nl|technoairlines\.com|podiuminfo\.nl|festivalinfo\.nl|rts\.fm|trance-family\.com|partyflock\.nl|ra\.co/|residentadvisor")
+IMAGES = DATA / "afbeeldingen.json"  # cache: officiële pagina -> og:image
+MAX_IMAGE_FETCHES = 120
+DETAIL_FIELDS = ("url", "ticketswap", "time_start", "time_end", "address", "tickets", "price", "lineup", "image",
                  "instagram", "website", "description", "timetable", "age", "sold_out")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -499,6 +502,71 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
     }
 
 
+def clean_links(e: dict) -> dict:
+    """Links naar andere agenda's nooit tonen: bewaar ze alleen intern in source_url."""
+    for k in ("url", "tickets", "website"):
+        if e.get(k) and AGG.search(e[k]):
+            e.setdefault("source_url", e[k])
+            e[k] = None
+    return e
+
+
+def _words(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]{3,}", unicodedata.normalize("NFKD", s or "").lower())}
+
+
+def same_party(a: dict, b: dict) -> bool:
+    """Zelfde datum en zaal, en de namen lijken op elkaar (bijv. handmatig feest en clubagenda)."""
+    if a["start"] != b["start"]:
+        return False
+    if slug(a.get("venue") or "") != slug(b.get("venue") or "") and slug(a.get("venue") or "") != slug(b.get("source") or ""):
+        return False
+    wa, wb = _words(a["name"]), _words(b["name"])
+    return bool(wa & wb) or len(wa) == 0 or len(wb) == 0
+
+
+def og_image(page: str, page_url: str) -> str | None:
+    for prop in ("og:image:secure_url", "og:image", "twitter:image"):
+        v = _meta(page, prop)
+        if v and not re.search(r"logo|favicon|placeholder|default", v, re.I):
+            u = urllib.parse.urljoin(page_url, v)
+            if u.startswith("https://"):
+                return u
+    return None
+
+
+def enrich_images(events: list[dict], log: list[str]) -> None:
+    """Vul ontbrekende afbeeldingen met de og:image van de officiële feest- of ticketpagina."""
+    cache = json.loads(IMAGES.read_text()) if IMAGES.exists() else {}
+    retry = (dt.date.today() - dt.timedelta(days=14)).isoformat()
+    fetched = found = 0
+    for e in events:
+        if e.get("image"):
+            continue
+        for page_url in [x for x in (e.get("url"), e.get("tickets"), e.get("website")) if x and not AGG.search(x)]:
+            c = cache.get(page_url)
+            if c and (c.get("image") or c.get("checked", "") >= retry):
+                if c.get("image"):
+                    e["image"] = c["image"]
+                    break
+                continue
+            if fetched >= MAX_IMAGE_FETCHES or not allowed(page_url):
+                continue
+            fetched += 1
+            try:
+                img = og_image(fetch(page_url), page_url)
+            except Exception:  # noqa: BLE001
+                img = None
+            cache[page_url] = {"image": img, "checked": dt.date.today().isoformat()}
+            if img:
+                e["image"] = img
+                found += 1
+                break
+    IMAGES.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    log.append(f"- Afbeeldingen: {found} nieuw gevonden ({fetched} pagina's bekeken), "
+               f"{sum(1 for e in events if e.get('image'))} van {len(events)} feesten hebben er een")
+
+
 def main() -> int:
     today = dt.date.today().isoformat()
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
@@ -511,7 +579,7 @@ def main() -> int:
     # 1. Handmatige lijst: altijd mee, genre is zeker.
     for e in json.loads((DATA / "manual.json").read_text()):
         if (e.get("end") or e["start"]) >= today:
-            merged[key_of(e)] = {**e, "region": province(e["city"]), "genre_zeker": True, "last_seen": now}
+            merged[key_of(clean_links(e))] = {**e, "region": province(e["city"]), "genre_zeker": True, "last_seen": now}
 
     # 2. Vorige run: gescrapete feesten die nog in de toekomst liggen en recent gezien zijn.
     cutoff = (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat()
@@ -524,9 +592,11 @@ def main() -> int:
     new = 0
     for src in sources:
         for raw in scrape_source(src, log):
-            ev = finalize(raw, src, today, now)
+            ev = finalize(clean_links(raw), src, today, now)
             if ev:
                 k = key_of(ev)
+                if k not in merged:  # zelfde feest onder een andere naam (handmatig ingevoerd)?
+                    k = next((mk for mk, m in merged.items() if m.get("source") == "handmatig" and same_party(m, ev)), k)
                 new += k not in merged
                 if merged.get(k, {}).get("source") != "handmatig":
                     merged[k] = ev
@@ -550,7 +620,8 @@ def main() -> int:
     for k in overrides.get("verbergen", []):
         merged.pop(k, None)
 
-    events = sorted(merged.values(), key=lambda e: (e["start"], e["name"].lower()))
+    events = sorted((clean_links(e) for e in merged.values()), key=lambda e: (e["start"], e["name"].lower()))
+    enrich_images(events, log)
     for e in events:
         e["id"] = key_of(e)
     OUT.parent.mkdir(exist_ok=True)
