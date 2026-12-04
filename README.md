@@ -4,20 +4,22 @@ Overzicht van house, hard house, trance en techno feesten en festivals in Nederl
 
 ## Hoe het werkt
 
-- `site/` is de website: één pagina (`index.html`) die `events.json` inleest.
+- `scripts/build_site.py` bouwt de website in `_site/`: een startpagina plus een eigen pagina per feest, stad, provincie, genre, locatie en artiest (goed voor Google), met agenda-export (.ics) per feest. De stijl en filters staan in `site/assets/`, de feesten in `site/events.json`.
 - Elke maandagochtend draait **Agenda bijwerken** (GitHub Actions). Het script `scripts/update.py`:
   1. leest de agenda's van de clubs en organisatoren in `data/sources.json` (via de gestructureerde eventgegevens die die sites zelf publiceren, en alleen waar `robots.txt` het toestaat);
   2. haalt optioneel dance-evenementen op via de officiële Ticketmaster Discovery API;
   3. bepaalt het genre met de trefwoorden en artiesten in `scripts/genres.py` en laat hardstyle, hardcore enzovoort weg;
   4. voegt alles samen met de handmatige lijst `data/manual.json` en schrijft `site/events.json`;
   5. schrijft een verslag met twijfelgevallen naar `data/laatste-run.md`.
-- Daarna publiceert **Website publiceren** de site op GitHub Pages.
+- Daarna bouwt en publiceert **Website publiceren** de site op GitHub Pages.
 
 Bewust niet gebruikt: Resident Advisor (verbiedt scrapers in zijn voorwaarden) en agenda-sites zoals Partyflock, DJGuide en Podiuminfo zonder hun toestemming.
 
 ## Organisatoren: feest toevoegen
 
-Via **Feest toevoegen** op de site (een GitHub-formulier) kan iedereen met een GitHub-account een feest insturen. Het komt binnen als issue met het label `nieuw feest`. Klopt het? Zet het label **goedgekeurd** erop: de workflow *Feest goedkeuren* zet het dan automatisch in `data/manual.json`, werkt de site bij en sluit het issue.
+Zet in `data/config.json` bij `formulier_url` de link naar een formulier (bijv. Tally of Google Forms); dan verschijnt **Feest toevoegen** in het menu. Zet bij `contact_email` een adres voor foutmeldingen ("Fout gezien?"). Leeg laten = verborgen.
+
+Wie een GitHub-account heeft, kan ook via het issue-formulier een feest insturen. Het komt binnen als issue met het label `nieuw feest`. Klopt het? Zet het label **goedgekeurd** erop: de workflow *Feest goedkeuren* zet het dan automatisch in `data/manual.json`, werkt de site bij en sluit het issue.
 
 ## Zelf bijsturen
 
@@ -36,5 +38,6 @@ Via **Feest toevoegen** op de site (een GitHub-formulier) kan iedereen met een G
 ```
 python3 -m unittest discover -s tests
 python3 scripts/update.py
-cd site && python3 -m http.server
+python3 scripts/build_site.py
+cd _site && python3 -m http.server
 ```

@@ -73,15 +73,15 @@ def classify(text: str) -> tuple[list[str] | None, bool]:
 
 
 CITY_TO_PROVINCE = {
-    "Noord-Holland": "amsterdam, haarlem, haarlemmermeer, hoofddorp, zaandam, oostzaan, velsen, velsen-zuid, alkmaar, hilversum, purmerend, hoorn, den helder, bloemendaal, spaarnwoude, amstelveen",
-    "Zuid-Holland": "rotterdam, den haag, 's-gravenhage, the hague, scheveningen, leiden, delft, dordrecht, zoetermeer, gouda, schiedam, vlaardingen",
-    "Utrecht": "utrecht, amersfoort, nieuwegein, zeist, veenendaal",
-    "Noord-Brabant": "eindhoven, tilburg, breda, den bosch, 's-hertogenbosch, rosmalen, hilvarenbeek, best, helmond, oss, haaren, roosendaal, bergen op zoom",
-    "Gelderland": "arnhem, nijmegen, apeldoorn, ede, doetinchem, harderwijk",
+    "Noord-Holland": "amsterdam, haarlem, haarlemmermeer, hoofddorp, zaandam, oostzaan, velsen, velsen-zuid, alkmaar, hilversum, purmerend, hoorn, den helder, bloemendaal, spaarnwoude, amstelveen, bussum, zandvoort, bloemendaal aan zee, ijmuiden",
+    "Zuid-Holland": "rotterdam, den haag, 's-gravenhage, the hague, scheveningen, kijkduin, ooltgensplaat, leiden, delft, dordrecht, zoetermeer, gouda, schiedam, vlaardingen",
+    "Utrecht": "utrecht, amersfoort, nieuwegein, zeist, veenendaal, breukelen, rhenen, bunnik",
+    "Noord-Brabant": "eindhoven, tilburg, breda, den bosch, 's-hertogenbosch, rosmalen, hilvarenbeek, best, helmond, oss, haaren, roosendaal, bergen op zoom, bladel",
+    "Gelderland": "arnhem, nijmegen, apeldoorn, ede, doetinchem, harderwijk, culemborg",
     "Limburg": "maastricht, venlo, heerlen, roermond, sittard, weert, landgraaf",
-    "Overijssel": "zwolle, enschede, deventer, hengelo, almelo",
+    "Overijssel": "zwolle, enschede, deventer, hengelo, almelo, rijssen",
     "Groningen": "groningen",
-    "Friesland": "leeuwarden, sneek, heerenveen",
+    "Friesland": "leeuwarden, sneek, heerenveen, tirns",
     "Drenthe": "assen, emmen",
     "Flevoland": "almere, lelystad, biddinghuizen, dronten",
     "Zeeland": "middelburg, vlissingen",

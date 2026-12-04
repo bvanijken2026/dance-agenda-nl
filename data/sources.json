@@ -156,7 +156,8 @@
     "house",
     "techno"
    ],
-   "actief": true
+   "actief": false,
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "Mysteryland",
@@ -294,11 +295,12 @@
    "url": "https://www.qfactory-amsterdam.nl/",
    "stad": "Amsterdam",
    "dance_only": false,
-   "actief": true
+   "actief": false,
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "BRET",
-   "url": "https://bret.amsterdam/",
+   "url": "https://www.bret.bar/",
    "stad": "Amsterdam",
    "dance_only": true,
    "actief": true,
@@ -321,21 +323,23 @@
    "url": "https://parallel.amsterdam/",
    "stad": "Amsterdam",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "Doka",
    "url": "https://doka.amsterdam/",
    "stad": "Amsterdam",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno"
-   ]
+   ],
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "Lofi",
@@ -353,11 +357,12 @@
    "url": "https://radioradio.amsterdam/",
    "stad": "Amsterdam",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "house",
     "techno"
-   ]
+   ],
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "Gietijzer",
@@ -385,7 +390,7 @@
   },
   {
    "naam": "Nobel",
-   "url": "https://nobelleiden.nl/",
+   "url": "https://nobel.nl/",
    "stad": "Leiden",
    "dance_only": false,
    "actief": true
@@ -419,7 +424,8 @@
    "url": "https://devasim.nl/",
    "stad": "Nijmegen",
    "dance_only": false,
-   "actief": true
+   "actief": false,
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
   },
   {
    "naam": "De Graanfabriek",

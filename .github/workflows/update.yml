@@ -31,6 +31,8 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           DIAG_DIR: ${{ github.ref != 'refs/heads/main' && 'diag' || '' }}
         run: python scripts/update.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Website-bouw testen
+        run: python scripts/build_site.py
       - name: Diagnose bewaren (alleen testruns)
         if: github.ref != 'refs/heads/main'
         uses: actions/upload-artifact@v4

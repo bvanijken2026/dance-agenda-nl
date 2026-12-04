@@ -207,7 +207,20 @@
   ],
   "festival": false,
   "url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "13:00",
+  "lineup": [
+   "Bart Skils",
+   "Mihai Popoviciu",
+   "Reiss",
+   "Township Rebellion",
+   "BIANKA",
+   "Delano Legito",
+   "Gerd",
+   "neska",
+   "Zeynep"
+  ],
+  "tickets": "https://ra.co/events/2507138"
  },
  {
   "start": "2026-12-05",
@@ -233,7 +246,13 @@
   ],
   "festival": false,
   "url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "17:00",
+  "lineup": [
+   "Vieze Asbak",
+   "Kruelty"
+  ],
+  "tickets": "https://ra.co/events/2538455"
  },
  {
   "start": "2026-12-11",
@@ -311,7 +330,8 @@
   ],
   "price": "€22,50",
   "age": "18+",
-  "description": "Hard house, trance en alles daartussen."
+  "description": "Hard house, trance en alles daartussen.",
+  "featured": true
  },
  {
   "start": "2026-12-12",
@@ -320,12 +340,24 @@
   "venue": "Thuishaven",
   "city": "Amsterdam",
   "genres": [
-   "house",
-   "techno"
+   "house"
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/winter-of-love-festival-amsterdam-netherlands-2026",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "website": "https://www.thebeginningofhouse.nl/winteroflove/",
+  "tickets": "https://www.thebeginningofhouse.nl/winteroflove/",
+  "lineup": [
+   "Gregor Salto",
+   "Sander Kleinenberg",
+   "Lucien Foort pres. Analog Kitchen",
+   "Darren Emerson",
+   "Jam El Mar",
+   "Erick Eerdhuizen",
+   "Roog"
+  ]
  },
  {
   "start": "2026-12-18",
@@ -393,7 +425,8 @@
    "The Thrillseekers"
   ],
   "price": "€43,50",
-  "website": "https://luminosity-events.nl"
+  "website": "https://luminosity-events.nl",
+  "featured": true
  },
  {
   "start": "2026-12-19",
@@ -512,9 +545,11 @@
    "Winson",
    "Yoshiko"
   ],
-  "price": "€70,50 (uitverkocht)",
+  "price": "€70,50",
   "tickets": "https://freeyourmindfestival.nl/events/fym-x-teletech-new-years",
-  "website": "https://freeyourmindfestival.nl"
+  "website": "https://freeyourmindfestival.nl",
+  "featured": true,
+  "sold_out": true
  },
  {
   "start": "2026-12-31",
@@ -576,7 +611,8 @@
   ],
   "price": "€64,00 + fees",
   "tickets": "https://indoor.wijzijntegendraads.nl/16540e921617424e948fe9861ca3c104/tickets",
-  "website": "https://wijzijntegendraads.nl"
+  "website": "https://wijzijntegendraads.nl",
+  "featured": true
  },
  {
   "start": "2027-01-15",
@@ -760,7 +796,14 @@
   ],
   "festival": true,
   "url": "https://www.festivalinfo.nl/festival/37130/A-State-of-Trance-Rotterdam/2027/",
-  "source": "handmatig"
+  "source": "handmatig",
+  "featured": true,
+  "website": "https://festival.astateoftrance.com/ROTTERDAM/",
+  "tickets": "https://festival.astateoftrance.com/ROTTERDAM/",
+  "lineup": [
+   "Armin van Buuren"
+  ],
+  "description": "VIP-weekendtickets zijn uitverkocht (wachtlijst)."
  },
  {
   "start": "2027-03-05",
@@ -792,7 +835,7 @@
   "start": "2027-03-26",
   "end": "2027-03-28",
   "name": "DGTL",
-  "venue": null,
+  "venue": "NDSM Docklands",
   "city": "Amsterdam",
   "genres": [
    "techno",
@@ -800,7 +843,19 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/dgtl-amsterdam-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "featured": true,
+  "address": "NDSM-Plein 85, Amsterdam",
+  "website": "https://dgtl-festival.com/en/dgtl-amsterdam/",
+  "tickets": "https://queue.dgtl-festival.com/eo-JHOVGTVa8eQuaM017gg",
+  "lineup": [
+   "Adiel",
+   "Amelie Lens",
+   "Ben Klock",
+   "Faster Horses",
+   "Future.666"
+  ],
+  "description": "Vrijdagnacht 22:00–05:00, zaterdag en zondag dagprogramma vanaf 12:00/13:00 plus nachtprogramma tot 05:00."
  },
  {
   "start": "2027-03-27",
@@ -858,27 +913,35 @@
   "start": "2027-04-10",
   "end": null,
   "name": "We Are IT Festival",
-  "venue": null,
+  "venue": "Thuishaven",
   "city": "Amsterdam",
   "genres": [
    "house"
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/we-are-it-festival-amsterdam-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "price": "€45 + €3,74 servicekosten",
+  "tickets": "https://shop.tickets.cm.com/f95c8259-9001-f038-b0ab-c6da94b7957c",
+  "description": "Thema: The Golden Age of House 89/05."
  },
  {
   "start": "2027-05-15",
   "end": "2027-05-16",
   "name": "Awakenings Upclose",
-  "venue": null,
+  "venue": "Houtrak, Spaarnwoude",
   "city": "Amsterdam",
   "genres": [
    "techno"
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/awakenings-upclose-amsterdam-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "website": "https://www.awakenings.com/en/events/2027/05/awakenings-upclose-2027/396040/"
  },
  {
   "start": "2027-05-15",
@@ -957,7 +1020,12 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/awakenings-festival-hilvarenbeek-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "featured": true,
+  "time_start": "15:00",
+  "time_end": "23:00",
+  "website": "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
+  "tickets": "https://shop.awakenings.com/en/awakenings-festival-2027"
  },
  {
   "start": "2027-07-10",
@@ -984,7 +1052,12 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "featured": true,
+  "time_start": "11:00",
+  "price": "€229,90 (3-daagse bosweekend)",
+  "tickets": "https://dekmantel.com/events/dekmantel-festival-2027",
+  "website": "https://dekmantelfestival.com/"
  },
  {
   "start": "2027-07-31",
@@ -1003,7 +1076,6 @@
   "start": "2027-08-27",
   "end": "2027-08-29",
   "name": "Mysteryland",
-  "venue": "Haarlemmermeerse Bos",
   "city": "Haarlemmermeer",
   "genres": [
    "house",
@@ -1011,20 +1083,27 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/mysteryland-haarlemmermeer-netherlands-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "website": "https://www.mysteryland.nl/",
+  "description": "Line-up en locatie worden later bekendgemaakt. Ticketverkoop nog niet gestart; vooraanmelden kan via de website."
  },
  {
   "start": "2027-09-10",
   "end": "2027-09-11",
   "name": "Draaimolen",
-  "venue": null,
+  "venue": "MOB Complex",
   "city": "Tilburg",
   "genres": [
    "techno"
   ],
   "festival": true,
   "url": "https://rts.fm/festivals/draaimolen",
-  "source": "handmatig"
+  "source": "handmatig",
+  "address": "IJpelareweg 55, Tilburg",
+  "time_start": "12:00",
+  "time_end": "00:30",
+  "price": "€140–160 (weekend)",
+  "website": "https://www.draaimolen.nu"
  },
  {
   "start": "2027-09-11",

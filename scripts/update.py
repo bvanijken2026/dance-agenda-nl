@@ -35,7 +35,7 @@ DELAY = 2.0  # seconden tussen verzoeken naar dezelfde site
 MAX_DETAIL_PAGES = 20  # per bron, als de agenda zelf geen eventdata bevat
 KEEP_DAYS = 28
 DETAIL_FIELDS = ("time_start", "time_end", "address", "tickets", "price", "lineup", "image",
-                 "instagram", "website", "description", "timetable", "age")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
+                 "instagram", "website", "description", "timetable", "age", "sold_out")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from genres import classify, province  # noqa: E402
@@ -205,6 +205,7 @@ def events_from_jsonld(page: str, page_url: str) -> list[dict]:
                 "website": event_url,
                 "tickets": urllib.parse.urljoin(page_url, str(offers.get("url"))) if isinstance(offers, dict) and offers.get("url") else None,
                 "price": _price(offers) if isinstance(offers, dict) else None,
+                "sold_out": isinstance(offers, dict) and "soldout" in str(offers.get("availability", "")).lower(),
                 "lineup": lineup,
                 "image": urllib.parse.urljoin(page_url, str(image)) if image else None,
                 "instagram": next((u for u in same if isinstance(u, str) and "instagram.com" in u), None),
