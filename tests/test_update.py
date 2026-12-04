@@ -27,7 +27,7 @@ class T(unittest.TestCase):
         self.assertEqual(evs[0]["url"], "https://toffler.nl/event/krause")
 
     def test_classify(self):
-        self.assertEqual(classify("Trancemaster Krause"), ([], False))
+        self.assertEqual(classify("Zaterdagnacht met vrienden"), ([], False))
         self.assertEqual(classify("A State of Trance 2027")[0], ["trance"])
         self.assertEqual(classify("Hard house all night")[0], ["hardhouse"])
         self.assertIsNone(classify("Defqon hardstyle weekend")[0])
@@ -40,7 +40,7 @@ class T(unittest.TestCase):
 
     def test_finalize(self):
         src = {"naam": "Toffler", "dance_only": True, "genres": ["techno"]}
-        raw = {"name": "Trancemaster Krause", "start": "2027-03-05", "end": None, "venue": "Toffler",
+        raw = {"name": "Zaterdagnacht", "start": "2027-03-05", "end": None, "venue": "Toffler",
                "city": "Rotterdam", "url": "u", "text": "", "source": "Toffler"}
         ev = finalize(raw, src, "2026-12-01", "now")
         self.assertEqual(ev["genres"], ["techno"])
