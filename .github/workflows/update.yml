@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Pillow installeren (afbeeldingen)
+        run: pip install --quiet pillow
       - name: Tests
         run: python -m unittest discover -s tests
       - name: Agenda's ophalen
@@ -31,6 +33,8 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           DIAG_DIR: ${{ github.ref != 'refs/heads/main' && 'diag' || '' }}
         run: python scripts/update.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Afbeeldingen ophalen en verkleinen
+        run: python scripts/images.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Website-bouw testen
         run: python scripts/build_site.py
       - name: Resultaat tonen (alleen testruns)
@@ -48,6 +52,6 @@ jobs:
         run: |
           git config user.name "dance-agenda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/events.json data/laatste-run.md
+          git add site/events.json site/img data
           git diff --cached --quiet || git commit -m "Agenda bijgewerkt $(date -u +%Y-%m-%d)"
           git push
