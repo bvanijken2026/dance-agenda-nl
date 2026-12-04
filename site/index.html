@@ -1,143 +1,360 @@
 <!doctype html>
-<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dance Agenda NL</title>
+<meta name="description" content="Alle house, hard house, trance en techno feesten en festivals in Nederland op één plek. Filter op genre, stad en datum.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, nightlife listing
-   IDEA a club flyer wall / ticket-office agenda board
-   PICTURE month strip: every event as a coloured block per genre, click a month to filter
-   COLOUR night ground, warm white ink, coral house, magenta hard house, sky trance, lime techno
-   TYPE Unbounded + Inter
-   LAYOUT title + filters top, month strip full width, agenda list with hanging dates; phone stacks */
-:root{color-scheme:dark;--bg:#0f0e14;--panel:#18171f;--line:#2b2935;--ink:#f4f1ea;--mute:#a7a3b3;--house:#ff6b4a;--hardhouse:#ef3f9c;--trance:#5cc8ff;--techno:#c6ef4a}
+/* VOICE everyday, clean product site (Asana-like reference from Bart)
+   IDEA a calm ticket-desk: one clear question, one search, everything one click away
+   PICTURE hero collage of two illustrated club scenes with floating quick-filter chips
+   COLOUR white, ink #1e1f21, warm grey panel #f1ecea, coral accent, four muted genre colours
+   TYPE Inter Tight light for headings + Inter
+   LAYOUT nav; hero text left / collage right; sticky filter bar; card grid; cities, genres, festivals, footer. Phone stacks */
+:root{--bg:#fff;--ink:#1e1f21;--mute:#5f6166;--line:#e3e1df;--panel:#f1ecea;--soft:#f7f5f4;--accent:#f06a6a;--house:#e8684a;--hardhouse:#c2418a;--trance:#2f86d6;--techno:#3d8a55;--gut:max(5vw,16px,env(safe-area-inset-left,0px))}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-h1{font:800 clamp(32px,5vw,52px)/1.05 Unbounded,Inter,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
-.lead{color:var(--mute);margin:0;max-width:60ch}
-.top{display:grid;gap:20px;align-items:end}
-@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) auto}}
-.count{font:600 15px Inter;color:var(--mute);white-space:nowrap}
-.count b{font:800 40px/1 Unbounded;color:var(--ink);display:block}
-.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;align-items:center}
-.chip{font:600 15px Inter;color:var(--ink);background:transparent;border:2px solid var(--c);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--c);color:#0f0e14}
-.chip:focus-visible,select:focus-visible,input:focus-visible,.mo:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-select,input{font:16px Inter;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
-input{flex:1 1 200px}
-.reset{background:none;border:0;color:var(--mute);font:500 15px Inter;text-decoration:underline;cursor:pointer;min-height:44px}
-.strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:28px;align-items:end}
-.mo{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 6px 8px;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px}
-.mo[aria-pressed=true]{border-color:var(--ink);background:#23212c}
-.stack{display:flex;flex-wrap:wrap-reverse;gap:3px;justify-content:center;align-content:flex-start}
-.stack i{width:14px;height:14px;border-radius:3px;background:var(--c)}
-.mo span{display:block;font:600 13px Inter;margin-top:8px;text-align:center}
-.mo small{display:block;color:var(--mute);font-size:13px;text-align:center}
-@media(max-width:700px){.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.mo{min-height:110px}.stack i{width:10px;height:10px}}
-.month{font:800 22px/1.2 Unbounded;margin:36px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.ev{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
-.d{font:800 28px/1 Unbounded}
-.d small{display:block;font:500 13px Inter;color:var(--mute);margin-top:6px}
-.n{font:600 18px/1.3 Inter;margin:0}
-.w{color:var(--mute);margin:2px 0 8px}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--gut);padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:0;border-radius:6px;padding:12px 20px;font:600 15px Inter;text-decoration:none;cursor:pointer;min-height:44px}
+.btn.ghost{background:none;color:var(--ink);padding-inline:4px}
+.btn:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--trance);outline-offset:2px}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;align-items:center;gap:28px;min-height:64px}
+.logo{display:flex;align-items:center;gap:8px;font:600 19px 'Inter Tight',Inter,sans-serif;text-decoration:none;white-space:nowrap}
+.dots{display:grid;grid-template-columns:repeat(2,7px);gap:2px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.dots i:first-child{grid-column:span 2;justify-self:center}
+.links{display:flex;gap:24px;flex:1}
+.links a{text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
+.links a:hover{color:var(--ink)}
+@media(max-width:860px){.links{display:none}nav{justify-content:space-between}}
+/* hero */
+.hero{display:grid;gap:40px;align-items:center;padding-block:56px 64px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}}
+h1{font:300 clamp(38px,5vw,56px)/1.1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.rule{width:56px;height:1px;background:var(--ink);margin:36px 0 24px;opacity:.5}
+.hero p{font-size:18px;color:var(--ink);max-width:30em;margin:0 0 32px}
+.ctas{display:flex;gap:20px;flex-wrap:wrap;align-items:center}
+.stats{display:flex;gap:28px;margin-top:32px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.stats b{display:block;font:400 28px 'Inter Tight';color:var(--ink)}
+.collage{position:relative;background:var(--panel);border-radius:4px;aspect-ratio:6/5;width:100%}
+.ph{position:absolute;overflow:hidden;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.ph svg{display:block;width:100%;height:100%}
+.ph1{left:0;top:10%;width:56%;height:72%}
+.ph2{right:5%;top:30%;width:40%;height:62%}
+.pin{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border:0;border-radius:6px;padding:9px 14px;font:500 15px Inter;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer;white-space:nowrap}
+.pin:hover{transform:translateY(-1px)}
+.pin i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--c);display:grid;place-items:center}
+.pin i::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+.p1{left:34%;top:6%}.p2{right:3%;top:22%}.p3{left:22%;bottom:4%}
+@media(max-width:520px){.pin{font-size:13px;padding:7px 10px}.p1{left:20%}}
+/* filter bar */
+.bar{position:sticky;top:calc(65px + env(safe-area-inset-top,0px));z-index:10;background:#fff;border-bottom:1px solid var(--line);padding-block:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;border:1px solid #c9c6c3;border-radius:6px;padding:0 12px;min-height:46px;background:#fff}
+.search input{border:0;outline:0;font:16px Inter;flex:1;padding:10px 0;background:none;color:var(--ink)}
+select{font:16px Inter;color:var(--ink);background:#fff;border:1px solid #c9c6c3;border-radius:6px;padding:10px 12px;min-height:46px}
+.seg{display:flex;border:1px solid #c9c6c3;border-radius:6px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;background:#fff;font:500 15px Inter;padding:0 14px;min-height:44px;cursor:pointer;color:var(--ink)}
+.seg button+button{border-left:1px solid #c9c6c3}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:500 14px Inter;cursor:pointer;min-height:38px;color:var(--ink)}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff)}
+.clear{border:0;background:none;color:var(--mute);text-decoration:underline;font:500 14px Inter;cursor:pointer;min-height:38px}
+/* results */
+section{padding-block:48px}
+h2{font:300 clamp(28px,3.4vw,40px)/1.15 'Inter Tight';letter-spacing:-.015em;margin:0 0 8px}
+.sub{color:var(--mute);margin:0 0 28px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.card{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;border:1px solid var(--line);border-radius:8px;padding:18px;text-decoration:none;background:#fff;transition:border-color .15s}
+.card:hover{border-color:var(--ink)}
+.date{text-align:center;border-right:1px solid var(--line);padding-right:14px}
+.date b{display:block;font:400 30px/1 'Inter Tight'}
+.date span{display:block;font:500 13px Inter;color:var(--mute);text-transform:lowercase;margin-top:4px}
+.card h3{font:600 16px/1.35 Inter;margin:0 0 4px}
+.where{color:var(--mute);font-size:14px;margin:0 0 10px}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{font:600 13px Inter;border-radius:6px;padding:2px 8px;background:var(--c);color:#0f0e14}
-.fest{font:600 13px Inter;border:1px solid var(--line);border-radius:6px;padding:1px 8px;color:var(--mute)}
-.src{color:var(--ink);font:600 15px Inter;white-space:nowrap;padding:8px 0}
-.src:hover{color:var(--trance)}
-@media(max-width:600px){.ev{grid-template-columns:64px minmax(0,1fr)}.d{font-size:22px}.src{grid-column:2}}
-.empty{padding:40px 0;color:var(--mute)}
-.note{color:var(--mute);font-size:14px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+.tag{font:500 12.5px Inter;border-radius:4px;padding:2px 8px;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
+.tag.f{--c:var(--ink)}
+.more{display:flex;justify-content:center;margin-top:28px}
+.empty{padding:48px 0;color:var(--mute);text-align:center}
+.mhead{grid-column:1/-1;font:600 14px Inter;color:var(--mute);margin:12px 0 -4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+/* tiles */
+.soft{background:var(--soft)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tile{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font:500 16px Inter;cursor:pointer;color:var(--ink);text-align:left;min-height:56px}
+.tile:hover{border-color:var(--ink)}
+.tile small{color:var(--mute);font-size:14px;white-space:nowrap}
+.genres{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gcard{border:0;border-top:4px solid var(--c);background:#fff;border-radius:4px;padding:22px;text-align:left;cursor:pointer;font:inherit;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.gcard h3{font:600 18px Inter;margin:0 0 6px;display:flex;justify-content:space-between}
+.gcard h3 small{font:400 14px Inter;color:var(--mute)}
+.gcard p{margin:0;color:var(--mute);font-size:15px}
+.fests{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.fests .card{scroll-snap-align:start}
+/* detail */
+#detail{padding-block:24px 64px}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--mute);text-decoration:none;font:500 15px Inter;min-height:44px}
+.back:hover{color:var(--ink)}
+.dhero{display:grid;gap:32px;align-items:start;margin-top:8px}
+@media(min-width:900px){.dhero{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+.dimg{border-radius:6px;overflow:hidden;aspect-ratio:16/10;background:var(--panel)}
+.dimg img,.dimg svg{display:block;width:100%;height:100%;object-fit:cover}
+.dinfo h1{font-size:clamp(32px,4vw,46px);margin:10px 0 16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:20px 0}
+.facts div{background:#fff;padding:14px 16px;box-shadow:0 0 0 .5px var(--line)}
+.facts dt{font:500 13px Inter;color:var(--mute)}
+.facts dd{margin:2px 0 0;font:500 16px Inter}
+.facts a{color:var(--trance)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn.line{background:#fff;color:var(--ink);border:1px solid #c9c6c3}
+.dgrid{display:grid;gap:40px;margin-top:48px}
+@media(min-width:900px){.dgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.dgrid h2{font-size:26px;margin-bottom:14px}
+.lineup{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.lineup li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font:500 15px Inter}
+.tt{width:100%;border-collapse:collapse;font-size:15px}
+.tt td{padding:10px 8px;border-bottom:1px solid var(--line)}
+.tt td:first-child{white-space:nowrap;color:var(--mute);width:1%;font-variant-numeric:tabular-nums}
+.note2{color:var(--mute);font-size:15px;margin:0}
+.desc{font-size:17px;max-width:62ch}
+/* footer */
+footer{background:var(--ink);color:#e9e7e4;padding-block:48px calc(32px + env(safe-area-inset-bottom,0px))}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+footer h4{font:600 15px Inter;margin:0 0 10px;color:#fff}
+footer p,footer a{color:#bdbab6;font-size:15px;margin:0 0 6px}
+footer a:hover{color:#fff}
+.small{margin-top:36px;font-size:13px;color:#8d8a86}
 </style>
-</head><body>
+</head>
+<body>
 
-<div class="band"><div class="wrap">
-  <div class="top">
-    <div>
-      <h1>Dance Agenda NL</h1>
-      <p class="lead">House, hard house, trance en techno in Nederland, van clubnacht tot festival. Elk feest linkt naar de pagina waar het gecontroleerd is.</p>
+<header><div class="wrap"><nav aria-label="Hoofdmenu">
+  <a class="logo" href="#top"><span class="dots" aria-hidden="true"><i style="--c:var(--accent)"></i><i style="--c:var(--trance)"></i><i style="--c:var(--techno)"></i></span>Dance Agenda NL</a>
+  <div class="links">
+    <a href="#agenda" data-preset="all">Agenda</a>
+    <a href="#agenda" data-preset="weekend">Dit weekend</a>
+    <a href="#festivals">Festivals</a>
+    <a href="#steden">Steden</a>
+    <a href="#genres">Genres</a>
+    <a href="#over">Over</a>
+  </div>
+  <a class="btn" href="#agenda" data-focus="q">Zoek een feest</a>
+</nav></div></header>
+
+<section id="detail" hidden><div class="wrap" id="detailBody"></div></section>
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Waar ga jij dit weekend dansen?</h1>
+    <div class="rule"></div>
+    <p>Alle house, hard house, trance en techno feesten in Nederland op één plek. Van kleine clubnacht tot groot festival, elke week bijgewerkt.</p>
+    <div class="ctas">
+      <a class="btn" href="#agenda" data-preset="weekend">Bekijk dit weekend</a>
+      <a class="btn ghost" href="#agenda" data-preset="all">Hele agenda →</a>
     </div>
-    <div class="count"><b id="cnt">0</b>feesten gevonden</div>
+    <div class="stats"><div><b id="sAll">0</b>feesten</div><div><b id="sCity">0</b>steden</div><div><b id="sFest">0</b>festivals</div></div>
   </div>
-
-  <div class="filters" id="genres"></div>
-  <div class="filters">
-    <select id="region" aria-label="Regio"></select>
-    <select id="type" aria-label="Soort">
-      <option value="">Clubnachten en festivals</option>
-      <option value="club">Alleen clubnachten</option>
-      <option value="fest">Alleen festivals</option>
-    </select>
-    <input id="q" type="search" placeholder="Zoek op naam, artiest, club of stad" aria-label="Zoeken">
-    <button class="reset" id="reset" type="button">Alles wissen</button>
+  <div class="collage" aria-hidden="false">
+    <div class="ph ph1" aria-hidden="true"><svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1631"/><stop offset="1" stop-color="#3a1f4d"/></linearGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="300" height="260" fill="url(#g1)"/><g opacity=".7"><path d="M60 0 L20 260 L100 260Z" fill="url(#beam)" style="mix-blend-mode:screen"/><path d="M150 0 L120 260 L200 260Z" fill="url(#beam)"/><path d="M240 0 L210 260 L290 260Z" fill="url(#beam)"/></g><g fill="#f06a6a"><circle cx="60" cy="8" r="5"/><circle cx="150" cy="8" r="5" fill="#5fb3ff"/><circle cx="240" cy="8" r="5" fill="#7ed39a"/></g><rect x="100" y="150" width="100" height="30" rx="3" fill="#120d22"/><rect x="112" y="156" width="28" height="18" rx="9" fill="#2a2240"/><rect x="160" y="156" width="28" height="18" rx="9" fill="#2a2240"/><g fill="#0b0816"><circle cx="150" cy="128" r="12"/><path d="M134 150 q16 -14 32 0 v6 h-32z"/><g id="crowd"><circle cx="20" cy="212" r="13"/><path d="M0 260 q20 -48 40 0z"/><circle cx="62" cy="206" r="14"/><path d="M40 260 q22 -56 44 0z"/><path d="M52 200 l-12 -34 l6 -2 l12 30z"/><circle cx="104" cy="214" r="12"/><path d="M86 260 q18 -46 36 0z"/><circle cx="146" cy="208" r="14"/><path d="M124 260 q22 -54 44 0z"/><path d="M156 202 l14 -36 l6 3 l-12 34z"/><circle cx="190" cy="212" r="13"/><path d="M170 260 q20 -50 40 0z"/><circle cx="232" cy="205" r="14"/><path d="M210 260 q22 -56 44 0z"/><path d="M222 199 l-10 -38 l6 -1 l10 34z"/><circle cx="276" cy="212" r="13"/><path d="M256 260 q20 -50 40 0z"/></g></g></svg></div>
+    <div class="ph ph2" aria-hidden="true"><svg viewBox="0 0 200 260" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb37a"/><stop offset=".55" stop-color="#f06a6a"/><stop offset="1" stop-color="#6d3f7a"/></linearGradient></defs><rect width="200" height="260" fill="url(#g2)"/><circle cx="100" cy="120" r="38" fill="#ffe0b0" opacity=".9"/><path d="M0 170 q50 -30 100 -8 t100 -6 v104 h-200z" fill="#4a2d5e"/><g fill="#24152f"><rect x="40" y="150" width="120" height="8"/><rect x="48" y="104" width="6" height="46"/><rect x="146" y="104" width="6" height="46"/><path d="M44 104 h112 l-6 -10 h-100z"/><circle cx="22" cy="226" r="11"/><path d="M4 260 q18 -44 36 0z"/><circle cx="62" cy="222" r="12"/><path d="M42 260 q20 -48 40 0z"/><path d="M70 216 l10 -30 l5 2 l-9 30z"/><circle cx="104" cy="226" r="11"/><path d="M86 260 q18 -44 36 0z"/><circle cx="144" cy="220" r="12"/><path d="M124 260 q20 -48 40 0z"/><path d="M136 214 l-8 -32 l5 -1 l9 30z"/><circle cx="184" cy="226" r="11"/><path d="M166 260 q18 -44 36 0z"/></g></svg></div>
+    <button class="pin p1" type="button" data-quick="techno|Amsterdam" style="--c:var(--techno)"><i></i>Techno in Amsterdam</button>
+    <button class="pin p2" type="button" data-quick="trance|" style="--c:var(--trance)"><i></i>Trance-avonden</button>
+    <button class="pin p3" type="button" data-quick="hardhouse|" style="--c:var(--hardhouse)"><i></i>Hard house deze maand</button>
   </div>
+</div>
 
-  <div class="strip" id="strip"></div>
-  <div id="list"></div>
-
-  <p class="note"><span id="upd"></span> De agenda wordt elke week automatisch bijgewerkt vanuit de agenda's van clubs en organisatoren. Het genre wordt ingeschat op basis van organisator en line-up; bij "genre?" is dat nog niet gecontroleerd. Check altijd de bron voor tickets en wijzigingen.</p>
+<div class="bar" id="agenda-bar"><div class="wrap">
+  <div class="row">
+    <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Zoek op feest, artiest, club of stad" aria-label="Zoeken"></label>
+    <select id="city" aria-label="Stad"></select>
+    <div class="seg" role="group" aria-label="Wanneer" id="when"></div>
+  </div>
+  <div class="chips" id="genreChips"></div>
 </div></div>
+
+<section id="agenda"><div class="wrap">
+  <div class="head"><div><h2 id="resTitle">Agenda</h2><p class="sub" id="resSub"></p></div>
+    <select id="type" aria-label="Soort"><option value="">Clubnachten en festivals</option><option value="club">Alleen clubnachten</option><option value="fest">Alleen festivals</option></select></div>
+  <div class="grid" id="list"></div>
+  <div class="more"><button class="btn" id="moreBtn" type="button" hidden>Meer feesten laden</button></div>
+</div></section>
+
+<section class="soft" id="steden"><div class="wrap">
+  <h2>Uitgaan per stad</h2><p class="sub">Kies je stad en zie direct wat er te doen is.</p>
+  <div class="tiles" id="cityTiles"></div>
+</div></section>
+
+<section id="genres"><div class="wrap">
+  <h2>Kies je sound</h2><p class="sub">Vier genres, van warme grooves tot snelle kicks.</p>
+  <div class="genres" id="genreCards"></div>
+</div></section>
+
+<section class="soft" id="festivals"><div class="wrap">
+  <div class="head"><div><h2>Festivals die eraan komen</h2><p class="sub">De grote dagen van het jaar, op datum.</p></div>
+  <a class="btn ghost" href="#agenda" data-preset="fest">Alle festivals →</a></div>
+  <div class="fests" id="festList"></div>
+</div></section>
+</main>
+
+<footer id="over"><div class="wrap">
+  <div class="fgrid">
+    <div><h4>Dance Agenda NL</h4><p>Een onafhankelijk overzicht van house, hard house, trance en techno in Nederland. Elk feest linkt naar de officiële pagina of ticketverkoop.</p></div>
+    <div><h4>Hoe we bijwerken</h4><p>Elke maandag haalt een script de agenda's van clubs en organisatoren op. Het genre wordt ingeschat op basis van organisator en line-up.</p></div>
+    <div><h4>Feest missen of fout zien?</h4><p><a href="https://github.com/bvanijken2026/dance-agenda-nl/issues/new">Meld het hier</a></p><p><a href="https://github.com/bvanijken2026/dance-agenda-nl">Broncode op GitHub</a></p></div>
+  </div>
+  <p class="small" id="upd"></p>
+</div></footer>
 
 <script>
 {
-const G={house:'House',hardhouse:'Hard house',trance:'Trance',techno:'Techno'};
-let E=[];
+const G={house:['House','Warme grooves, disco en deep house tot tech house.'],hardhouse:['Hard house','Snelle, harde bounce en hard groove: de nieuwe golf.'],trance:['Trance','Euforische melodieën, van uplifting tot psytrance.'],techno:['Techno','Donker, hypnotiserend en rauw, van club tot loods.']};
 const MN=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
 const DN=['zo','ma','di','wo','do','vr','za'];
-const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
-const mk=s=>s.slice(0,7);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let months=[];
-function buildMonths(){months=[];const t=new Date();for(let i=0;i<12;i++){const d=new Date(t.getFullYear(),t.getMonth()+i,1);months.push(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'))}}
-
-const st={g:new Set(),r:'',t:'',q:'',m:''};
+const PAGE=24;
 const $=id=>document.getElementById(id);
-$('genres').innerHTML=Object.entries(G).map(([k,l])=>`<button class="chip" type="button" data-g="${k}" aria-pressed="false" style="--c:var(--${k})">${l}</button>`).join('');
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=new Date();today.setHours(0,0,0,0);const T=iso(today);
+let E=[],ALL=[];
+const st={q:'',city:'',when:'all',g:new Set(),type:'',shown:PAGE};
 
-const today=new Date();today.setHours(0,0,0,0);
-const match=(e,skipMonth)=>{
-  if(pd(e.e||e.s)<today)return false;
-  if(st.g.size&&!e.g.some(g=>st.g.has(g)))return false;
-  if(st.r&&e.r!==st.r)return false;
-  if(st.t==='club'&&e.f)return false;
-  if(st.t==='fest'&&!e.f)return false;
-  if(st.q){const h=(e.n+' '+e.v+' '+e.c).toLowerCase();if(!h.includes(st.q.toLowerCase()))return false}
-  if(!skipMonth&&st.m&&mk(e.s)!==st.m)return false;
-  return true};
-
+function range(){
+  if(st.when==='today')return[T,T];
+  if(st.when==='weekend'){const wd=today.getDay(),s=new Date(today);if(wd>=1&&wd<=5)s.setDate(s.getDate()+5-wd);const e=new Date(s);e.setDate(s.getDate()+(wd===0?0:wd===6?1:2));return[iso(s),iso(e)]}
+  if(st.when==='month'){const e=new Date(today.getFullYear(),today.getMonth()+1,0);return[T,iso(e)]}
+  return[T,'9999'];
+}
+function match(e){
+  const[a,b]=range();
+  if((e.end||e.start)<a||e.start>b)return false;
+  if(st.city&&e.city!==st.city)return false;
+  if(st.g.size&&!e.genres.some(g=>st.g.has(g)))return false;
+  if(st.type==='club'&&e.festival)return false;
+  if(st.type==='fest'&&!e.festival)return false;
+  if(st.q){const h=(e.name+' '+(e.venue||'')+' '+(e.city||'')).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
+  return true;
+}
+function card(e){
+  const d=pd(e.start),de=e.end?pd(e.end):null;
+  const sub=de?`${DN[d.getDay()]}–${DN[de.getDay()]}`:DN[d.getDay()];
+  const mon=MN[d.getMonth()].slice(0,3);
+  const where=[e.venue,e.city].filter(Boolean).map(esc).join(', ');
+  return `<a class="card" href="#feest-${esc(e.id)}"><div class="date"><b>${d.getDate()}</b><span>${mon} · ${sub}</span></div><div><h3>${esc(e.name)}</h3><p class="where">${where}</p><div class="tags">${e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g][0]}</span>`:'').join('')}${e.festival?'<span class="tag f">Festival</span>':''}${e.genre_zeker===false?'<span class="tag f" title="Genre automatisch ingeschat">genre?</span>':''}</div></div></a>`;
+}
 function render(){
-  const base=E.filter(e=>match(e,true));
-  $('strip').innerHTML=months.map(m=>{
-    const es=base.filter(e=>mk(e.s)===m);const[y,mm]=m.split('-');
-    return `<button class="mo" type="button" data-m="${m}" aria-pressed="${st.m===m}" aria-label="${MN[mm-1]} ${y}, ${es.length} feesten"><div class="stack">${es.map(e=>`<i style="--c:var(--${e.g[0]})" title="${esc(e.n)}"></i>`).join('')}</div><span>${MN[mm-1].slice(0,3)}</span><small>${es.length}</small></button>`}).join('');
-  const list=E.filter(e=>match(e,false)).sort((a,b)=>a.s.localeCompare(b.s));
-  $('cnt').textContent=list.length;
-  if(!list.length){$('list').innerHTML='<p class="empty">Geen feesten met deze filters. Probeer een ander genre of een andere regio.</p>';return}
+  const list=E.filter(match);
+  const label={all:'Hele agenda',today:'Vandaag',weekend:'Dit weekend',month:'Deze maand'}[st.when];
+  $('resTitle').textContent=(st.type==='fest'?'Festivals':label)+(st.city?' in '+st.city:'');
+  const gs=[...st.g].map(g=>G[g][0]).join(', ');
+  $('resSub').textContent=`${list.length} ${list.length===1?'feest':'feesten'}${gs?' · '+gs:''}`;
+  if(!list.length){$('list').innerHTML='<p class="empty">Geen feesten gevonden met deze filters. Probeer een andere stad of periode, of <button class="clear" type="button" data-reset>wis alle filters</button>.</p>';$('moreBtn').hidden=true;return}
   let out='',cur='';
-  for(const e of list){
-    const m=mk(e.s);if(m!==cur){cur=m;const[y,mm]=m.split('-');out+=`<h2 class="month">${MN[mm-1]} ${y}</h2>`}
-    const d=pd(e.s),de=e.e?pd(e.e):null;
-    const sub=de?`t/m ${DN[de.getDay()]} ${de.getDate()}${de.getMonth()!==d.getMonth()?' '+MN[de.getMonth()].slice(0,3):''}`:DN[d.getDay()];
-    const where=!e.v||e.v===e.c?esc(e.c||''):`${esc(e.v)}${e.c?', '+esc(e.c):''}`;
-    out+=`<article class="ev"><div class="d">${d.getDate()}<small>${sub}</small></div><div><p class="n">${esc(e.n)}</p><p class="w">${where} · ${esc(e.r)}</p><div class="tags">${e.g.map(g=>`<span class="tag" style="--c:var(--${g})">${G[g]}</span>`).join('')}${e.f?'<span class="fest">Festival</span>':''}${e.z?'':'<span class="fest" title="Genre automatisch ingeschat">genre?</span>'}</div></div><a class="src" href="${esc(e.u)}" target="_blank" rel="noopener">Bron ↗</a></article>`}
-  $('list').innerHTML=out}
+  for(const e of list.slice(0,st.shown)){const m=e.start.slice(0,7);if(m!==cur&&st.when==='all'){cur=m;const d=pd(e.start);out+=`<div class="mhead">${MN[d.getMonth()]} ${d.getFullYear()}</div>`}out+=card(e)}
+  $('list').innerHTML=out;
+  $('moreBtn').hidden=list.length<=st.shown;
+  $('moreBtn').textContent=`Meer feesten laden (${list.length-st.shown} over)`;
+  syncControls();
+}
+function syncControls(){
+  $('q').value=st.q;$('city').value=st.city;$('type').value=st.type;
+  document.querySelectorAll('#when button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===st.when));
+  document.querySelectorAll('#genreChips .chip[data-g]').forEach(b=>b.setAttribute('aria-pressed',st.g.has(b.dataset.g)));
+}
+function set(p){Object.assign(st,p,{shown:PAGE});render()}
+function reset(){st.q='';st.city='';st.when='all';st.g=new Set();st.type='';st.shown=PAGE;render()}
 
-$('genres').addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;const g=b.dataset.g;st.g.has(g)?st.g.delete(g):st.g.add(g);b.setAttribute('aria-pressed',st.g.has(g));render()});
-$('strip').addEventListener('click',ev=>{const b=ev.target.closest('.mo');if(!b)return;st.m=st.m===b.dataset.m?'':b.dataset.m;render()});
-$('region').addEventListener('change',e=>{st.r=e.target.value;render()});
-$('type').addEventListener('change',e=>{st.t=e.target.value;render()});
-$('q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
-$('reset').addEventListener('click',()=>{st.g.clear();st.r=st.t=st.q=st.m='';$('region').value='';$('type').value='';$('q').value='';document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));render()});
-fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
-  E=d.events.map(e=>({s:e.start,e:e.end||'',n:e.name,v:e.venue||'',c:e.city||'',g:e.genres,f:e.festival,u:e.url,r:e.region||'Onbekend',z:e.genre_zeker!==false}));
-  const regs=[...new Set(E.map(e=>e.r))].sort((a,b)=>(a==='Onbekend')-(b==='Onbekend')||a.localeCompare(b));
-  $('region').innerHTML='<option value="">Heel Nederland</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
-  const u=new Date(d.bijgewerkt);$('upd').textContent=isNaN(u)?'':'Bijgewerkt op '+u.toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'})+'.';
-  buildMonths();render();
+function boot(){
+  const up=E.filter(e=>(e.end||e.start)>=T);E=up;
+  const cities={};E.forEach(e=>{if(e.city)cities[e.city]=(cities[e.city]||0)+1});
+  const byCount=Object.entries(cities).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+  $('city').innerHTML='<option value="">Alle steden</option>'+Object.keys(cities).sort((a,b)=>a.localeCompare(b,'nl')).map(c=>`<option value="${esc(c)}">${esc(c)} (${cities[c]})</option>`).join('');
+  $('cityTiles').innerHTML=byCount.slice(0,12).map(([c,n])=>`<button class="tile" type="button" data-city="${esc(c)}">${esc(c)}<small>${n} ${n===1?'feest':'feesten'}</small></button>`).join('');
+  $('genreCards').innerHTML=Object.entries(G).map(([k,[l,d]])=>`<button class="gcard" type="button" data-only="${k}" style="--c:var(--${k})"><h3>${l}<small>${E.filter(e=>e.genres.includes(k)).length}</small></h3><p>${d}</p></button>`).join('');
+  $('festList').innerHTML=E.filter(e=>e.festival).slice(0,10).map(card).join('')||'<p class="empty">Nog geen festivals bekend.</p>';
+  $('sAll').textContent=E.length;$('sCity').textContent=Object.keys(cities).length;$('sFest').textContent=E.filter(e=>e.festival).length;
+  render();
+}
+
+$('when').innerHTML=[['all','Alles'],['today','Vandaag'],['weekend','Dit weekend'],['month','Deze maand']].map(([k,l])=>`<button type="button" data-w="${k}">${l}</button>`).join('');
+$('genreChips').innerHTML=Object.entries(G).map(([k,[l]])=>`<button class="chip" type="button" data-g="${k}" aria-pressed="false" style="--c:var(--${k})"><i></i>${l}</button>`).join('')+'<button class="clear" type="button" data-reset>Wis filters</button>';
+
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>set({q:e.target.value.trim()}),150)});
+$('city').addEventListener('change',e=>set({city:e.target.value}));
+$('type').addEventListener('change',e=>set({type:e.target.value}));
+$('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
+const go=()=>document.getElementById('agenda').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+document.addEventListener('click',ev=>{
+  const t=ev.target.closest('[data-w],[data-g],[data-reset],[data-city],[data-only],[data-quick],[data-preset],[data-focus]');if(!t)return;
+  if(t.dataset.w)set({when:t.dataset.w});
+  else if(t.dataset.g){const g=t.dataset.g;st.g.has(g)?st.g.delete(g):st.g.add(g);set({})}
+  else if(t.hasAttribute('data-reset'))reset();
+  else if(t.dataset.city){set({city:t.dataset.city,when:'all'});go()}
+  else if(t.dataset.only){st.g=new Set([t.dataset.only]);set({when:'all'});go()}
+  else if(t.dataset.quick){const[g,c]=t.dataset.quick.split('|');st.g=new Set([g]);set({city:c,when:g==='hardhouse'?'month':'all'});go()}
+  else if(t.dataset.preset){const p=t.dataset.preset;if(p==='weekend')set({when:'weekend',type:''});else if(p==='fest')set({when:'all',type:'fest'});else set({when:'all',type:''})}
+  else if(t.dataset.focus){setTimeout(()=>$(t.dataset.focus).focus({preventScroll:true}),400)}
+});
+
+
+const MAPS=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+function art(e){
+  const g=e.genres[0]||'techno',c=getComputedStyle(document.documentElement).getPropertyValue('--'+g).trim()||'#333';
+  let seed=[...e.id].reduce((a,ch)=>a*31+ch.charCodeAt(0)>>>0,7);const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  let bars='';for(let i=0;i<40;i++){const h=20+r()*150;bars+=`<rect x="${i*20+4}" y="${250-h}" width="12" height="${h}" rx="3" fill="#fff" opacity="${.15+r()*.35}"/>`}
+  return `<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(e.name)}"><defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c}"/><stop offset="1" stop-color="#1e1f21"/></linearGradient></defs><rect width="800" height="500" fill="url(#ag)"/><g transform="translate(0,170)">${bars}</g><circle cx="640" cy="120" r="70" fill="#fff" opacity=".12"/></svg>`;
+}
+function showDetail(id){
+  const e=ALL.find(x=>x.id===id);
+  if(!e){location.hash='agenda';return}
+  const d=pd(e.start),de=e.end?pd(e.end):null;
+  const day=d.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+(de?' t/m '+de.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'}):'');
+  const time=e.time_start?`${e.time_start}${e.time_end?' – '+e.time_end:''}`:'Nog niet bekend';
+  const place=[e.venue,e.address||e.city].filter(Boolean).join(', ');
+  const fact=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
+  const ext=(href,label,cls)=>href?`<a class="btn ${cls||''}" href="${esc(href)}" target="_blank" rel="noopener">${label}</a>`:'';
+  const tt=(e.timetable||[]).map(t=>`<tr><td>${esc(t.tijd||t.time||'')}</td><td>${esc(t.artiest||t.artist||'')}${t.zaal?` <span class="note2">· ${esc(t.zaal)}</span>`:''}</td></tr>`).join('');
+  const rel=ALL.filter(x=>x.id!==e.id&&x.city===e.city&&(x.end||x.start)>=T).slice(0,3);
+  $('detailBody').innerHTML=`<a class="back" href="#agenda">← Terug naar de agenda</a>
+  <div class="dhero"><div class="dimg">${e.image?`<img src="${esc(e.image)}" alt="${esc(e.name)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(window.__art))">`:art(e)}</div>
+  <div class="dinfo"><div class="tags">${e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g][0]}</span>`:'').join('')}${e.festival?'<span class="tag f">Festival</span>':''}</div>
+  <h1>${esc(e.name)}</h1>
+  <dl class="facts">${fact('Datum',esc(day))}${fact('Tijd',esc(time))}${fact('Locatie',place?`<a href="${MAPS(place)}" target="_blank" rel="noopener">${esc(place)}</a>`:'')}${fact('Prijs',esc(e.price||''))}${fact('Leeftijd',esc(e.age||''))}</dl>
+  <div class="acts">${e.tickets?ext(e.tickets,'Tickets'):ext(e.url,'Tickets en info')}${ext(e.website,'Website','line')}${ext(e.instagram,'Instagram','line')}${e.tickets&&e.url&&e.url!==e.tickets?ext(e.url,'Bron','line'):''}</div></div></div>
+  <div class="dgrid"><div><h2>Line-up</h2>${(e.lineup||[]).length?`<ul class="lineup">${e.lineup.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:'<p class="note2">De line-up staat nog niet in onze agenda. Kijk op de pagina van de organisator via de knoppen hierboven.</p>'}
+  ${e.description?`<h2 style="margin-top:32px">Over dit feest</h2><p class="desc">${esc(e.description)}</p>`:''}</div>
+  <div><h2>Timetable</h2>${tt?`<div style="overflow-x:auto"><table class="tt">${tt}</table></div>`:'<p class="note2">Nog geen timetable bekend. Die verschijnt meestal een paar dagen voor het feest.</p>'}</div></div>
+  ${rel.length?`<div style="margin-top:56px"><h2>Meer in ${esc(e.city)}</h2><div class="grid">${rel.map(card).join('')}</div></div>`:''}`;
+  window.__art=art(e);
+  document.title=e.name+' · Dance Agenda NL';
+  $('detail').hidden=false;$('top').hidden=true;$('agenda-bar').hidden=true;window.scrollTo(0,0);
+}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith("feest-")&&ALL.length){showDetail(h.slice(6));return}
+  if(!$('detail').hidden){$('detail').hidden=true;$('top').hidden=false;$('agenda-bar').hidden=false;document.title='Dance Agenda NL';const t=document.getElementById(h||'top');if(t)t.scrollIntoView()}
+}
+window.addEventListener('hashchange',route);
+
+const inline=document.getElementById('events-data');
+const load=inline?Promise.resolve(JSON.parse(inline.textContent)):fetch('events.json',{cache:'no-cache'}).then(r=>r.json());
+load.then(d=>{
+  E=d.events;ALL=d.events;
+  const u=new Date(d.bijgewerkt);$('upd').textContent=isNaN(u)?'':'Laatst bijgewerkt op '+u.toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'})+'. Check altijd de officiële pagina voor tickets en wijzigingen.';
+  boot();route();
 }).catch(()=>{$('list').innerHTML='<p class="empty">De agenda kon niet geladen worden. Probeer het later opnieuw.</p>'});
 }
 </script>
-</body></html>
+</body>
+</html>

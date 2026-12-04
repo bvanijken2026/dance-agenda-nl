@@ -1,33 +1,467 @@
 {
-  "_uitleg": "Bronnen die het wekelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false.",
-  "bronnen": [
-    {"naam": "Thuishaven", "url": "https://www.thuishaven.nl/", "stad": "Amsterdam", "dance_only": true, "genres": ["techno", "house"], "actief": true},
-    {"naam": "Shelter", "url": "https://shelteramsterdam.nl/", "stad": "Amsterdam", "dance_only": true, "genres": ["techno", "house"], "actief": true},
-    {"naam": "RADION", "url": "https://radion.amsterdam/", "stad": "Amsterdam", "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "Garage Noord", "url": "https://garagenoord.com/", "stad": "Amsterdam", "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "Toffler", "url": "https://toffler.nl/", "stad": "Rotterdam", "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "Now&Wow", "url": "https://nowandwow.nl/", "stad": "Rotterdam", "dance_only": true, "genres": ["techno", "hardhouse"], "actief": true},
-    {"naam": "BASIS", "url": "https://basisutrecht.nl/", "stad": "Utrecht", "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "Awakenings", "url": "https://www.awakenings.com/en/events/", "stad": null, "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "DGTL", "url": "https://dgtl.nl/", "stad": "Amsterdam", "dance_only": true, "genres": ["techno", "house"], "actief": true},
-    {"naam": "Dekmantel", "url": "https://dekmantel.com/events", "stad": "Amsterdam", "dance_only": true, "genres": ["techno", "house"], "actief": true},
-    {"naam": "Verknipt", "url": "https://verknipt.com/", "stad": null, "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "ALDA", "url": "https://www.alda.nl/", "stad": null, "dance_only": true, "genres": ["trance", "house"], "actief": true},
-    {"naam": "A State of Trance", "url": "https://festival.astateoftrance.com/", "stad": "Rotterdam", "dance_only": true, "genres": ["trance"], "actief": true},
-    {"naam": "Draaimolen", "url": "https://draaimolenfestival.nl/", "stad": "Tilburg", "dance_only": true, "genres": ["techno"], "actief": true},
-    {"naam": "Lentekabinet", "url": "https://lentekabinet.nl/", "stad": "Oostzaan", "dance_only": true, "genres": ["house", "techno"], "actief": true},
-    {"naam": "Mysteryland", "url": "https://www.mysteryland.nl/", "stad": "Haarlemmermeer", "dance_only": true, "genres": ["house", "techno"], "actief": true},
-    {"naam": "Housequake", "url": "https://www.housequake.nl/", "stad": null, "dance_only": true, "genres": ["house"], "actief": true},
-    {"naam": "TivoliVredenburg", "url": "https://www.tivolivredenburg.nl/agenda/", "stad": "Utrecht", "dance_only": false, "actief": true},
-    {"naam": "Melkweg", "url": "https://www.melkweg.nl/nl/agenda/", "stad": "Amsterdam", "dance_only": false, "actief": true},
-    {"naam": "Paradiso", "url": "https://www.paradiso.nl/", "stad": "Amsterdam", "dance_only": false, "actief": true},
-    {"naam": "013", "url": "https://www.013.nl/programma", "stad": "Tilburg", "dance_only": false, "actief": true},
-    {"naam": "Effenaar", "url": "https://www.effenaar.nl/agenda", "stad": "Eindhoven", "dance_only": false, "actief": true},
-    {"naam": "AFAS Live", "url": "https://www.afaslive.nl/agenda", "stad": "Amsterdam", "dance_only": false, "actief": true},
-    {"naam": "Ziggo Dome", "url": "https://www.ziggodome.nl/agenda", "stad": "Amsterdam", "dance_only": false, "actief": true},
-    {"naam": "Ahoy", "url": "https://www.ahoy.nl/agenda", "stad": "Rotterdam", "dance_only": false, "actief": true},
-    {"naam": "Luxor Live", "url": "https://www.luxorlive.nl/agenda", "stad": "Arnhem", "dance_only": false, "actief": true},
-    {"naam": "Doornroosje", "url": "https://www.doornroosje.nl/agenda/", "stad": "Nijmegen", "dance_only": false, "actief": true},
-    {"naam": "Maassilo", "url": "https://maassilo.com/agenda/", "stad": "Rotterdam", "dance_only": false, "actief": true}
-  ]
+ "_uitleg": "Bronnen die het wekelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren.",
+ "bronnen": [
+  {
+   "naam": "Thuishaven",
+   "url": "https://www.thuishaven.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Shelter",
+   "url": "https://shelteramsterdam.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "RADION",
+   "url": "https://radion.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Garage Noord",
+   "url": "https://garagenoord.com/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Toffler",
+   "url": "https://toffler.nl/",
+   "stad": "Rotterdam",
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Now&Wow",
+   "url": "https://nowandwow.nl/",
+   "stad": "Rotterdam",
+   "dance_only": true,
+   "genres": [
+    "techno",
+    "hardhouse"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "BASIS",
+   "url": "https://basisutrecht.nl/",
+   "stad": "Utrecht",
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Awakenings",
+   "url": "https://www.awakenings.com/en/events/",
+   "stad": null,
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "DGTL",
+   "url": "https://dgtl.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Dekmantel",
+   "url": "https://dekmantel.com/events",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Verknipt",
+   "url": "https://verknipt.com/",
+   "stad": null,
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "ALDA",
+   "url": "https://www.alda.nl/",
+   "stad": null,
+   "dance_only": true,
+   "genres": [
+    "trance",
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "A State of Trance",
+   "url": "https://festival.astateoftrance.com/",
+   "stad": "Rotterdam",
+   "dance_only": true,
+   "genres": [
+    "trance"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Draaimolen",
+   "url": "https://draaimolenfestival.nl/",
+   "stad": "Tilburg",
+   "dance_only": true,
+   "genres": [
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Lentekabinet",
+   "url": "https://lentekabinet.nl/",
+   "stad": "Oostzaan",
+   "dance_only": true,
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Mysteryland",
+   "url": "https://www.mysteryland.nl/",
+   "stad": "Haarlemmermeer",
+   "dance_only": true,
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "Housequake",
+   "url": "https://www.housequake.nl/",
+   "stad": null,
+   "dance_only": true,
+   "genres": [
+    "house"
+   ],
+   "actief": true
+  },
+  {
+   "naam": "TivoliVredenburg",
+   "url": "https://www.tivolivredenburg.nl/agenda/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Melkweg",
+   "url": "https://www.melkweg.nl/nl/agenda/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Paradiso",
+   "url": "https://www.paradiso.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "013",
+   "url": "https://www.013.nl/programma",
+   "stad": "Tilburg",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Effenaar",
+   "url": "https://www.effenaar.nl/agenda",
+   "stad": "Eindhoven",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "AFAS Live",
+   "url": "https://www.afaslive.nl/agenda",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Ziggo Dome",
+   "url": "https://www.ziggodome.nl/agenda",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Ahoy",
+   "url": "https://www.ahoy.nl/agenda",
+   "stad": "Rotterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Luxor Live",
+   "url": "https://www.luxorlive.nl/agenda",
+   "stad": "Arnhem",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Doornroosje",
+   "url": "https://www.doornroosje.nl/agenda/",
+   "stad": "Nijmegen",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Maassilo",
+   "url": "https://maassilo.com/agenda/",
+   "stad": "Rotterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Het Sieraad",
+   "url": "https://hetsieraad.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "Toekomstmuziek",
+   "url": "https://toekomstmuziek.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "house",
+    "techno"
+   ]
+  },
+  {
+   "naam": "Westweelde",
+   "url": "https://westweelde.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "trance"
+   ]
+  },
+  {
+   "naam": "Q-Factory",
+   "url": "https://www.qfactory-amsterdam.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "BRET",
+   "url": "https://bret.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Club John Doe",
+   "url": "https://clubjohndoe.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Parallel",
+   "url": "https://parallel.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "Doka",
+   "url": "https://doka.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Lofi",
+   "url": "https://lofi.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "Radio Radio",
+   "url": "https://radioradio.amsterdam/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "house",
+    "techno"
+   ]
+  },
+  {
+   "naam": "Gietijzer",
+   "url": "https://gietijzer.nl/",
+   "stad": "Utrecht",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Club Organza",
+   "url": "https://cluborganza.nl/",
+   "stad": "Breukelen",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Mezz",
+   "url": "https://www.mezz.nl/",
+   "stad": "Breda",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Nobel",
+   "url": "https://nobelleiden.nl/",
+   "stad": "Leiden",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Wibar",
+   "url": "https://wibar.nl/",
+   "stad": "Leiden",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Hedon",
+   "url": "https://www.hedon-zwolle.nl/",
+   "stad": "Zwolle",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Complex Maastricht",
+   "url": "https://complexmaastricht.nl/",
+   "stad": "Maastricht",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "De Vasim",
+   "url": "https://devasim.nl/",
+   "stad": "Nijmegen",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "De Graanfabriek",
+   "url": "https://degraanfabriek.nl/",
+   "stad": "Groningen",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Luminosity",
+   "url": "https://luminosity-events.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "trance"
+   ]
+  },
+  {
+   "naam": "Free Your Mind",
+   "url": "https://freeyourmindfestival.nl/",
+   "stad": "Amsterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
+  },
+  {
+   "naam": "Tegendraads",
+   "url": "https://wijzijntegendraads.nl/",
+   "stad": "Den Bosch",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "hardhouse"
+   ]
+  }
+ ]
 }

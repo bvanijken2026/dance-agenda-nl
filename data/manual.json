@@ -2,6 +2,85 @@
  {
   "start": "2026-12-04",
   "end": null,
+  "name": "BASIS: Luca Agnelli, Jo3y3t, BP-EM, Ultimo",
+  "venue": "Basis",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578197/basis-luca-agnelli-jo3y3t-bp-em-ultimo",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Disco Biscuit",
+  "venue": "Toekomstmuziek",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582298/disco-biscuit",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "HouseRules",
+  "venue": "Escape",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/579119/houserules",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "In The Kitchen by D-Rachid",
+  "venue": "Basement",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582312/in-the-kitchen-by-d-rachid",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Joris Voorn, Nicky Elisabeth",
+  "venue": "TivoliVredenburg",
+  "city": "Utrecht",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/573525/joris-voorn-nicky-elisabeth",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Kult Funktion x BRET",
+  "venue": "BRET",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/kult-funktion-x-bret-bret-2026-12-04",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
   "name": "PIV presents: Octave One",
   "venue": "Bajes Amsterdam",
   "city": "Amsterdam",
@@ -11,6 +90,32 @@
   ],
   "festival": false,
   "url": "https://www.technoairlines.com/event/piv-presents-octave-one-bajes-amsterdam-2026-12-04",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Sam Alfred (all night)",
+  "venue": "Shelter",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/sam-alfred-all-night-shelter-2026-12-04",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Soulkitchen invites: NAYA",
+  "venue": "Soulkitchen",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581178/soulkitchen-invites-naya",
   "source": "handmatig"
  },
  {
@@ -27,42 +132,16 @@
   "source": "handmatig"
  },
  {
-  "start": "2026-12-04",
-  "end": null,
-  "name": "BASIS: Luca Agnelli, Jo3y3t, BP-EM, Ultimo",
-  "venue": "Basis",
-  "city": "Utrecht",
-  "genres": [
-   "techno"
-  ],
-  "festival": false,
-  "url": "https://www.djguide.nl/party.p/578197/basis-luca-agnelli-jo3y3t-bp-em-ultimo",
-  "source": "handmatig"
- },
- {
   "start": "2026-12-05",
   "end": null,
-  "name": "Thuishaven with Bart Skils 5HRS",
-  "venue": "Thuishaven",
+  "name": "15 Years of Vantara Vichitra Records",
+  "venue": "Toekomstmuziek",
   "city": "Amsterdam",
   "genres": [
-   "techno"
+   "trance"
   ],
   "festival": false,
-  "url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
-  "source": "handmatig"
- },
- {
-  "start": "2026-12-05",
-  "end": null,
-  "name": "Vieze Asbak b2b Kruelty All Day Long",
-  "venue": "AFAS Live",
-  "city": "Amsterdam",
-  "genres": [
-   "hardhouse"
-  ],
-  "festival": false,
-  "url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/",
+  "url": "https://www.djguide.nl/party.p/579205/15-years-of-vantara-vichitra-records-amsterdam",
   "source": "handmatig"
  },
  {
@@ -81,6 +160,58 @@
  {
   "start": "2026-12-05",
   "end": null,
+  "name": "Indruipen x Zwolle",
+  "venue": "Hedon",
+  "city": "Zwolle",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/574518/indruipen-x-zwolle",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Ponyclub w/ Janis Zielinski & Jessie Dols",
+  "venue": "Wibar",
+  "city": "Leiden",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/579770/ponyclub-w-janis-zielinski-jessie-dols",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Stuck in a Loop with POLAR & Subgate",
+  "venue": "Club John Doe",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/570853/saturday",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Thuishaven with Bart Skils 5HRS",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
   "name": "Transcend ft. Vladimir Dubyshkin + Jessie Dols",
   "venue": "Luxor Live",
   "city": "Arnhem",
@@ -89,6 +220,59 @@
   ],
   "festival": false,
   "url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Vieze Asbak b2b Kruelty All Day Long",
+  "venue": "AFAS Live",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-11",
+  "end": null,
+  "name": "BASIS: BØĘRY, D|K|OXY, Jaz Jagers, SEMPLIFIER",
+  "venue": "Basis",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/576647/basis-bry-d-k-oxy-jaz-jagers-semplifier",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-11",
+  "end": null,
+  "name": "Hotline presents Kyle Starkey (all night long)",
+  "venue": "Complex",
+  "city": "Maastricht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-11",
+  "end": null,
+  "name": "HRMNY presents: Rose Ringed (all night)",
+  "venue": "TivoliVredenburg",
+  "city": "Utrecht",
+  "genres": [
+   "techno",
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/580306/hrmny-presents-rose-ringed-all-night",
   "source": "handmatig"
  },
  {
@@ -105,17 +289,29 @@
   "source": "handmatig"
  },
  {
-  "start": "2026-12-11",
+  "start": "2026-12-12",
   "end": null,
-  "name": "Hotline presents Kyle Starkey (all night long)",
-  "venue": "Complex",
-  "city": "Maastricht",
+  "name": "Motion: AUTOFLOWER b2b Freddi, Olivia Lensen, Lumine",
+  "venue": "Het Sieraad",
+  "city": "Amsterdam",
   "genres": [
-   "techno"
+   "hardhouse",
+   "trance"
   ],
   "festival": false,
-  "url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long",
-  "source": "handmatig"
+  "url": "https://www.djguide.nl/party.p/580504/autoflower-freddi-olivia-lensen-and-lumine",
+  "source": "handmatig",
+  "time_start": "23:00",
+  "time_end": "05:00",
+  "address": "Postjesweg 1, Amsterdam",
+  "lineup": [
+   "AUTOFLOWER b2b Freddi (3 uur)",
+   "Olivia Lensen",
+   "Lumine"
+  ],
+  "price": "€22,50",
+  "age": "18+",
+  "description": "Hard house, trance en alles daartussen."
  },
  {
   "start": "2026-12-12",
@@ -147,27 +343,14 @@
  {
   "start": "2026-12-19",
   "end": null,
-  "name": "Luminosity 19 Year Anniversary",
-  "venue": "Q-Factory",
-  "city": "Amsterdam",
-  "genres": [
-   "trance"
-  ],
-  "festival": false,
-  "url": "https://trance-family.com/a-state-of-trance-festival-2027/",
-  "source": "handmatig"
- },
- {
-  "start": "2026-12-19",
-  "end": null,
-  "name": "Soenda presents: DIØN All Day Long",
-  "venue": "KABUL à GoGo",
+  "name": "BASIS: BURNR, Nova Blue, Unregular, ZUKE",
+  "venue": "Basis",
   "city": "Utrecht",
   "genres": [
-   "hardhouse"
+   "techno"
   ],
   "festival": false,
-  "url": "https://www.podiuminfo.nl/concert/502214/Soenda-Presents-DION-All-Day-Long/KABUL-a-GoGo/",
+  "url": "https://www.djguide.nl/party.p/578992/basis-burnr-nova-blue-unregular-zuke",
   "source": "handmatig"
  },
  {
@@ -181,6 +364,48 @@
   ],
   "festival": false,
   "url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-19",
+  "end": null,
+  "name": "Luminosity presents This Is Trance!",
+  "venue": "Q-Factory",
+  "city": "Amsterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/551089/luminosity-pres.-this-is-trance-2026",
+  "source": "handmatig",
+  "time_start": "14:00",
+  "time_end": "23:30",
+  "address": "Atlantisplein 1, Amsterdam",
+  "lineup": [
+   "Billy Gillies",
+   "Bryan Kearney",
+   "John O'Callaghan",
+   "Nitrous Oxide",
+   "Solarstone",
+   "Ferry Tayle",
+   "Nitrous Oxide (Anjunabeats classics)",
+   "Signum",
+   "The Thrillseekers"
+  ],
+  "price": "€43,50",
+  "website": "https://luminosity-events.nl"
+ },
+ {
+  "start": "2026-12-19",
+  "end": null,
+  "name": "Soenda presents: DIØN All Day Long",
+  "venue": "KABUL à GoGo",
+  "city": "Utrecht",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/502214/Soenda-Presents-DION-All-Day-Long/KABUL-a-GoGo/",
   "source": "handmatig"
  },
  {
@@ -198,6 +423,32 @@
   "source": "handmatig"
  },
  {
+  "start": "2026-12-26",
+  "end": null,
+  "name": "Christmas Trance Party",
+  "venue": "Club Organza",
+  "city": "Breukelen",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/579260/christmas-trance-party",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-26",
+  "end": null,
+  "name": "Superstrings: Back To Earth",
+  "venue": "De Vasim",
+  "city": "Nijmegen",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/576796/superstrings-back-to-earth",
+  "source": "handmatig"
+ },
+ {
   "start": "2026-12-27",
   "end": null,
   "name": "Housequake's History of House Tour",
@@ -211,6 +462,31 @@
   "source": "handmatig"
  },
  {
+  "start": "2026-12-29",
+  "end": null,
+  "name": "Superstrings & Friends",
+  "venue": "TivoliVredenburg",
+  "city": "Utrecht",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578643/superstrings-friends",
+  "source": "handmatig",
+  "time_start": "19:00",
+  "time_end": "00:30",
+  "address": "Vredenburgkade 11, Utrecht",
+  "lineup": [
+   "Superstrings",
+   "Fiene",
+   "S3PPA",
+   "Deveraux"
+  ],
+  "price": "€27,00 + fees",
+  "age": "18+",
+  "website": "https://www.tivolivredenburg.nl"
+ },
+ {
   "start": "2026-12-31",
   "end": null,
   "name": "Free Your Mind x Teletech NYE",
@@ -221,7 +497,24 @@
   ],
   "festival": false,
   "url": "https://www.djguide.nl/party.p/575900/free-your-mind-x-teletech-new-years-eve",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "20:00",
+  "time_end": "07:00",
+  "address": "Johan Cruijff Boulevard 590, Amsterdam",
+  "lineup": [
+   "Dyen",
+   "Kirsty",
+   "Myu:sa",
+   "Onlynumbers",
+   "Restricted",
+   "Slvl",
+   "Ush",
+   "Winson",
+   "Yoshiko"
+  ],
+  "price": "€70,50 (uitverkocht)",
+  "tickets": "https://freeyourmindfestival.nl/events/fym-x-teletech-new-years",
+  "website": "https://freeyourmindfestival.nl"
  },
  {
   "start": "2026-12-31",
@@ -257,11 +550,33 @@
   "venue": "Brabanthallen",
   "city": "Den Bosch",
   "genres": [
-   "techno"
+   "techno",
+   "hardhouse"
   ],
   "festival": true,
   "url": "https://www.djguide.nl/party.p/574302/tegendraads-indoor-2027",
-  "source": "handmatig"
+  "source": "handmatig",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "address": "Diezekade 2, Den Bosch",
+  "lineup": [
+   "Alignment",
+   "Blnk b2b Titi",
+   "Dyen (Oorsprong set 2.0)",
+   "Kobosil",
+   "Rowin",
+   "Slvl",
+   "Vieze Asbak",
+   "DJ Guestlist",
+   "Franck",
+   "Iosio",
+   "Luka",
+   "Trancy",
+   "Ueberrest"
+  ],
+  "price": "€64,00 + fees",
+  "tickets": "https://indoor.wijzijntegendraads.nl/16540e921617424e948fe9861ca3c104/tickets",
+  "website": "https://wijzijntegendraads.nl"
  },
  {
   "start": "2027-01-15",
@@ -291,6 +606,19 @@
   "source": "handmatig"
  },
  {
+  "start": "2027-01-16",
+  "end": null,
+  "name": "Unregular Invites",
+  "venue": "Mezz",
+  "city": "Breda",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/580824/unregular-invites",
+  "source": "handmatig"
+ },
+ {
   "start": "2027-01-17",
   "end": null,
   "name": "DIØN b2b Alignment",
@@ -304,6 +632,58 @@
   "source": "handmatig"
  },
  {
+  "start": "2027-01-22",
+  "end": null,
+  "name": "Hotline presents Azzurro, Kellar, Luca vd Hombergh, KeyKey",
+  "venue": "Complex",
+  "city": "Maastricht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582916/hotline-presents-azzurro-kellar-luca-vd-hombergh-keykey",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-23",
+  "end": null,
+  "name": "DJ Rens & Digitalia: Dance and Trance",
+  "venue": "Podium 10",
+  "city": "Bladel",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582226/dj-rens-digitalia-dance-and-trance",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-29",
+  "end": null,
+  "name": "Luminosity presents Markus Schulz (open to close)",
+  "venue": "Westweelde",
+  "city": "Amsterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581748/luminosity-pres.-markus-schulz-open-to-close-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-30",
+  "end": null,
+  "name": "Full Moon: White Moon",
+  "venue": "Gietijzer",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/580761/white-moon",
+  "source": "handmatig"
+ },
+ {
   "start": "2027-01-30",
   "end": null,
   "name": "Tony Junior presents",
@@ -314,6 +694,19 @@
   ],
   "festival": false,
   "url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-02-13",
+  "end": null,
+  "name": "Friends4Trance 5th Anniversary",
+  "venue": "The Spot",
+  "city": "Bussum",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/558855/friends4trance-5th-anniversary",
   "source": "handmatig"
  },
  {
@@ -331,6 +724,32 @@
   "source": "handmatig"
  },
  {
+  "start": "2027-02-19",
+  "end": null,
+  "name": "Erick E (all night)",
+  "venue": "Nobel",
+  "city": "Leiden",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582001/erick-e-all-night",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-02-20",
+  "end": null,
+  "name": "In Trance We Trust Breda",
+  "venue": "Mezz",
+  "city": "Breda",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582591/in-trance-we-trust-breda-2027",
+  "source": "handmatig"
+ },
+ {
   "start": "2027-02-26",
   "end": "2027-02-27",
   "name": "A State of Trance",
@@ -341,6 +760,32 @@
   ],
   "festival": true,
   "url": "https://www.festivalinfo.nl/festival/37130/A-State-of-Trance-Rotterdam/2027/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-05",
+  "end": null,
+  "name": "BASIS: Oguz (all night long)",
+  "venue": "Basis",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582114/oguz-all-night-long",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-06",
+  "end": null,
+  "name": "BASIS: Anouque, CIS, Noimage, Pawlowski",
+  "venue": "Basis",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581193/basis-anouque-cis-noimage-pawlowski",
   "source": "handmatig"
  },
  {
@@ -355,6 +800,58 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/dgtl-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-27",
+  "end": null,
+  "name": "Hotline presents Newtone (all night long)",
+  "venue": "Complex",
+  "city": "Maastricht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582866/hotline-presents-newtone-all-night-long",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-27",
+  "end": null,
+  "name": "White Moon: The Indoor Festival",
+  "venue": "Geheime locatie",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.djguide.nl/party.p/576642/full-moon-white-moon",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-28",
+  "end": null,
+  "name": "Luminosity Season Opening",
+  "venue": "Fuel",
+  "city": "Bloemendaal",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/575012/luminosity-season-opening-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-04-10",
+  "end": null,
+  "name": "Oblivion Trance: Tropical Edition",
+  "venue": "Strandpaviljoen De Banaan",
+  "city": "Ooltgensplaat",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/573624/oblivion-trance-tropical-edition",
   "source": "handmatig"
  },
  {
@@ -385,6 +882,19 @@
  },
  {
   "start": "2027-05-15",
+  "end": null,
+  "name": "Club Trance",
+  "venue": "Bollee Events",
+  "city": "Rhenen",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582429/club-trance",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-05-15",
   "end": "2027-05-16",
   "name": "Lentekabinet",
   "venue": "Het Twiske",
@@ -411,6 +921,32 @@
   "source": "handmatig"
  },
  {
+  "start": "2027-06-22",
+  "end": null,
+  "name": "Luminosity 20 Year Anniversary",
+  "venue": "Paradiso",
+  "city": "Amsterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/571387/luminosity-20-year-anniversary",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-06-24",
+  "end": null,
+  "name": "Luminosity Beach Festival: 20 Years",
+  "venue": "Bernie's Beach Club",
+  "city": "Zandvoort",
+  "genres": [
+   "trance"
+  ],
+  "festival": true,
+  "url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary",
+  "source": "handmatig"
+ },
+ {
   "start": "2027-07-09",
   "end": "2027-07-11",
   "name": "Awakenings Festival",
@@ -421,6 +957,19 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/awakenings-festival-hilvarenbeek-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-07-10",
+  "end": null,
+  "name": "Moonbaze Festival",
+  "venue": "De Ven",
+  "city": "Velsen-Zuid",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.djguide.nl/party.p/571190/full-moon-festival",
   "source": "handmatig"
  },
  {
@@ -435,6 +984,19 @@
   ],
   "festival": true,
   "url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-07-31",
+  "end": null,
+  "name": "Luminosity At The Beach",
+  "venue": "Fuel",
+  "city": "Bloemendaal",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578139/luminosity-at-the-beach-2027",
   "source": "handmatig"
  },
  {
@@ -462,6 +1024,32 @@
   ],
   "festival": true,
   "url": "https://rts.fm/festivals/draaimolen",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-09-11",
+  "end": null,
+  "name": "Oblivion Trance",
+  "venue": "Strandpaviljoen De Banaan",
+  "city": "Ooltgensplaat",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578438/oblivion-trance-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-10-02",
+  "end": null,
+  "name": "Luminosity presents The Thrillseekers (open to close)",
+  "venue": "Westweelde",
+  "city": "Amsterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581749/luminosity-pres.-the-thrillseekers-open-to-close-2027",
   "source": "handmatig"
  }
 ]

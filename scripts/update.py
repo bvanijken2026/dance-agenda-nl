@@ -32,8 +32,10 @@ REPORT = ROOT / "data" / "laatste-run.md"
 
 USER_AGENT = "DanceAgendaNL/1.0 (+https://github.com/bvanijken2026/dance-agenda-nl)"
 DELAY = 2.0  # seconden tussen verzoeken naar dezelfde site
-MAX_DETAIL_PAGES = 30  # per bron, als de agenda zelf geen eventdata bevat
-KEEP_DAYS = 28  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
+MAX_DETAIL_PAGES = 20  # per bron, als de agenda zelf geen eventdata bevat
+KEEP_DAYS = 28
+DETAIL_FIELDS = ("time_start", "time_end", "address", "tickets", "price", "lineup", "image",
+                 "instagram", "website", "description", "timetable", "age")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from genres import classify, province  # noqa: E402
@@ -139,6 +141,19 @@ def _date(v) -> str | None:
     return m.group(1) if m else None
 
 
+def _time(v) -> str | None:
+    m = re.search(r"T(\d{2}:\d{2})", str(v or ""))
+    return m.group(1) if m and m.group(1) != "00:00" else None
+
+
+def _price(offers: dict) -> str | None:
+    p = offers.get("price") or offers.get("lowPrice")
+    try:
+        return f"€{float(str(p).replace(',', '.')):.2f}".replace(".", ",") if p not in (None, "") else None
+    except ValueError:
+        return None
+
+
 def events_from_jsonld(page: str, page_url: str) -> list[dict]:
     p = _PageParser()
     p.feed(page)
@@ -159,14 +174,42 @@ def events_from_jsonld(page: str, page_url: str) -> list[dict]:
             if isinstance(addr, dict):
                 city = _text(addr.get("addressLocality"))
             performers = node.get("performer") or []
+            if isinstance(performers, dict):
+                performers = [performers]
+            lineup = [n for n in (_text(p) for p in performers) if n][:40] if isinstance(performers, list) else []
+            offers = node.get("offers") or {}
+            if isinstance(offers, list):
+                offers = offers[0] if offers else {}
+            image = node.get("image")
+            if isinstance(image, list):
+                image = image[0] if image else None
+            if isinstance(image, dict):
+                image = image.get("url")
+            org = node.get("organizer") or {}
+            if isinstance(org, list):
+                org = org[0] if org else {}
+            same = org.get("sameAs", []) if isinstance(org, dict) else []
+            same = same if isinstance(same, list) else [same]
+            event_url = urllib.parse.urljoin(page_url, str(node.get("url") or page_url))
+            street = _text(addr.get("streetAddress")) if isinstance(addr, dict) else ""
             found.append({
                 "name": _text(node.get("name")),
                 "start": _date(node.get("startDate")),
                 "end": _date(node.get("endDate")),
+                "time_start": _time(node.get("startDate")),
+                "time_end": _time(node.get("endDate")),
                 "venue": _text(loc.get("name")) if isinstance(loc, dict) else _text(loc),
                 "city": city or None,
-                "url": urllib.parse.urljoin(page_url, str(node.get("url") or page_url)),
-                "text": " ".join([_text(node.get("description"))[:600], _text(performers), _text(node.get("keywords"))]),
+                "address": ", ".join(x for x in [street, city or ""] if x) or None,
+                "url": event_url,
+                "website": event_url,
+                "tickets": urllib.parse.urljoin(page_url, str(offers.get("url"))) if isinstance(offers, dict) and offers.get("url") else None,
+                "price": _price(offers) if isinstance(offers, dict) else None,
+                "lineup": lineup,
+                "image": urllib.parse.urljoin(page_url, str(image)) if image else None,
+                "instagram": next((u for u in same if isinstance(u, str) and "instagram.com" in u), None),
+                "description": _text(node.get("description"))[:700] or None,
+                "text": " ".join([_text(node.get("description"))[:600], " ".join(lineup), _text(node.get("keywords"))]),
             })
     return [e for e in found if e["name"] and e["start"]]
 
@@ -241,6 +284,11 @@ def ticketmaster(log: list[str]) -> list[dict]:
                 "venue": venue.get("name"),
                 "city": (venue.get("city") or {}).get("name"),
                 "url": ev.get("url"),
+                "tickets": ev.get("url"),
+                "time_start": (ev.get("dates", {}).get("start", {}).get("localTime") or "")[:5] or None,
+                "address": ", ".join(x for x in [(venue.get("address") or {}).get("line1"), (venue.get("city") or {}).get("name")] if x) or None,
+                "lineup": [a.get("name") for a in ev.get("_embedded", {}).get("attractions", []) if a.get("name")],
+                "image": max(ev.get("images") or [{}], key=lambda i: i.get("width") or 0).get("url"),
                 "text": cls,
                 "source": "Ticketmaster",
             })
@@ -258,7 +306,7 @@ def slug(s: str) -> str:
 
 
 def key_of(e: dict) -> str:
-    return f"{e['start']}|{slug(e['name'])[:24]}"
+    return f"{e['start']}-{slug(e['name'])[:24]}"
 
 
 def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
@@ -270,6 +318,9 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
         else:
             return None
     end = raw.get("end") if raw.get("end") and raw.get("end") > raw["start"] else None
+    if end and (dt.date.fromisoformat(end) - dt.date.fromisoformat(raw["start"])).days == 1 \
+            and (raw.get("time_end") or "23:59") < "12:00":
+        end = None  # nachtfeest dat na middernacht eindigt, geen meerdaags evenement
     if (end or raw["start"]) < today:
         return None
     name = raw["name"].strip()
@@ -280,6 +331,7 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
         "genres": genres, "genre_zeker": sure,
         "festival": bool(re.search(r"festival|fest\b|weekender", name, re.I) or (end and end > raw["start"])),
         "url": raw.get("url"), "source": raw.get("source"), "last_seen": now,
+        **{k: raw[k] for k in DETAIL_FIELDS if raw.get(k)},
     }
 
 
@@ -314,6 +366,10 @@ def main() -> int:
                 new += k not in merged
                 if merged.get(k, {}).get("source") != "handmatig":
                     merged[k] = ev
+                else:  # handmatig feest: alleen ontbrekende details aanvullen
+                    for f in DETAIL_FIELDS:
+                        if ev.get(f) and not merged[k].get(f):
+                            merged[k][f] = ev[f]
     for raw in ticketmaster(log):
         if raw.get("start"):
             ev = finalize(raw, None, today, now)

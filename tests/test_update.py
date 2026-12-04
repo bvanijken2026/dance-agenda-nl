@@ -11,7 +11,10 @@ PAGE = """<html><head>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
  {"@type":"MusicEvent","name":"Toffler presents: Trancemaster Krause","startDate":"2027-03-05T23:00:00+01:00",
   "location":{"@type":"Place","name":"Toffler","address":{"@type":"PostalAddress","addressLocality":"Rotterdam"}},
-  "url":"/event/krause"},
+  "url":"/event/krause", "endDate":"2027-03-06T05:00:00+01:00", "image":"/img/k.jpg",
+  "performer":[{"@type":"Person","name":"Trancemaster Krause"},{"@type":"Person","name":"Lizzy"}],
+  "offers":{"@type":"Offer","url":"https://tickets.example/k","price":"17.5"},
+  "organizer":{"name":"Toffler","sameAs":["https://www.instagram.com/toffler"]}},
  {"@type":"Event","name":"Defqon.1 Weekend","startDate":"2027-06-25","endDate":"2027-06-27",
   "location":{"name":"Biddinghuizen"}, "description":"hardstyle"},
  {"@type":"WebPage","name":"Niet een event"}
@@ -25,6 +28,13 @@ class T(unittest.TestCase):
         self.assertEqual(evs[0]["start"], "2027-03-05")
         self.assertEqual(evs[0]["city"], "Rotterdam")
         self.assertEqual(evs[0]["url"], "https://toffler.nl/event/krause")
+        e = evs[0]
+        self.assertEqual((e["time_start"], e["time_end"]), ("23:00", "05:00"))
+        self.assertEqual(e["lineup"], ["Trancemaster Krause", "Lizzy"])
+        self.assertEqual(e["tickets"], "https://tickets.example/k")
+        self.assertEqual(e["price"], "€17,50")
+        self.assertEqual(e["image"], "https://toffler.nl/img/k.jpg")
+        self.assertEqual(e["instagram"], "https://www.instagram.com/toffler")
 
     def test_classify(self):
         self.assertEqual(classify("Zaterdagnacht met vrienden"), ([], False))

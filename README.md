@@ -1,6 +1,6 @@
 # Dance Agenda NL
 
-Overzicht van house, hard house, trance en techno feesten en festivals in Nederland, met filters op genre, maand, provincie en club of festival.
+Overzicht van house, hard house, trance en techno feesten en festivals in Nederland, met zoeken, filters op genre, stad, datum (vandaag, dit weekend, deze maand) en club of festival, en per feest een detailpagina met tijden, locatie, line-up, timetable, tickets en links.
 
 ## Hoe het werkt
 
