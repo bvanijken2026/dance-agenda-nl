@@ -556,13 +556,27 @@ def same_party(a: dict, b: dict) -> bool:
     return bool(near) and len(shared) / max(1, len(wa | wb)) >= 0.4
 
 
+CONTENT_IMG = re.compile(r'<img\b[^>]*?\s(?:data-src|src)=["\']([^"\']+\.(?:jpe?g|png|webp)(?:\?[^"\']*)?)["\']', re.I)
+NOT_FLYER = re.compile(r"logo|favicon|icon|avatar|placeholder|default|sprite|badge|payment|flag", re.I)
+
+
 def og_image(page: str, page_url: str) -> str | None:
+    """og:image of twitter:image; anders de eerste grote afbeelding in de pagina (banner van het feest)."""
     for prop in ("og:image:secure_url", "og:image", "twitter:image"):
         v = _meta(page, prop)
-        if v and not re.search(r"logo|favicon|placeholder|default", v, re.I):
+        if v and not NOT_FLYER.search(v):
             u = urllib.parse.urljoin(page_url, v)
             if u.startswith("https://"):
                 return u
+    body = page[page.lower().find("<body"):] if "<body" in page.lower() else page
+    for m in CONTENT_IMG.finditer(body):
+        u = urllib.parse.urljoin(page_url, html.unescape(m.group(1)))
+        if not u.startswith("https://") or NOT_FLYER.search(u):
+            continue
+        sz = re.search(r"-(\d{2,4})x(\d{2,4})\.", u)
+        if sz and min(int(sz.group(1)), int(sz.group(2))) < 300:
+            continue
+        return u
     return None
 
 
@@ -576,7 +590,7 @@ def enrich_images(events: list[dict], log: list[str]) -> None:
             continue
         for page_url in [x for x in (e.get("url"), e.get("tickets"), e.get("website")) if x and not AGG.search(x)]:
             c = cache.get(page_url)
-            if c and (c.get("image") or c.get("checked", "") >= retry):
+            if c and (c.get("image") or (c.get("checked", "") >= retry and c.get("v", 1) >= 2)):
                 if c.get("image"):
                     e["image"] = c["image"]
                     break
@@ -588,7 +602,7 @@ def enrich_images(events: list[dict], log: list[str]) -> None:
                 img = og_image(fetch(page_url), page_url)
             except Exception:  # noqa: BLE001
                 img = None
-            cache[page_url] = {"image": img, "checked": dt.date.today().isoformat()}
+            cache[page_url] = {"image": img, "checked": dt.date.today().isoformat(), "v": 2}
             if img:
                 e["image"] = img
                 found += 1

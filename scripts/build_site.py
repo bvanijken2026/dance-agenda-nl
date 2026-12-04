@@ -136,7 +136,7 @@ def price_num(p: str | None) -> float | None:
 
 # ------------------------------------------------------------------ layout
 
-TABS = [("weekend", "home"), ("agenda", "agenda"), ("festivals", "festivals"), ("cities", "cities"), ("clubs", "clubs"), ("genres", "genres")]
+TABS = [("weekend", "weekend"), ("agenda", "agenda"), ("festivals", "festivals"), ("cities", "cities"), ("clubs", "clubs"), ("genres", "genres")]
 
 
 def page(lang: str, path: str, alt: str, title: str, body: str, *, desc: str, active: str = "", head: str = "",
@@ -235,11 +235,36 @@ def page(lang: str, path: str, alt: str, title: str, body: str, *, desc: str, ac
 
 # ------------------------------------------------------------------ lijsten
 
-def thumb(e: dict) -> str:
-    g = (e.get("genres") or ["techno"])[0]
-    img = (f'<img src="{e_(e["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
-           if e.get("image") else "")
-    return f'<span class="th" style="--c:var(--{g})" aria-hidden="true">{img}</span>'
+def has_img(e: dict) -> bool:
+    """Alleen zelf gehoste afbeeldingen (site/img/) tonen; geen hotlinks naar andere sites."""
+    im = e.get("image") or ""
+    return im.startswith("img/") and (SRC / im).exists()
+
+
+def g0(e: dict) -> str:
+    return (e.get("genres") or ["techno"])[0]
+
+
+def credit(e: dict) -> str:
+    """Bronvermelding: organisator of club, anders de site waar de afbeelding vandaan komt."""
+    src = e.get("venue") or e.get("source")
+    if not src and e.get("image_src"):
+        src = urllib.parse.urlsplit(e["image_src"]).netloc.removeprefix("www.")
+    return src or ""
+
+
+def thumb(e: dict, root: str) -> str:
+    img = (f'<img src="{root}{e_(e["thumb"])}" alt="" width="56" height="56" loading="lazy" decoding="async">'
+           if has_img(e) else "")
+    return f'<span class="th" style="--c:var(--{g0(e)})" aria-hidden="true">{img}</span>'
+
+
+def cover(e: dict, root: str, alt: str = "") -> str:
+    """Grote afbeelding (16:10 op kaarten) of het genre-kleurvlak."""
+    if has_img(e):
+        return (f'<img src="{root}{e_(e["image"])}" alt="{e_(alt)}" width="{e.get("image_w", 800)}" '
+                f'height="{e.get("image_h", 500)}" loading="lazy" decoding="async">')
+    return ""
 
 
 def static_row(e: dict, lang: str, root: str, show_date: bool = True) -> str:
@@ -253,7 +278,6 @@ def static_row(e: dict, lang: str, root: str, show_date: bool = True) -> str:
         bits.append(e_(e["time_start"]))
     bits.append(where)
     tk = ticket_url(e)
-    g0 = (e.get("genres") or ["techno"])[0]
     tags = "".join(f'<span class="tag" style="--c:var(--{g})">{L[lang]["genres"][g]}</span>' for g in e["genres"] if g in GENRE_KEYS)
     if e.get("festival"):
         tags += f'<span class="tag f">{T(lang, "festival")}</span>'
@@ -261,8 +285,8 @@ def static_row(e: dict, lang: str, root: str, show_date: bool = True) -> str:
         act = f'<a class="so" href="{e_(ticketswap_url(e))}" target="_blank" rel="noopener">{T(lang, "soldout_short")}</a>'
     else:
         act = f'<a class="tk" href="{e_(tk)}" target="_blank" rel="noopener">{T(lang, "tickets_btn")}</a>' if tk else ""
-    return (f'<div class="lrow">{thumb(e)}'
-            f'<a class="main" href="{root}{P(lang, "event", e["id"])}"><b><i class="gdot" style="--c:var(--{g0})"></i>{e_(e["name"])}</b>'
+    return (f'<div class="lrow">{thumb(e, root)}'
+            f'<a class="main" href="{root}{P(lang, "event", e["id"])}"><b>{e_(e["name"])}</b>'
             f'<span class="meta">{" · ".join(b for b in bits if b)}</span></a>'
             f'<div class="side">{tags}{act}</div></div>')
 
@@ -282,43 +306,42 @@ def static_days(items: list[dict], lang: str, root: str, limit: int = 40) -> str
     return f'<div class="days">{out}</div></div>' if out else f'<p class="empty">{T(lang, "no_upcoming")}</p>'
 
 
-def card(e: dict, lang: str, root: str) -> str:
-    img = (f'<img src="{e_(e["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
-           if e.get("image") else "")
-    return (f'<a class="ecard" href="{root}{P(lang, "event", e["id"])}"><span class="eimg">{art_svg(e)}{img}</span>'
-            f'<span class="ebody"><small>{e_(nice_date(e, lang, short=True))}</small><b>{e_(e["name"])}</b>'
-            f'<span class="meta">{", ".join(e_(x) for x in [e.get("venue"), e.get("city")] if x)}</span></span></a>')
+def card(e: dict, lang: str, root: str, day: bool = False) -> str:
+    d = dt.date.fromisoformat(e["start"])
+    when = (L[lang]["days"][d.weekday()].capitalize() + " " if day else "") + nice_date(e, lang, short=True)
+    if e.get("end") and not day:
+        x = dt.date.fromisoformat(e["end"])
+        when += f' – {x.day} {L[lang]["months"][x.month - 1]}'
+    g = g0(e)
+    tag = f'<span class="tag" style="--c:var(--{g})">{L[lang]["genres"][g]}</span>' if g in GENRE_KEYS else ""
+    return (f'<a class="ecard" href="{root}{P(lang, "event", e["id"])}"><span class="eimg" style="--c:var(--{g})">{cover(e, root)}'
+            f'{"<span class=so>" + T(lang, "soldout") + "</span>" if e.get("sold_out") else ""}</span>'
+            f'<span class="ebody"><small>{e_(when)}</small><b>{e_(e["name"])}</b>'
+            f'<span class="meta">{", ".join(e_(x) for x in [e.get("venue"), e.get("city")] if x)}</span>{tag}</span></a>')
 
 
 def filter_bar(lang: str, home: bool) -> str:
-    when = '<div class="frow scroll daytabs" id="dayTabs" role="group" aria-label="' + T(lang, "weekend_days") + '"></div>' if home \
-        else '<div class="frow scroll" id="when" role="group" aria-label="' + T(lang, "w_weekend") + '"></div>'
+    """Eén filterbalk met één uitklapmenu (desktop en mobiel). Het menu klapt open onder de balk
+    en duwt de inhoud omlaag; alle keuzes zijn ronde pillen in hetzelfde format."""
+    days = (f'<div class="frow scroll daytabs" id="dayTabs" role="group" aria-label="{T(lang, "weekend_days")}"></div>'
+            if home else "")
     return f'''<div class="bar" id="agenda-bar"><div class="wrap">
-  {when}
-  <div class="frow r2">
-    <div class="dsk pills" id="genrePills" role="group" aria-label="{T(lang, 'genre')}"></div>
-    <span class="vsep dsk" aria-hidden="true"></span>
-    <label class="pill pselect dsk"><span aria-hidden="true">📍</span><select id="place" aria-label="{T(lang, 'where')}"></select></label>
-    <button class="pill dsk" type="button" id="festToggle" aria-pressed="false">{T(lang, 'only_fest')}</button>
-    <button class="pill mob fbtn" type="button" id="mfBtn" aria-haspopup="dialog" aria-controls="sheet">{icon('filter', 16)}<span>{T(lang, 'filters')}</span></button>
-    <div class="mob active scroll" id="activeF"></div>
-    <div class="fcount dsk"><span id="count"></span><button class="clear" type="button" data-reset hidden id="clearBtn">{T(lang, 'clear')}</button></div>
+  {days}
+  <div class="fbar">
+    <button class="pill fbtn" type="button" id="fBtn" aria-expanded="false" aria-controls="fpanel">{icon('filter', 16)}<span>{T(lang, 'filters')}</span></button>
+    <div class="active scroll" id="activeF"></div>
+    <div class="fcount"><span id="count"></span><button class="clear" type="button" data-reset hidden id="clearBtn">{T(lang, 'clear')}</button></div>
   </div>
-</div></div>
-<div class="sheet" id="sheet" hidden>
-  <div class="backdrop" data-close></div>
-  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-    <div class="handle" aria-hidden="true"></div>
-    <div class="shead"><h2 id="sheetTitle">{T(lang, 'filters')}</h2><button class="x" type="button" data-close aria-label="{T(lang, 'close')}">×</button></div>
-    <div class="sbody">
-      <div class="fgroup"><span class="flabel">{T(lang, 'where')}</span><div class="pills" id="cityPills"></div>
-        <label class="pill pselect wide"><select id="placeM" aria-label="{T(lang, 'other_place')}"></select></label></div>
-      <div class="fgroup"><span class="flabel">{T(lang, 'genre')}</span><div class="pills" id="genrePillsM"></div></div>
-      <div class="fgroup"><span class="flabel">{T(lang, 'type')}</span><div class="pills" id="typePills"></div></div>
+  <div class="fpanel" id="fpanel" hidden>
+    <div class="fcols">
+      <div class="fgroup"><span class="flabel">{T(lang, 'when')}</span><div class="pills" id="when" role="group" aria-label="{T(lang, 'when')}"></div></div>
+      <div class="fgroup fwhere"><span class="flabel">{T(lang, 'where')}</span><div class="pills" id="cityPills" role="group" aria-label="{T(lang, 'where')}"></div></div>
+      <div class="fgroup"><span class="flabel">{T(lang, 'genre')}</span><div class="pills" id="genrePills" role="group" aria-label="{T(lang, 'genre')}"></div></div>
+      <div class="fgroup"><span class="flabel">{T(lang, 'type')}</span><div class="pills" id="typePills" role="group" aria-label="{T(lang, 'type')}"></div></div>
     </div>
-    <div class="sfoot"><button class="clear" type="button" data-reset>{T(lang, 'clear_all')}</button><button class="btn wide" type="button" data-close id="showBtn">{T(lang, 'show_n', n='')}</button></div>
+    <div class="ffoot"><button class="clear" type="button" data-reset>{T(lang, 'clear')}</button><button class="btn" type="button" id="showBtn">{T(lang, 'show_n', n='')}</button></div>
   </div>
-</div>'''
+</div></div>'''
 
 
 def app_body(lang: str, root: str, h1: str, lead: str, items: list[dict], *, kicker: str = "", home: bool = False,
@@ -405,8 +428,8 @@ def event_page(e: dict, lang: str, upcoming: list[dict], past: bool) -> str:
         (f'<li><a href="{root}{P(lang, "artist", slug(artist(a)))}">{e_(a)}</a></li>' if slug(artist(a)) in ARTISTS else f"<li>{e_(a)}</li>")
         for a in lineup) + "</ul>") if lineup else ""
     tt = "".join(f'<tr><td>{e_(t.get("tijd"))}</td><td>{e_(t.get("artiest"))}</td></tr>' for t in e.get("timetable") or [])
-    img = art_svg(e) + (f'<img src="{e_(e["image"])}" alt="{e_(T(lang, "flyer_of", name=e["name"]))}" referrerpolicy="no-referrer" onerror="this.remove()">'
-                        if e.get("image") else "")
+    img = cover(e, root, T(lang, "flyer_of", name=e["name"])).replace(' loading="lazy"', ' fetchpriority="high"')
+    cred = f'<p class="credit">{T(lang, "credit", src=e_(credit(e)))}</p>' if has_img(e) and credit(e) else ""
     rel = [x for x in upcoming if x["id"] != e["id"] and x.get("city") == e.get("city")][:4]
     same_city = bool(rel)
     if not rel and past:
@@ -420,7 +443,7 @@ def event_page(e: dict, lang: str, upcoming: list[dict], past: bool) -> str:
     body = f"""<section id="detail"><div class="wrap">
   {f'<p class="pastbar" role="status">{T(lang, "past")}</p>' if past else ''}
   <p class="crumbs"><a href="{root}{P(lang, 'agenda')}">{L[lang]['nav']['agenda']}</a>{crumb_city}</p>
-  <div class="dhero"><div class="dimg">{img}</div>
+  <div class="dhero"><div><div class="dimg" style="--c:var(--{g0(e)})">{img}</div>{cred}</div>
   <div class="dinfo"><div class="tags">{tags}</div>
   <h1>{e_(e['name'])}</h1>
   <dl class="facts">{fact('date', e_(nice_date(e, lang)))}{fact('time', e_(time))}{fact('location', loc)}{'' if past else fact('price', e_(e.get('price')))}{fact('age', e_(e.get('age')))}</dl>
@@ -435,7 +458,7 @@ def event_page(e: dict, lang: str, upcoming: list[dict], past: bool) -> str:
     desc = T(lang, "event_desc", name=e["name"], date=nice_date(e, lang),
              venue=(", " + e["venue"]) if e.get("venue") else "", city=e.get("city") or "", **{"with": with_})
     return page(lang, path, alt, T(lang, "event_title", name=e["name"], city=e.get("city") or "Nederland"), body, desc=desc,
-                active="festivals" if e.get("festival") else "agenda", head=head, og_image=e.get("image") or "", noindex=past)
+                active="festivals" if e.get("festival") else "agenda", head=head, og_image=SITE_URL + e["image"] if has_img(e) else "", noindex=past)
 
 
 def json_ld(e: dict, lang: str) -> str:
@@ -460,7 +483,7 @@ def json_ld(e: dict, lang: str) -> str:
         ld["description"] = e["description"][:500]
     if e.get("lineup"):
         ld["performer"] = [{"@type": "PerformingGroup", "name": artist(a)} for a in e["lineup"][:20]]
-    ld["image"] = [e["image"]] if e.get("image") else [SITE_URL + "assets/og-default.png"]
+    ld["image"] = [SITE_URL + e["image"]] if has_img(e) else [SITE_URL + "assets/og-default.png"]
     tk = ticket_url(e)
     if tk or e.get("sold_out"):
         offer = {"@type": "Offer", "url": tk or ticketswap_url(e),
@@ -498,25 +521,9 @@ def ics(e: dict) -> str:
         "END:VEVENT", "END:VCALENDAR", ""])
 
 
-def art_svg(e: dict) -> str:
-    colors = {"house": "#e8684a", "hardhouse": "#c2418a", "trance": "#2f86d6", "techno": "#3d8a55"}
-    c = colors.get((e.get("genres") or ["techno"])[0], "#333")
-    seed = sum(ord(ch) * (i + 1) for i, ch in enumerate(e["id"])) or 7
-    bars = ""
-    for i in range(40):
-        seed = seed * 16807 % 2147483647
-        h = 20 + seed / 2147483647 * 150
-        seed = seed * 16807 % 2147483647
-        bars += f'<rect x="{i*20+4}" y="{250-h:.0f}" width="12" height="{h:.0f}" rx="3" fill="#fff" opacity="{.15+seed/2147483647*.35:.2f}"/>'
-    gid = "g" + re.sub(r"[^a-z0-9]", "", e["id"])
-    return (f'<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
-            f'<defs><linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c}"/>'
-            f'<stop offset="1" stop-color="#1e1f21"/></linearGradient></defs><rect width="800" height="500" fill="url(#{gid})"/>'
-            f'<g transform="translate(0,170)">{bars}</g><circle cx="640" cy="120" r="70" fill="#fff" opacity=".12"/></svg>')
-
-
 # ------------------------------------------------------------------ bouwen
 
+CLUB_IMG: dict[str, str] = json.loads((SRC / "img" / "clubs.json").read_text()) if (SRC / "img" / "clubs.json").exists() else {}
 UPDATED: dict[str, str] = {}
 UPDATED_ISO = ""
 VENUES: dict[str, list] = {}
@@ -561,6 +568,68 @@ def intro_for(items: list[dict], lang: str, place: str, cities: bool = False) ->
     return s
 
 
+def best_images(items: list[dict], n: int) -> list[dict]:
+    """Feesten met een echte flyer, uitgelichte eerst, daarna de grootste afbeeldingen, op datum."""
+    withimg = [e for e in items if has_img(e)]
+    withimg.sort(key=lambda e: (not e.get("featured"), -(e.get("image_w", 0) * e.get("image_h", 0)) // 200000, e["start"]))
+    return withimg[:n]
+
+
+def landing_body(lang: str, root: str, events: list[dict], wk: list[dict], nc: int) -> str:
+    nav = L[lang]["nav"]
+    # a. hero met collage van echte flyers
+    col = best_images(events, 5)
+    tilt = ["-6", "4", "-2", "7", "-4"]
+    collage = "".join(
+        f'<a class="fly f{i}" href="{root}{P(lang, "event", e["id"])}" style="--r:{tilt[i]}deg" title="{e_(e["name"])}">'
+        f'<img src="{root}{e_(e["image"])}" alt="{e_(T(lang, "flyer_of", name=e["name"]))}" width="{e["image_w"]}" height="{e["image_h"]}"'
+        f'{" loading=lazy" if i > 1 else ""} decoding="async"></a>' for i, e in enumerate(col))
+    hero = f'''<section class="lhero"><div class="wrap lgrid">
+  <div class="lcopy">
+    <p class="kicker">{T(lang, "home_kicker")}</p>
+    <h1>{T(lang, "home_h1")}</h1>
+    <p class="lead">{e_(T(lang, "home_line", n=len(wk), c=nc))}</p>
+    <form class="bigsearch" role="search" action="{root}{P(lang, "agenda")}" method="get"><label>{icon("search", 20)}<input name="q" type="search" placeholder="{T(lang, "hero_search")}" aria-label="{T(lang, "hero_search")}"></label><button class="btn" type="submit">{nav["search"]}</button></form>
+    <div class="ctas"><a class="btn" href="{root}{P(lang, "weekend")}">{T(lang, "see_weekend")}</a><a class="btn line" href="{root}{P(lang, "agenda")}">{T(lang, "whole_agenda")}</a></div>
+  </div>
+  {f'<div class="collage n{len(col)}">{collage}</div>' if col else ''}
+</div></section>'''
+    # b. dit weekend: 6 beeldkaarten (met afbeelding eerst)
+    pick = sorted(wk, key=lambda e: (not has_img(e), not e.get("featured"), e["start"]))[:6]
+    pick.sort(key=lambda e: e["start"])
+    weekend = f'''<section class="lsec"><div class="wrap">
+  <div class="head"><h2>{T(lang, "sec_weekend")}</h2><a class="more-link" href="{root}{P(lang, "weekend")}">{T(lang, "all_weekend", n=len(wk))}</a></div>
+  <div class="cgrid">{"".join(card(e, lang, root, day=True) for e in pick)}</div>
+</div></section>''' if pick else ""
+    # c. kies je sound
+    gcards = ""
+    for g in GENRE_KEYS:
+        items = [e for e in events if g in e["genres"]]
+        bg = next((e for e in best_images([e for e in items if e.get("genres", [""])[0] == g] or items, 1)), None)
+        img = f'<img src="{root}{e_(bg["image"])}" alt="" loading="lazy" decoding="async">' if bg else ""
+        gcards += (f'<a class="soundcard" href="{root}{P(lang, "genre", g)}" style="--c:var(--{g})">{img}'
+                   f'<span class="sc-in"><b>{L[lang]["genres"][g]}</b><small>{T(lang, "n_upcoming", n=len(items))}</small></span></a>')
+    sound = f'''<section class="lsec soft"><div class="wrap">
+  <div class="head"><h2>{T(lang, "sec_sound")}</h2><a class="more-link" href="{root}{P(lang, "genres")}">{nav["genres"]} →</a></div>
+  <div class="sounds">{gcards}</div>
+</div></section>'''
+    # d. festivals
+    fests = [e for e in events if e.get("festival")][:12]
+    fest = f'''<section class="lsec"><div class="wrap">
+  <div class="head"><h2>{T(lang, "sec_fests")}</h2><a class="more-link" href="{root}{P(lang, "festivals")}">{T(lang, "all_fests")}</a></div>
+  <div class="hscroll">{"".join(card(e, lang, root) for e in fests)}</div>
+</div></section>''' if fests else ""
+    # e. steden
+    top = sorted(CITIES.items(), key=lambda kv: -len(kv[1]))[:8]
+    tiles = "".join(f'<a class="ctile" href="{root}{P(lang, "city", k)}"><b>{e_(v[0]["city"])}</b><small>{T(lang, "n_upcoming", n=len(v))}</small></a>'
+                    for k, v in top)
+    cities = f'''<section class="lsec soft"><div class="wrap">
+  <div class="head"><h2>{T(lang, "sec_cities")}</h2><a class="more-link" href="{root}{P(lang, "cities")}">{T(lang, "all_cities")}</a></div>
+  <div class="ctiles">{tiles}</div>
+</div></section>'''
+    return hero + weekend + sound + fest + cities
+
+
 def main() -> None:
     global UPDATED_ISO
     data = json.loads((SRC / "events.json").read_text())
@@ -581,7 +650,16 @@ def main() -> None:
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     shutil.copytree(SRC / "assets", OUT / "assets")
-    shutil.copy(SRC / "events.json", OUT / "events.json")
+    if (SRC / "img").exists():
+        shutil.copytree(SRC / "img", OUT / "img", ignore=shutil.ignore_patterns("*.json"))
+    pub = json.loads(json.dumps(data))
+    for e in pub["events"]:
+        if not has_img(e):
+            for k in ("image", "thumb", "image_w", "image_h"):
+                e.pop(k, None)
+        e.pop("image_src", None)
+        e.pop("source_url", None)
+    (OUT / "events.json").write_text(json.dumps(pub, ensure_ascii=False, separators=(",", ":")))
     PAGES.clear()
     for d in (VENUES, CITIES, ARTISTS):
         d.clear()
@@ -604,14 +682,20 @@ def main() -> None:
     wk = [e for e in events if (e.get("end") or e["start"]) >= ws and e["start"] <= we]
     nc = len({e.get("city") for e in wk if e.get("city")})
 
-    def home(lang, path, alt):
-        root = "../" * path.count("/") or "./"
+    def weekend_page(lang, path, alt):
+        root = "../" * path.count("/")
         after = f'<div class="more"><a class="btn line" href="{root}{P(lang, "agenda")}?wanneer=next">{T(lang, "next_weekend")}</a></div>'
-        body = app_body(lang, root, T(lang, "home_h1"), e_(T(lang, "home_line", n=len(wk), c=nc)), wk,
+        body = app_body(lang, root, T(lang, "weekend_h1"), e_(T(lang, "home_line", n=len(wk), c=nc)), wk,
                         kicker=T(lang, "home_kicker"), home=True, after=after)
-        return page(lang, path, alt, T(lang, "home_title"), body, desc=T(lang, "home_desc"), active="weekend",
-                    app={"when": "weekend"})
-    both("home", "", home)
+        return page(lang, path, alt, T(lang, "weekend_title"), body, desc=T(lang, "weekend_desc", n=len(wk), c=nc),
+                    active="weekend", app={"when": "weekend"})
+    both("weekend", "", weekend_page)
+
+    def landing(lang, path, alt):
+        root = "../" * path.count("/") or "./"
+        return page(lang, path, alt, T(lang, "home_title"), landing_body(lang, root, events, wk, nc),
+                    desc=T(lang, "home_desc"), active="")
+    both("home", "", landing)
 
     def agenda(lang, path, alt):
         root = "../" * path.count("/")
@@ -695,8 +779,10 @@ def main() -> None:
             if vk in VENUE_SITE:
                 sub += f' · <a href="{e_(VENUE_SITE[vk])}" target="_blank" rel="noopener">{T(lang, "website")}</a>'
             crumbs = f'<p class="crumbs"><a href="{root}{P(lang, "clubs")}">{L[lang]["nav"]["clubs"]}</a></p>'
+            banner = (f'<div class="vbanner"><img src="{root}{CLUB_IMG[vk]}" alt="{e_(v["venue"])}" loading="lazy"></div>'
+                      if vk in CLUB_IMG and (SRC / CLUB_IMG[vk]).exists() else "")
             body = plain_body(root, lang, T(lang, "venue_h1", venue=v["venue"], city=v.get("city") or ""), sub,
-                              static_days(items, lang, root, 200), crumbs)
+                              banner + static_days(items, lang, root, 200), crumbs)
             nxt = T(lang, "venue_next", name=items[0]["name"], date=nice_date(items[0], lang, short=True))
             return page(lang, path, alt, T(lang, "venue_title", venue=v["venue"], city=v.get("city") or ""), body, active="clubs",
                         desc=T(lang, "venue_desc", n=len(items), venue=v["venue"], city=v.get("city") or "", next=nxt))

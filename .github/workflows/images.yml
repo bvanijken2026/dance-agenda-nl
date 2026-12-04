@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches-ignore: [main]
-    paths: ["scripts/images.py", ".github/workflows/images.yml"]
+    paths: ["scripts/images.py", "scripts/update.py", ".github/workflows/images.yml"]
 
 permissions:
   contents: write
