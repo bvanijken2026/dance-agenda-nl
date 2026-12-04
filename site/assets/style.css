@@ -466,3 +466,50 @@ html.noscroll,html.noscroll body{overflow:hidden}
 @media(max-width:899px){.lhero .collage{display:block;margin-top:4px}}
 @media(max-width:600px){.lsec .cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lsec .cgrid .ebody{padding:10px}.lsec .cgrid .ebody b{font-size:14.5px}.lsec .cgrid .ebody .meta{font-size:12.5px}.lsec .cgrid .tag{display:none}}
 @media(max-width:600px){.lrow .side:has(.tk,.so) .tag{display:none}}
+
+/* ===== v8: altijd een beeld (posterkaart), compacte hero ===== */
+[hidden]{display:none!important}
+/* gegenereerde posterkaart: genrekleur + patroon per genre; variant (pv0-2) per feest draait hoek en licht */
+.poster{position:absolute;inset:0;display:flex;align-items:flex-end;overflow:hidden;color:#fff;container-type:inline-size;
+  --a:155deg;--x:85%;--y:12%;
+  background:
+    radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.26),transparent 46%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    var(--pat,none),
+    linear-gradient(var(--a),var(--c,#555) 0%,color-mix(in srgb,var(--c,#555) 55%,#101012) 62%,#0d0d0f 100%)}
+.poster.pv1{--a:200deg;--x:12%;--y:18%}
+.poster.pv2{--a:120deg;--x:70%;--y:85%}
+.pg-house{--pat:repeating-linear-gradient(calc(var(--a) - 90deg),rgba(255,255,255,.07) 0 2px,transparent 2px 14px)}
+.pg-techno{--pat:repeating-linear-gradient(0deg,rgba(255,255,255,.06) 0 1px,transparent 1px 18px),repeating-linear-gradient(90deg,rgba(255,255,255,.06) 0 1px,transparent 1px 18px)}
+.pg-trance{--pat:repeating-radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.08) 0 2px,transparent 2px 22px)}
+.pg-hardhouse{--pat:radial-gradient(rgba(255,255,255,.12) 1.4px,transparent 1.6px) 0 0/12px 12px}
+.poster .pbox{position:relative;display:block;width:100%;padding:7cqw 7cqw 6.5cqw}
+.poster .pbox::before{content:"";display:block;width:12cqw;height:1.2cqw;min-height:3px;background:#fff;margin-bottom:4cqw;opacity:.9}
+.poster .pn{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+  font:800 clamp(17px,9.2cqw,64px)/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere;text-wrap:balance}
+.poster .pm{display:block;margin-top:3.5cqw;font:600 clamp(11px,3.6cqw,18px)/1.35 Inter,sans-serif;letter-spacing:.01em;opacity:.92}
+.poster.sm{align-items:center;justify-content:center}
+.poster.sm b{font:800 18px/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em}
+.th .poster{border-radius:inherit}
+.eimg .poster,.dimg .poster{border-radius:0}
+.dimg.gen{aspect-ratio:16/10}
+.hscroll .poster .pn,.cgrid .poster .pn{font-size:clamp(17px,8.6cqw,40px)}
+.collage .fly{background:#1e1f21}
+
+/* compacte hero: zoekbalk en knoppen zichtbaar zonder scrollen op 1280x800 */
+.lhero{padding-block:28px 36px}
+.lcopy h1{font:600 clamp(32px,4.4vw,52px)/1.08 'Inter Tight',Inter,sans-serif;letter-spacing:-.02em;margin:4px 0 14px;max-width:16ch}
+.lcopy .lead{margin:0 0 20px}
+@media(min-width:900px){.lhero{min-height:0;padding-block:36px 44px}.lgrid{gap:48px;align-items:center}}
+/* collage: 3-5 beelden, licht gedraaid, weinig overlap */
+.collage{aspect-ratio:1/1;max-width:470px}
+.fly{width:31%}
+.fly img{aspect-ratio:4/5}
+.collage.n5 .fly.f0{left:1%;top:4%}.collage.n5 .fly.f1{left:34.5%;top:0}.collage.n5 .fly.f2{left:68%;top:5%}
+.collage.n5 .fly.f3{left:16%;top:47%;bottom:auto}.collage.n5 .fly.f4{left:52%;right:auto;top:50%;bottom:auto}
+.collage.n4 .fly{width:36%}
+.collage.n4 .fly.f0{left:8%;top:2%}.collage.n4 .fly.f1{left:52%;right:auto;top:5%}.collage.n4 .fly.f2{left:6%;top:auto;bottom:3%}.collage.n4 .fly.f3{left:54%;right:auto;top:auto;bottom:0}
+.collage.n3 .fly{width:36%}
+.collage.n3 .fly.f0{left:0;top:18%}.collage.n3 .fly.f1{left:32%;top:4%;z-index:3}.collage.n3 .fly.f2{left:64%;right:auto;top:20%}
+@media(max-width:899px){.collage{max-width:400px;aspect-ratio:1/1}}
+@media(max-width:860px){body[data-home="1"] .fcount{display:flex;font-size:14px}}

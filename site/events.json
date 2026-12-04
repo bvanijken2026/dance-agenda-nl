@@ -22,7 +22,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Amsterdub Weekend",
    "id": "2026-12-04-amsterdubweekend",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-04",
@@ -44,7 +52,15 @@
    "website": "https://www.awakenings.com/en/events/2026/12/awakenings-exo-colombia/375067/",
    "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
    "id": "2026-12-04-awakeningsexo",
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+   "image": "img/org-awakenings.webp",
+   "card": "img/org-awakenings-card.webp",
+   "thumb": "img/org-awakenings-thumb.webp",
+   "image_w": 800,
+   "image_h": 400,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_type": "organisator",
+   "image_credit": "Awakenings",
+   "image_ok": false
   },
   {
    "start": "2026-12-04",
@@ -60,7 +76,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-basislucaagnellijo3y3tbp"
+   "id": "2026-12-04-basislucaagnellijo3y3tbp",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -76,7 +93,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-discobiscuit"
+   "id": "2026-12-04-discobiscuit",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -92,7 +110,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-houserules"
+   "id": "2026-12-04-houserules",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -108,7 +127,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-inthekitchenbydrachid"
+   "id": "2026-12-04-inthekitchenbydrachid",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -133,11 +153,15 @@
    "website": "https://www.tivolivredenburg.nl/agenda/73056473/joris-voorn-nicky-elisabeth-04-12-2026",
    "description": "Joris Voorn behoort al jaren tot de absolute top van de internationale house- en technoscene. Met zijn gevoel voor melodie en zijn brede muzikale smaak verovert hij al jarenlang de harten van muziekliefhebbers. De Nederlandse producer en dj staat bekend om zijn zorgvuldig opgebouwde sets, met sterke en diepgaande elektronische muziek. In Ronda laat hij horen waarom hij al twee decennia wereldwijd geliefd is. Dit wordt geen standaard dansnacht, maar een muzikale reis van begin tot eind.Joris Voorn komt niet alleen. Nicky Elisabeth past perfect bij de melodische reis die hij die avond gaat afleggen. De Nederlandse dj en producer maakt eigenzinnige melodische techno, zoals ze zelf zegt: \"with a",
    "id": "2026-12-04-jorisvoornnickyelisabeth",
-   "image_src": "https://media.tivolivredenburg.nl/YmxYexzGq9",
    "image": "img/2026-12-04-jorisvoornnickyelisabeth.webp",
+   "card": "img/2026-12-04-jorisvoornnickyelisabeth-card.webp",
    "thumb": "img/2026-12-04-jorisvoornnickyelisabeth-thumb.webp",
    "image_w": 800,
-   "image_h": 450
+   "image_h": 450,
+   "image_src": "https://media.tivolivredenburg.nl/YmxYexzGq9",
+   "image_type": "flyer",
+   "image_credit": "Joris Voorn, Nicky Elisabeth",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -153,7 +177,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-kultfunktionxbret"
+   "id": "2026-12-04-kultfunktionxbret",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -170,7 +195,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-pivpresentsoctaveone"
+   "id": "2026-12-04-pivpresentsoctaveone",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -186,7 +212,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-samalfredallnight"
+   "id": "2026-12-04-samalfredallnight",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -202,7 +229,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-soulkitcheninvitesnaya"
+   "id": "2026-12-04-soulkitcheninvitesnaya",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-04",
@@ -218,7 +246,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-04-toytonics"
+   "id": "2026-12-04-toytonics",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -234,7 +263,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-15yearsofvantaravichitra"
+   "id": "2026-12-05-15yearsofvantaravichitra",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -250,7 +280,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-deinterventiejapauallnig"
+   "id": "2026-12-05-deinterventiejapauallnig",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -266,7 +297,8 @@
    "region": "Overijssel",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-indruipenxzwolle"
+   "id": "2026-12-05-indruipenxzwolle",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -282,7 +314,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-ponyclubwjaniszielinskij"
+   "id": "2026-12-05-ponyclubwjaniszielinskij",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -298,7 +331,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-stuckinaloopwithpolarsub"
+   "id": "2026-12-05-stuckinaloopwithpolarsub",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -326,7 +360,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-thuishavenwithbartskils5"
+   "id": "2026-12-05-thuishavenwithbartskils5",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -342,7 +377,8 @@
    "region": "Gelderland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-05-transcendftvladimirdubys"
+   "id": "2026-12-05-transcendftvladimirdubys",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-05",
@@ -369,11 +405,15 @@
    "sold_out": true,
    "time_end": "23:59",
    "id": "2026-12-05-viezeasbakb2bkrueltyalld",
-   "image_src": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/Vieze-Asbak.jpg",
    "image": "img/2026-12-05-viezeasbakb2bkrueltyalld.webp",
+   "card": "img/2026-12-05-viezeasbakb2bkrueltyalld-card.webp",
    "thumb": "img/2026-12-05-viezeasbakb2bkrueltyalld-thumb.webp",
    "image_w": 800,
-   "image_h": 420
+   "image_h": 420,
+   "image_src": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/Vieze-Asbak.jpg",
+   "image_type": "flyer",
+   "image_credit": "Vieze Asbak b2b Kruelty All Day Long",
+   "image_ok": true
   },
   {
    "start": "2026-12-11",
@@ -389,7 +429,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-11-basisberydkoxyjazjagerss"
+   "id": "2026-12-11-basisberydkoxyjazjagerss",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-11",
@@ -412,11 +453,15 @@
    "website": "https://complexmaastricht.nl/agenda/hotline-11-09-26",
    "description": "Maastricht’s hottest party is back! From Trance and Hard House to Groove and everything in between, Kyle Starkey takes you on an all-night journey from open to close. Expect relentless energy on the dancefloor!𝗟𝗜𝗡𝗘 𝗨𝗣 - Kyle Starkey (All Night Long)𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29\r\nGroup Deal (5/10/15/20 Tickets) - €26 each\r\nTicket link: https://tinyurl.com/HOTLINE-11-12-26\r\nTicket sale starts Saturday, 13 June, at 12:00 sharp. Set your alarm as we expect the majority of tickets to be gone in no time.𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're switching to a new payment system in the club. From now on, all bar payments will be made using token",
    "id": "2026-12-11-hotlinepresentskylestark",
-   "image_src": "https://complexmaastricht.nl/storage/2967/112_JeroenMol_Complex_Hotline_Malugi_Web_ZW_20251221.jpg",
    "image": "img/2026-12-11-hotlinepresentskylestark.webp",
+   "card": "img/2026-12-11-hotlinepresentskylestark-card.webp",
    "thumb": "img/2026-12-11-hotlinepresentskylestark-thumb.webp",
    "image_w": 800,
-   "image_h": 534
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/2967/112_JeroenMol_Complex_Hotline_Malugi_Web_ZW_20251221.jpg",
+   "image_type": "flyer",
+   "image_credit": "Hotline presents Kyle Starkey (all night long)",
+   "image_ok": true
   },
   {
    "start": "2026-12-11",
@@ -433,7 +478,16 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-11-hrmnypresentsroseringeda"
+   "id": "2026-12-11-hrmnypresentsroseringeda",
+   "image": "img/locatie-tivolivredenburg.webp",
+   "card": "img/locatie-tivolivredenburg-card.webp",
+   "thumb": "img/locatie-tivolivredenburg-thumb.webp",
+   "image_w": 800,
+   "image_h": 534,
+   "image_src": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
+   "image_type": "locatie",
+   "image_credit": "TivoliVredenburg",
+   "image_ok": true
   },
   {
    "start": "2026-12-11",
@@ -449,7 +503,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-11-tofflerpresentstrancemas"
+   "id": "2026-12-11-tofflerpresentstrancemas",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-12",
@@ -472,7 +527,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Herrensauna",
    "id": "2026-12-12-herrensauna",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-12",
@@ -501,7 +564,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-12-motionautoflowerb2bfredd"
+   "id": "2026-12-12-motionautoflowerb2bfredd",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-12",
@@ -524,7 +588,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Sven Väth [3hr set], Luna Ludmila [live], Kyra Khaldi",
    "id": "2026-12-12-svenvath3hrsetlunaludmil",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-12",
@@ -554,11 +626,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-12-winteroflovefestival",
-   "image_src": "https://www.thebeginningofhouse.nl/winteroflove/poster.jpg",
    "image": "img/2026-12-12-winteroflovefestival.webp",
+   "card": "img/2026-12-12-winteroflovefestival-card.webp",
    "thumb": "img/2026-12-12-winteroflovefestival-thumb.webp",
    "image_w": 800,
-   "image_h": 1131
+   "image_h": 1131,
+   "image_src": "https://www.thebeginningofhouse.nl/winteroflove/poster.jpg",
+   "image_type": "flyer",
+   "image_credit": "Winter of Love Festival",
+   "image_ok": true
   },
   {
    "start": "2026-12-13",
@@ -580,7 +656,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Sunday by Malugi",
    "id": "2026-12-13-sundaybymalugi",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-18",
@@ -603,7 +687,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Antal & HUNEE [all night long]",
    "id": "2026-12-18-antalhuneeallnightlong",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-18",
@@ -619,7 +711,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-18-artofhouse"
+   "id": "2026-12-18-artofhouse",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-18",
@@ -642,11 +735,15 @@
    "website": "https://complexmaastricht.nl/agenda/complex-18-12-26",
    "description": "𝗠𝗔𝗟𝗟 𝗚𝗥𝗔𝗕 𝗥𝗘𝗧𝗨𝗥𝗡𝗦 𝗧𝗢 𝗖𝗢𝗠𝗣𝗟𝗘𝗫! It’s been almost 2 years, but Mall Grab is finally making his long-awaited and highly requested return to Complex for his fifh time! His previous editions all sold out well in advance, and we expect nothing less this time around. Don't miss out one of the absolute highlights of the club season! 🖤𝗟𝗜𝗡𝗘 𝗨𝗣- Mall Grab (3 hour set)- Lola Edo𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29Group Deal (5/10/15/20 Tickets) - €24 eachTicket link: https://tinyurl.com/Complex-18-12-26Ticket sale starts Saturday 10 October at 12:00 sharp. Set your alarm, we expect this show to be sold out in no time!𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're",
    "id": "2026-12-18-complexpresentsmallgrab3",
-   "image_src": "https://complexmaastricht.nl/storage/3057/082_JeroenMol_Complex_MallGrab_Web_ZW_20240406.jpg",
    "image": "img/2026-12-18-complexpresentsmallgrab3.webp",
+   "card": "img/2026-12-18-complexpresentsmallgrab3-card.webp",
    "thumb": "img/2026-12-18-complexpresentsmallgrab3-thumb.webp",
    "image_w": 800,
-   "image_h": 534
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/3057/082_JeroenMol_Complex_MallGrab_Web_ZW_20240406.jpg",
+   "image_type": "flyer",
+   "image_credit": "Complex Maastricht",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -665,11 +762,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/19-year-anniversary-by-day/",
    "id": "2026-12-19-19yearanniversarybyday",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2.jpg?media=1796140014",
    "image": "img/2026-12-19-19yearanniversarybyday.webp",
+   "card": "img/2026-12-19-19yearanniversarybyday-card.webp",
    "thumb": "img/2026-12-19-19yearanniversarybyday-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -685,7 +786,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-19-basisburnrnovablueunregu"
+   "id": "2026-12-19-basisburnrnovablueunregu",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-19",
@@ -701,7 +803,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-19-coloradogoesontrail"
+   "id": "2026-12-19-coloradogoesontrail",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-19",
@@ -722,7 +825,7 @@
    "time_end": "07:00",
    "website": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
    "id": "2026-12-19-funhousexmasedition2026",
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-19",
@@ -743,11 +846,15 @@
    "description": "Joris Voorn &amp; Bart Skils in het Klokgebouw!",
    "sold_out": true,
    "id": "2026-12-19-hiddengardenpresentsjori",
-   "image_src": "https://www.klokgebouw.nl/files/71725",
    "image": "img/2026-12-19-hiddengardenpresentsjori.webp",
+   "card": "img/2026-12-19-hiddengardenpresentsjori-card.webp",
    "thumb": "img/2026-12-19-hiddengardenpresentsjori-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www.klokgebouw.nl/files/71725",
+   "image_type": "flyer",
+   "image_credit": "Klokgebouw",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -781,11 +888,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-19-luminositypresentsthisis",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
    "image": "img/2026-12-19-luminositypresentsthisis.webp",
+   "card": "img/2026-12-19-luminositypresentsthisis-card.webp",
    "thumb": "img/2026-12-19-luminositypresentsthisis-thumb.webp",
    "image_w": 768,
-   "image_h": 512
+   "image_h": 512,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -809,11 +920,15 @@
    "description": "MAAS Indoor Festival Official Afterparty in Annabel Rotterdam – zaterdag 19 december 2026Op zaterdag 19 december neemt MAAS Club Annabel over voor de officiële afterparty van MAAS Indoor Festival. Met Diffrent, Kellar, Jan Koster en Mellon achter de decks gaan we door tot 05:00 uur.Tickets zijn verkrijgbaar vanaf €12,50. De vorige edities waren uitverkocht, dus scoor op tijd je tickets!",
    "sold_out": true,
    "id": "2026-12-19-maasindoorfestivalafterp",
-   "image_src": "https://annabel.nu/wp-content/uploads/2026/11/Maasindoor-mailbanner-lineup-afterparty.jpg",
    "image": "img/2026-12-19-maasindoorfestivalafterp.webp",
+   "card": "img/2026-12-19-maasindoorfestivalafterp-card.webp",
    "thumb": "img/2026-12-19-maasindoorfestivalafterp-thumb.webp",
    "image_w": 800,
-   "image_h": 502
+   "image_h": 502,
+   "image_src": "https://annabel.nu/wp-content/uploads/2026/11/Maasindoor-mailbanner-lineup-afterparty.jpg",
+   "image_type": "flyer",
+   "image_credit": "Annabel",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -829,7 +944,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-19-soendapresentsdinalldayl"
+   "id": "2026-12-19-soendapresentsdinalldayl",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-19",
@@ -851,7 +967,8 @@
    "website": "https://www.was030.nl/event/was-x-hiss-hertz-3/",
    "description": "WAS. x Hiss & Hertz",
    "sold_out": true,
-   "id": "2026-12-19-wasxhisshertz"
+   "id": "2026-12-19-wasxhisshertz",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-19",
@@ -874,7 +991,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Winterbloesem",
    "id": "2026-12-19-winterbloesem",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-20",
@@ -891,7 +1016,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-20-thuishavenwmallgrabmilio"
+   "id": "2026-12-20-thuishavenwmallgrabmilio",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-26",
@@ -915,11 +1041,15 @@
    "website": "https://www.cluborganza.nl/event/christmas-trance-classics-party/",
    "description": "CLUB ORGANZA CHRISTMAS PARTY – 2e KERSTDAG!        \n        Hai allemaal!        \n Langzaam maar zeker komt het einde van het jaar weer in zicht… en dat betekent natuurlijk maar één ding!     Tijd voor onze jaarlijkse, oergezellige Christmas Party        \n En zoals jullie van ons gewend zijn, vieren we dit feestje natuurlijk weer op 2e kerstdag, 26 december!     \n Trek je dansschoenen maar vast uit de kast, want we gaan er weer een heerlijke middag en avond van maken vol muzikale herinneringen, gezelligheid, warmte en natuurlijk héél veel Trance Classics!        \n Ben je er al vaker bij geweest? Dan weet je precies wat je kunt verwachten! Maar voor iedereen die het nog niet heeft meegemaakt,",
    "id": "2026-12-26-christmastranceparty",
-   "image_src": "https://www.cluborganza.nl/wp-content/uploads/2026/10/krst-final.png",
    "image": "img/2026-12-26-christmastranceparty.webp",
+   "card": "img/2026-12-26-christmastranceparty-card.webp",
    "thumb": "img/2026-12-26-christmastranceparty-thumb.webp",
    "image_w": 800,
-   "image_h": 1200
+   "image_h": 1200,
+   "image_src": "https://www.cluborganza.nl/wp-content/uploads/2026/10/krst-final.png",
+   "image_type": "flyer",
+   "image_credit": "Christmas Trance Party",
+   "image_ok": true
   },
   {
    "start": "2026-12-26",
@@ -935,7 +1065,8 @@
    "region": "Gelderland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-26-superstringsbacktoearth"
+   "id": "2026-12-26-superstringsbacktoearth",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-27",
@@ -958,7 +1089,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "FSTM with Moodymann",
    "id": "2026-12-27-fstmwithmoodymann",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-27",
@@ -974,7 +1113,8 @@
    "region": "Gelderland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-27-housequakeshistoryofhous"
+   "id": "2026-12-27-housequakeshistoryofhous",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-29",
@@ -1003,11 +1143,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-29-superstringsfriends",
-   "image_src": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
-   "image": "img/2026-12-29-superstringsfriends.webp",
-   "thumb": "img/2026-12-29-superstringsfriends-thumb.webp",
+   "image": "img/locatie-tivolivredenburg.webp",
+   "card": "img/locatie-tivolivredenburg-card.webp",
+   "thumb": "img/locatie-tivolivredenburg-thumb.webp",
    "image_w": 800,
-   "image_h": 534
+   "image_h": 534,
+   "image_src": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
+   "image_type": "locatie",
+   "image_credit": "TivoliVredenburg",
+   "image_ok": true
   },
   {
    "start": "2026-12-31",
@@ -1045,11 +1189,15 @@
    "url": "https://www.afaslive.nl/agenda/teletech-new-years",
    "description": "Teletech New Years Day & New Years Eve op 31 december 2026 en 1 januari 2027 in AFAS Live.",
    "id": "2026-12-31-freeyourmindxteletechnye",
-   "image_src": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/teletecht-fym-new-years-even-and-day.jpg",
    "image": "img/2026-12-31-freeyourmindxteletechnye.webp",
+   "card": "img/2026-12-31-freeyourmindxteletechnye-card.webp",
    "thumb": "img/2026-12-31-freeyourmindxteletechnye-thumb.webp",
    "image_w": 800,
-   "image_h": 420
+   "image_h": 420,
+   "image_src": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/teletecht-fym-new-years-even-and-day.jpg",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": false
   },
   {
    "start": "2026-12-31",
@@ -1066,7 +1214,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-31-nyefunkyfabriquexsupertr"
+   "id": "2026-12-31-nyefunkyfabriquexsupertr",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2026-12-31",
@@ -1089,7 +1238,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Palet × Lofi • New Year’s Eve",
    "id": "2026-12-31-paletlofinewyearseve",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2026-12-31",
@@ -1109,11 +1266,15 @@
    "website": "https://paradigm050.com/events/paradigm-nye-5/",
    "description": "Let’s go out with a bang! Tell your friends! More info soon!",
    "id": "2026-12-31-paradigmnye",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/ParadigmNYE27_FB-Banner-scaled.jpg",
    "image": "img/2026-12-31-paradigmnye.webp",
+   "card": "img/2026-12-31-paradigmnye-card.webp",
    "thumb": "img/2026-12-31-paradigmnye-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/ParadigmNYE27_FB-Banner-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "Paradigm",
+   "image_ok": true
   },
   {
    "start": "2026-12-31",
@@ -1135,11 +1296,15 @@
    "website": "https://www.klokgebouw.nl/agenda/verknipt-nye-eindhoven-2026",
    "description": "END &#39;26 AT VERKNIPT NYE EINDHOVEN\r\n\r\nDit jaar brengt Verknipt de NYE celebration naar Eindhoven. Het is tijd om samen met je rave-familie 2027 in te luiden",
    "id": "2026-12-31-verkniptnyeeindhoven",
-   "image_src": "https://www.klokgebouw.nl/files/71003",
    "image": "img/2026-12-31-verkniptnyeeindhoven.webp",
+   "card": "img/2026-12-31-verkniptnyeeindhoven-card.webp",
    "thumb": "img/2026-12-31-verkniptnyeeindhoven-thumb.webp",
    "image_w": 800,
-   "image_h": 450
+   "image_h": 450,
+   "image_src": "https://www.klokgebouw.nl/files/71003",
+   "image_type": "flyer",
+   "image_credit": "Verknipt",
+   "image_ok": true
   },
   {
    "start": "2026-12-31",
@@ -1162,7 +1327,8 @@
    "website": "https://www.was030.nl/event/was-nye2026/",
    "description": "A new year, the same familiar dance floor. Join us for a night shaped by hypnotic grooves, playful rhythms and room for long, slow-building sets.",
    "sold_out": true,
-   "id": "2026-12-31-wasnye"
+   "id": "2026-12-31-wasnye",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-01",
@@ -1178,7 +1344,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-01-freeyourmindxteletechnew"
+   "id": "2027-01-01-freeyourmindxteletechnew",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-01",
@@ -1201,7 +1368,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Ratherlost – New Year’s Day",
    "id": "2027-01-01-ratherlostnewyearsday",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-01-09",
@@ -1241,7 +1416,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-09-tegendraadsindoor",
-   "image_src": "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png"
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-15",
@@ -1257,7 +1432,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-15-kellarallnight"
+   "id": "2027-01-15-kellarallnight",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-16",
@@ -1280,7 +1456,8 @@
    "website": "https://www.was030.nl/event/fluid-12/",
    "description": "FLUID",
    "sold_out": true,
-   "id": "2027-01-16-fluid"
+   "id": "2027-01-16-fluid",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-16",
@@ -1297,7 +1474,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-16-iosio10hrs"
+   "id": "2027-01-16-iosio10hrs",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-16",
@@ -1313,7 +1491,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-16-unregularinvites"
+   "id": "2027-01-16-unregularinvites",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-17",
@@ -1329,7 +1508,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-17-dinb2balignment"
+   "id": "2027-01-17-dinb2balignment",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-22",
@@ -1352,7 +1532,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Anfisa Letyago [all night long]",
    "id": "2027-01-22-anfisaletyagoallnightlon",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-01-22",
@@ -1368,7 +1556,16 @@
    "region": "Limburg",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-22-hotlinepresentsazzurroke"
+   "id": "2027-01-22-hotlinepresentsazzurroke",
+   "image": "img/locatie-complex-maastricht.webp",
+   "card": "img/locatie-complex-maastricht-card.webp",
+   "thumb": "img/locatie-complex-maastricht-thumb.webp",
+   "image_w": 800,
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
+   "image_type": "locatie",
+   "image_credit": "Complex Maastricht",
+   "image_ok": true
   },
   {
    "start": "2027-01-23",
@@ -1384,7 +1581,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-23-djrensdigitaliadanceandt"
+   "id": "2027-01-23-djrensdigitaliadanceandt",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-29",
@@ -1405,7 +1603,7 @@
    "time_end": "23:59",
    "website": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
    "id": "2027-01-29-luminositypresentsmarkus",
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-29",
@@ -1427,7 +1625,8 @@
    "website": "https://www.was030.nl/event/was-palms-trax/",
    "description": "Palms Trax returns to WAS. for an extended set. With Lyrae setting the tone for the opening hours, it's promising to be another memorable night.",
    "sold_out": true,
-   "id": "2027-01-29-was"
+   "id": "2027-01-29-was",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-30",
@@ -1447,11 +1646,15 @@
    "website": "https://paradigm050.com/events/analog/",
    "description": "ANALOG takes us back to the roots of techno, bringing the warm, raw and uncompromising sounds that shaped the scene […]",
    "id": "2027-01-30-analog",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Analog_FB-Banner-scaled.jpg",
    "image": "img/2027-01-30-analog.webp",
+   "card": "img/2027-01-30-analog-card.webp",
    "thumb": "img/2027-01-30-analog-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Analog_FB-Banner-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "Paradigm",
+   "image_ok": true
   },
   {
    "start": "2027-01-30",
@@ -1474,7 +1677,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Cooking with Palms Trax",
    "id": "2027-01-30-cookingwithpalmstrax",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-01-30",
@@ -1490,7 +1701,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-30-fullmoonwhitemoon"
+   "id": "2027-01-30-fullmoonwhitemoon",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-30",
@@ -1510,11 +1722,15 @@
    "website": "https://freeyourmindfestival.nl/events/r%c2%b2-livebox-best/",
    "description": "R² Livebox – Best R² returns on January 30th for a special indoor edition at Livebox in Eindhoven. Upgraded, recharged, and ready to overload your senses. This is not just a concept; this is a statement. THIS IS R²! Get...",
    "id": "2027-01-30-r2livebox",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/R2-Design-2026_JANV3_Feed-819x1024.png",
    "image": "img/2027-01-30-r2livebox.webp",
+   "card": "img/2027-01-30-r2livebox-card.webp",
    "thumb": "img/2027-01-30-r2livebox-thumb.webp",
    "image_w": 800,
-   "image_h": 1000
+   "image_h": 1000,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/R2-Design-2026_JANV3_Feed-819x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-01-30",
@@ -1530,7 +1746,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-30-tonyjuniorpresents"
+   "id": "2027-01-30-tonyjuniorpresents",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-31",
@@ -1553,7 +1770,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Agrio Club",
    "id": "2027-01-31-agrioclub",
-   "image_src": "https://bash.social/images/website/bash-social-preview.png"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-05",
@@ -1576,7 +1801,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Contrarium live AV performance [seated]",
    "id": "2027-02-05-contrariumliveavperforma",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-06",
@@ -1599,7 +1832,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Contrarium x DVS1 [all night long]",
    "id": "2027-02-06-contrariumxdvs1allnightl",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-07",
@@ -1622,7 +1863,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Contrarium Club show w/ BSS, Benny Rodrigues, HAAi b2b Young Marco, MAKAM",
    "id": "2027-02-07-contrariumclubshowwbssbe",
-   "image_src": "https://bash.social/images/website/bash-social-preview.png"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-13",
@@ -1638,7 +1887,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-02-13-friends4trance5thanniver"
+   "id": "2027-02-13-friends4trance5thanniver",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-02-13",
@@ -1661,7 +1911,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "The Blessed Madonna",
    "id": "2027-02-13-theblessedmadonna",
-   "image_src": "https://bash.social/images/website/bash-social-preview.png"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-13",
@@ -1681,11 +1939,15 @@
    "website": "https://freeyourmindfestival.nl/events/toza-adl-eindhoven/",
    "description": "FYM x Teletech pres. TOZA All Day Long Eindhoven EINDHOVEN WHO IS READY FOR TOZA?! The day has come, where I can share my musical journey in one night. From the music I grew up listening to, to the music...",
    "id": "2027-02-13-tozaalldaylong",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-13-Teletech-Eindhoven-Square-1024x1024.png",
    "image": "img/2027-02-13-tozaalldaylong.webp",
+   "card": "img/2027-02-13-tozaalldaylong-card.webp",
    "thumb": "img/2027-02-13-tozaalldaylong-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-13-Teletech-Eindhoven-Square-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-02-14",
@@ -1702,7 +1964,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-02-14-samhofman"
+   "id": "2027-02-14-samhofman",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-02-19",
@@ -1718,7 +1981,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-02-19-erickeallnight"
+   "id": "2027-02-19-erickeallnight",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-02-19",
@@ -1742,11 +2006,15 @@
    "website": "https://complexmaastricht.nl/agenda/hotline-19-02-27",
    "description": "Maastricht’s hottest party is back! Headlining this edition is one of the standout acts from Complex Festival 2026’s Groove Stage: 2HOT2PLAY! They are coming back to Complex for round three! Get ready for a night packed with the finest Trance, Hard House, Groove, and everything in between.\r\n𝗟𝗜𝗡𝗘 𝗨𝗣 𝗔-𝗭- 2HOT2PLAY- Coûteux- NYCO𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29\r\nGroup Deal (5/10/15/20 Tickets) - €24 each\r\nTicket link: https://tinyurl.com/HOTLINE-19-02-27Ticket sale starts Saturday, 17 October, at 12:00 sharp. Set your alarm as we expect the majority of tickets to be gone in no time.𝗟𝗢𝗖𝗞𝗘𝗥𝗦Secure your locker online in advance to avoid waiting. Please make sure",
    "id": "2027-02-19-hotlinepresents2hot2play",
-   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
-   "image": "img/2027-02-19-hotlinepresents2hot2play.webp",
-   "thumb": "img/2027-02-19-hotlinepresents2hot2play-thumb.webp",
+   "image": "img/locatie-complex-maastricht.webp",
+   "card": "img/locatie-complex-maastricht-card.webp",
+   "thumb": "img/locatie-complex-maastricht-thumb.webp",
    "image_w": 800,
-   "image_h": 534
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
+   "image_type": "locatie",
+   "image_credit": "Complex Maastricht",
+   "image_ok": true
   },
   {
    "start": "2027-02-20",
@@ -1768,7 +2036,15 @@
    "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/",
    "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
    "id": "2027-02-20-awakeningsweekender",
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+   "image": "img/org-awakenings.webp",
+   "card": "img/org-awakenings-card.webp",
+   "thumb": "img/org-awakenings-thumb.webp",
+   "image_w": 800,
+   "image_h": 400,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_type": "festival",
+   "image_credit": "Awakenings",
+   "image_ok": false
   },
   {
    "start": "2027-02-20",
@@ -1791,7 +2067,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Brighter Days",
    "id": "2027-02-20-brighterdays",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-20",
@@ -1814,7 +2098,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "East End Dubs – extENDed",
    "id": "2027-02-20-eastenddubsextended",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-02-20",
@@ -1830,7 +2122,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-02-20-intrancewetrustbreda"
+   "id": "2027-02-20-intrancewetrustbreda",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-02-20",
@@ -1850,11 +2143,15 @@
    "website": "https://freeyourmindfestival.nl/events/samuel-moreiro-all-night-long/",
    "description": "FYM x Teletech pres. Samuel Moriero + Friends All Night Long We’re beyond excited to host one of the most exciting acts in the scene right now for his debut all night long, Samuel Moriero is heading to HEMKADE 48...",
    "id": "2027-02-20-samuelmorieroallnightlon",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-20-Teletech-Zandaam-Square-1024x1024.png",
    "image": "img/2027-02-20-samuelmorieroallnightlon.webp",
+   "card": "img/2027-02-20-samuelmorieroallnightlon-card.webp",
    "thumb": "img/2027-02-20-samuelmorieroallnightlon-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-20-Teletech-Zandaam-Square-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-02-21",
@@ -1876,7 +2173,15 @@
    "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb21-byday/402210/",
    "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
    "id": "2027-02-21-awakeningsweekender",
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+   "image": "img/org-awakenings.webp",
+   "card": "img/org-awakenings-card.webp",
+   "thumb": "img/org-awakenings-thumb.webp",
+   "image_w": 800,
+   "image_h": 400,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_type": "festival",
+   "image_credit": "Awakenings",
+   "image_ok": false
   },
   {
    "start": "2027-02-26",
@@ -1901,11 +2206,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-02-26-astateoftrance",
-   "image_src": "https://festival.astateoftrance.com/wp-content/uploads/v2.png",
    "image": "img/2027-02-26-astateoftrance.webp",
+   "card": "img/2027-02-26-astateoftrance-card.webp",
    "thumb": "img/2027-02-26-astateoftrance-thumb.webp",
    "image_w": 800,
-   "image_h": 450
+   "image_h": 450,
+   "image_src": "https://festival.astateoftrance.com/wp-content/uploads/v2.png",
+   "image_type": "flyer",
+   "image_credit": "A State of Trance",
+   "image_ok": true
   },
   {
    "start": "2027-02-26",
@@ -1928,11 +2237,15 @@
    "website": "https://complexmaastricht.nl/agenda/drift-theory-26-02-27",
    "description": "Drift with us on February the 26th as The Drift Theory returns to Complex! Expect a carefully curated selection of house, tech house and groove-driven sounds throughout the night.This time, Sem Jacobs takes the lead, joined by Kim April, Similar Clouds and a b2b set from Loumar and Finnegan.𝗟𝗜𝗡𝗘 𝗨𝗣- Sem Jacobs- Kim April- Similar Clouds- Loumar b2b Finnegan\r\n𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket- €22Regular Ticket- €24Late Ticket- €26Group Deal (4 Tickets) - €21 each\r\nTicket link: https://tinyurl.com/Drift-Theory-26-02-27\r\n\r\nTicket sale starts Saturday 5 December at 12:00 sharp. Set your alarm!𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're switching to a new payment system in the club. From no",
    "id": "2027-02-26-drifttheorypresentssemja",
-   "image_src": "https://complexmaastricht.nl/storage/3104/089_JeroenMol_Drift_Theory_Web_ZW_20251109.jpg",
    "image": "img/2027-02-26-drifttheorypresentssemja.webp",
+   "card": "img/2027-02-26-drifttheorypresentssemja-card.webp",
    "thumb": "img/2027-02-26-drifttheorypresentssemja-thumb.webp",
    "image_w": 800,
-   "image_h": 534
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/3104/089_JeroenMol_Drift_Theory_Web_ZW_20251109.jpg",
+   "image_type": "flyer",
+   "image_credit": "Complex Maastricht",
+   "image_ok": true
   },
   {
    "start": "2027-02-27",
@@ -1953,11 +2266,15 @@
    "description": "Holy Shit Show x FYM Amsterdam HOLY SHIT SHOW IS BACK IN AMSTERDAM! After an unforgettable first edition that sold out completely, HOLY PRIEST and Free Your Mind are joining forces once again for round two in Amsterdam. Expect another...",
    "sold_out": true,
    "id": "2027-02-27-holyshitshowxfymamsterda",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/HSS-Amsterdam_1-1-1024x1024.png",
    "image": "img/2027-02-27-holyshitshowxfymamsterda.webp",
+   "card": "img/2027-02-27-holyshitshowxfymamsterda-card.webp",
    "thumb": "img/2027-02-27-holyshitshowxfymamsterda-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/HSS-Amsterdam_1-1-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-02-27",
@@ -1977,11 +2294,15 @@
    "website": "https://paradigm050.com/events/paradigm-x-zeezout-4/",
    "description": "We’re teaming up again with our friends from ZeeZout! Make sure to join us! Adiel aotp Blawan (DJ-set) Carista Doppelgang […]",
    "id": "2027-02-27-paradigmxzeezout",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.35.01.png",
    "image": "img/2027-02-27-paradigmxzeezout.webp",
+   "card": "img/2027-02-27-paradigmxzeezout-card.webp",
    "thumb": "img/2027-02-27-paradigmxzeezout-thumb.webp",
    "image_w": 800,
-   "image_h": 447
+   "image_h": 447,
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.35.01.png",
+   "image_type": "flyer",
+   "image_credit": "Paradigm",
+   "image_ok": true
   },
   {
    "start": "2027-03-05",
@@ -1997,7 +2318,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-03-05-basisoguzallnightlong"
+   "id": "2027-03-05-basisoguzallnightlong",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-03-06",
@@ -2013,7 +2335,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-03-06-basisanouquecisnoimagepa"
+   "id": "2027-03-06-basisanouquecisnoimagepa",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-03-13",
@@ -2036,7 +2359,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "GUY J – all day long",
    "id": "2027-03-13-guyjalldaylong",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-03-19",
@@ -2056,11 +2387,15 @@
    "website": "https://radion.amsterdam/program/wolvenroedel/",
    "description": "Na een uitverkochte knaller van een eerste editie, komen we op 19 maart 2027 minstens even hard terug voor onze officiële one year anniversary: Wolvenroedel",
    "id": "2027-03-19-wolvenroedel",
-   "image_src": "https://radion.amsterdam/storage/2026/11/IMG_3405.png",
    "image": "img/2027-03-19-wolvenroedel.webp",
+   "card": "img/2027-03-19-wolvenroedel-card.webp",
    "thumb": "img/2027-03-19-wolvenroedel-thumb.webp",
    "image_w": 800,
-   "image_h": 1000
+   "image_h": 1000,
+   "image_src": "https://radion.amsterdam/storage/2026/11/IMG_3405.png",
+   "image_type": "flyer",
+   "image_credit": "RADION",
+   "image_ok": true
   },
   {
    "start": "2027-03-19",
@@ -2080,11 +2415,15 @@
    "website": "https://freeyourmindfestival.nl/events/yoshiko-all-night-long/",
    "description": "FYM x Teletech pres. YOSHIKO All Night Long Eindhoven We’re beyond excited to host one of the most exciting acts in the scene right now for her debut Netherlands all night long ‘Yoshiko’ at the Livebox, Eindhoven. Every all night...",
    "id": "2027-03-19-yoshikoallnightlong",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-03-19-Teletech-Eindhoven-Yoshiko-ANL-Recovered-Square-1024x1024.png",
    "image": "img/2027-03-19-yoshikoallnightlong.webp",
+   "card": "img/2027-03-19-yoshikoallnightlong-card.webp",
    "thumb": "img/2027-03-19-yoshikoallnightlong-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-03-19-Teletech-Eindhoven-Yoshiko-ANL-Recovered-Square-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-03-20",
@@ -2105,7 +2444,7 @@
    "time_end": "00:00",
    "website": "https://westweelde.nl/events/tranceheaven-2027-03-20",
    "id": "2027-03-20-tranceheaven",
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-03-26",
@@ -2136,11 +2475,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-26-dgtl",
-   "image_src": "https://img.justbleep.it/92094/1718638493-dgtl-ade-24-bg.jpeg?w=512&h=512",
-   "image": "img/2027-03-26-dgtl.webp",
-   "thumb": "img/2027-03-26-dgtl-thumb.webp",
-   "image_w": 501,
-   "image_h": 512
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-03-27",
@@ -2156,7 +2491,16 @@
    "region": "Limburg",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-03-27-hotlinepresentsnewtoneal"
+   "id": "2027-03-27-hotlinepresentsnewtoneal",
+   "image": "img/locatie-complex-maastricht.webp",
+   "card": "img/locatie-complex-maastricht-card.webp",
+   "thumb": "img/locatie-complex-maastricht-thumb.webp",
+   "image_w": 800,
+   "image_h": 534,
+   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
+   "image_type": "locatie",
+   "image_credit": "Complex Maastricht",
+   "image_ok": true
   },
   {
    "start": "2027-03-27",
@@ -2172,7 +2516,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-03-27-whitemoontheindoorfestiv"
+   "id": "2027-03-27-whitemoontheindoorfestiv",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-03-28",
@@ -2191,11 +2536,15 @@
    "id": "2027-03-28-luminosityseasonopening",
    "url": "https://luminosity-events.nl/events/luminosity-season-opening-2027/",
    "website": "https://luminosity-events.nl/events/luminosity-season-opening-2027/",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/549214239_1327154705436368_4894469006766202796_n.jpg?media=1796140014",
    "image": "img/2027-03-28-luminosityseasonopening.webp",
+   "card": "img/2027-03-28-luminosityseasonopening-card.webp",
    "thumb": "img/2027-03-28-luminosityseasonopening-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/549214239_1327154705436368_4894469006766202796_n.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-04-10",
@@ -2217,7 +2566,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Gaskin [extended set]",
    "id": "2027-04-10-gaskinextendedset",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-04-10",
@@ -2233,7 +2590,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-04-10-obliviontrancetropicaled"
+   "id": "2027-04-10-obliviontrancetropicaled",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-04-10",
@@ -2254,7 +2612,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-04-10-weareitfestival"
+   "id": "2027-04-10-weareitfestival",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-04-17",
@@ -2277,7 +2636,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Hernan Cattaneo 6HRS",
    "id": "2027-04-17-hernancattaneo6hrs",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-04-23",
@@ -2300,7 +2667,15 @@
    "website": "https://lofi.amsterdam/",
    "description": "Vault Sessions x SlapFunk | Kenji Hina to Alarico [all night long]",
    "id": "2027-04-23-vaultsessionsxslapfunkke",
-   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+   "image": "img/locatie-lofi.webp",
+   "card": "img/locatie-lofi-card.webp",
+   "thumb": "img/locatie-lofi-thumb.webp",
+   "image_w": 500,
+   "image_h": 500,
+   "image_src": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "image_type": "locatie",
+   "image_credit": "Lofi",
+   "image_ok": false
   },
   {
    "start": "2027-04-27",
@@ -2320,11 +2695,15 @@
    "website": "https://freeyourmindfestival.nl/events/free-your-mind-kingsday/",
    "description": "Pre-register now for Free Your Mind Kingsday 2027!",
    "id": "2027-04-27-freeyourmindkingsday",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/05/FYMxOB_B_PreRegister_Feed.jpg",
    "image": "img/2027-04-27-freeyourmindkingsday.webp",
+   "card": "img/2027-04-27-freeyourmindkingsday-card.webp",
    "thumb": "img/2027-04-27-freeyourmindkingsday-thumb.webp",
    "image_w": 800,
-   "image_h": 1000
+   "image_h": 1000,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/05/FYMxOB_B_PreRegister_Feed.jpg",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-05-15",
@@ -2347,7 +2726,15 @@
    "id": "2027-05-15-awakeningsupclose",
    "url": "https://www.awakenings.com/en/events/2027/05/awakenings-upclose-2027/396040/",
    "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+   "image": "img/org-awakenings.webp",
+   "card": "img/org-awakenings-card.webp",
+   "thumb": "img/org-awakenings-thumb.webp",
+   "image_w": 800,
+   "image_h": 400,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_type": "festival",
+   "image_credit": "Awakenings",
+   "image_ok": false
   },
   {
    "start": "2027-05-15",
@@ -2363,7 +2750,8 @@
    "region": "Utrecht",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-05-15-clubtrance"
+   "id": "2027-05-15-clubtrance",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-05-15",
@@ -2389,11 +2777,15 @@
    "price": "€119,90",
    "website": "https://dekmantel.com/events/lente-kabinet-2027",
    "description": "Lentekabinet returns to Het Twiske for two days over Pentecost weekend 2027.",
-   "image_src": "https://dekmantel.com/assets/uploads/918a7aa3-aed6-4ad0-a5ba-7a382f878ef0/lente-kabinet-brand_21b92b6b2e48.jpg",
    "image": "img/2027-05-15-lentekabinet.webp",
+   "card": "img/2027-05-15-lentekabinet-card.webp",
    "thumb": "img/2027-05-15-lentekabinet-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://dekmantel.com/assets/uploads/918a7aa3-aed6-4ad0-a5ba-7a382f878ef0/lente-kabinet-brand_21b92b6b2e48.jpg",
+   "image_type": "flyer",
+   "image_credit": "Lentekabinet",
+   "image_ok": true
   },
   {
    "start": "2027-05-29",
@@ -2413,11 +2805,15 @@
    "website": "https://paradigm050.com/events/planet-paradigm-2027/",
    "description": "A one day festival trip! Tickets will become available again soon!",
    "id": "2027-05-29-planetparadigm2027",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Planet27_FB-Banner-scaled.jpg",
    "image": "img/2027-05-29-planetparadigm2027.webp",
+   "card": "img/2027-05-29-planetparadigm2027-card.webp",
    "thumb": "img/2027-05-29-planetparadigm2027-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Planet27_FB-Banner-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "Paradigm",
+   "image_ok": true
   },
   {
    "start": "2027-06-05",
@@ -2437,11 +2833,15 @@
    "website": "https://freeyourmindfestival.nl/events/free-your-mind-festival-2027/",
    "description": "Free Your Mind Festival returns to Arnhem on June 5 & 6 2027! You can pre-register now for the early access ticketsale.",
    "id": "2027-06-05-freeyourmindfestival2027",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/06/FYM-Festival-27.2-SPLITV1_Story-Split-copy-819x1024.png",
    "image": "img/2027-06-05-freeyourmindfestival2027.webp",
+   "card": "img/2027-06-05-freeyourmindfestival2027-card.webp",
    "thumb": "img/2027-06-05-freeyourmindfestival2027-thumb.webp",
    "image_w": 800,
-   "image_h": 1000
+   "image_h": 1000,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/06/FYM-Festival-27.2-SPLITV1_Story-Split-copy-819x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-06-05",
@@ -2457,7 +2857,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-06-05-verkniptfestival"
+   "id": "2027-06-05-verkniptfestival",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-06-21",
@@ -2476,11 +2877,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-boat-party/",
    "id": "2027-06-21-luminosity20yearannivers",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/partyboot-docks-1-zijkant-voor-1800x1200-1.jpg?media=1796140014",
    "image": "img/2027-06-21-luminosity20yearannivers.webp",
+   "card": "img/2027-06-21-luminosity20yearannivers-card.webp",
    "thumb": "img/2027-06-21-luminosity20yearannivers-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/partyboot-docks-1-zijkant-voor-1800x1200-1.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-22",
@@ -2499,11 +2904,15 @@
    "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
    "id": "2027-06-22-luminosity20yearannivers",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Picture-Luminosity.jpg?media=1796140014",
    "image": "img/2027-06-22-luminosity20yearannivers.webp",
+   "card": "img/2027-06-22-luminosity20yearannivers-card.webp",
    "thumb": "img/2027-06-22-luminosity20yearannivers-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Picture-Luminosity.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-23",
@@ -2523,11 +2932,15 @@
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-beachclub-fuel/",
    "sold_out": true,
    "id": "2027-06-23-luminosity20yearannivers",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Season-Opener-beachclub-fuel.jpg?media=1796140014",
    "image": "img/2027-06-23-luminosity20yearannivers.webp",
+   "card": "img/2027-06-23-luminosity20yearannivers-card.webp",
    "thumb": "img/2027-06-23-luminosity20yearannivers-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Season-Opener-beachclub-fuel.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-24",
@@ -2543,7 +2956,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-06-24-luminositybeachfestival2"
+   "id": "2027-06-24-luminositybeachfestival2",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-06-26",
@@ -2562,11 +2976,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-saturday-afterparty/",
    "id": "2027-06-26-luminosity20yearannivers",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Shot-beachclub-fuel-.jpg?media=1796140014",
    "image": "img/2027-06-26-luminosity20yearannivers.webp",
+   "card": "img/2027-06-26-luminosity20yearannivers-card.webp",
    "thumb": "img/2027-06-26-luminosity20yearannivers-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Shot-beachclub-fuel-.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-27",
@@ -2585,11 +3003,7 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/",
    "id": "2027-06-27-beachfestival",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
-   "image": "img/2027-06-27-beachfestival.webp",
-   "thumb": "img/2027-06-27-beachfestival-thumb.webp",
-   "image_w": 300,
-   "image_h": 300
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-06-27",
@@ -2608,11 +3022,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-sunday-afterparty/",
    "id": "2027-06-27-luminosity20yearannivers",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/611442099_1418851056266732_7371833417576499590_n.jpg?media=1796140014",
    "image": "img/2027-06-27-luminosity20yearannivers.webp",
+   "card": "img/2027-06-27-luminosity20yearannivers-card.webp",
    "thumb": "img/2027-06-27-luminosity20yearannivers-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/611442099_1418851056266732_7371833417576499590_n.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-07-09",
@@ -2637,7 +3055,15 @@
    "url": "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
    "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
    "id": "2027-07-09-awakeningsfestival",
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+   "image": "img/org-awakenings.webp",
+   "card": "img/org-awakenings-card.webp",
+   "thumb": "img/org-awakenings-thumb.webp",
+   "image_w": 800,
+   "image_h": 400,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_type": "festival",
+   "image_credit": "Awakenings",
+   "image_ok": false
   },
   {
    "start": "2027-07-10",
@@ -2653,7 +3079,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-07-10-moonbazefestival"
+   "id": "2027-07-10-moonbazefestival",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-07-24",
@@ -2676,7 +3103,8 @@
    "website": "https://www.was030.nl/event/orbit-festival-2027/",
    "description": "Orbit Festival 2027",
    "sold_out": true,
-   "id": "2027-07-24-orbitfestival2027"
+   "id": "2027-07-24-orbitfestival2027",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-07-29",
@@ -2704,11 +3132,15 @@
    "time_end": "23:59",
    "description": "Dekmantel Festival 2027 runs from 28 July to 1 August 2027, with the Amsterdamse Bos days from Friday 30 July to Sunday 1 August. Three-day tickets are on sale now. The line-up is announced later.",
    "sold_out": true,
-   "image_src": "https://dekmantel.com/assets/uploads/284c6ce8-1829-4a49-9e28-b3f92403128f/dekmantel-festival-brand_9e309f5bb553.jpg?w=1200",
    "image": "img/2027-07-29-dekmantelfestival.webp",
+   "card": "img/2027-07-29-dekmantelfestival-card.webp",
    "thumb": "img/2027-07-29-dekmantelfestival-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://dekmantel.com/assets/uploads/284c6ce8-1829-4a49-9e28-b3f92403128f/dekmantel-festival-brand_9e309f5bb553.jpg?w=1200",
+   "image_type": "flyer",
+   "image_credit": "Dekmantel",
+   "image_ok": true
   },
   {
    "start": "2027-07-31",
@@ -2727,11 +3159,15 @@
    "id": "2027-07-31-luminosityatthebeach",
    "url": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/",
    "website": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/beach-club-fuel-opener-fireworks.jpg?media=1796140014",
    "image": "img/2027-07-31-luminosityatthebeach.webp",
+   "card": "img/2027-07-31-luminosityatthebeach-card.webp",
    "thumb": "img/2027-07-31-luminosityatthebeach-thumb.webp",
    "image_w": 800,
-   "image_h": 533
+   "image_h": 533,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/beach-club-fuel-opener-fireworks.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-08-14",
@@ -2751,11 +3187,15 @@
    "website": "https://paradigm050.com/events/paradigm-festival/",
    "description": "Another year, another adventure!",
    "id": "2027-08-14-paradigmfestival",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.43.25.png",
    "image": "img/2027-08-14-paradigmfestival.webp",
+   "card": "img/2027-08-14-paradigmfestival-card.webp",
    "thumb": "img/2027-08-14-paradigmfestival-thumb.webp",
    "image_w": 800,
-   "image_h": 449
+   "image_h": 449,
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.43.25.png",
+   "image_type": "flyer",
+   "image_credit": "Paradigm",
+   "image_ok": true
   },
   {
    "start": "2027-08-27",
@@ -2774,7 +3214,8 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-08-27-mysteryland"
+   "id": "2027-08-27-mysteryland",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-09-10",
@@ -2796,7 +3237,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-09-10-draaimolen"
+   "id": "2027-09-10-draaimolen",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-09-11",
@@ -2812,7 +3254,8 @@
    "region": "Zuid-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-09-11-obliviontrance"
+   "id": "2027-09-11-obliviontrance",
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-10-02",
@@ -2833,11 +3276,15 @@
    "time_start": "15:00",
    "time_end": "00:00",
    "website": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/2-4.jpeg?media=1796140014",
    "image": "img/2027-10-02-luminositypresentsthethr.webp",
+   "card": "img/2027-10-02-luminositypresentsthethr-card.webp",
    "thumb": "img/2027-10-02-luminositypresentsthethr-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/2-4.jpeg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-10-22",
@@ -2856,11 +3303,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/this-is-trance-day/",
    "id": "2027-10-22-thisistranceadeday",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-This-Is-Trance-ADE-Day-1920x1005-1.jpg?media=1796140014",
    "image": "img/2027-10-22-thisistranceadeday.webp",
+   "card": "img/2027-10-22-thisistranceadeday-card.webp",
    "thumb": "img/2027-10-22-thisistranceadeday-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-This-Is-Trance-ADE-Day-1920x1005-1.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-10-22",
@@ -2879,11 +3330,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/this-is-trance-night/",
    "id": "2027-10-22-thisistranceadenight",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/this-is-trance.jpg?media=1796140014",
    "image": "img/2027-10-22-thisistranceadenight.webp",
+   "card": "img/2027-10-22-thisistranceadenight-card.webp",
    "thumb": "img/2027-10-22-thisistranceadenight-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/this-is-trance.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-10-23",
@@ -2902,11 +3357,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/ade-rave-day/",
    "id": "2027-10-23-aderaveday",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Day-1920x1005-1.jpg?media=1796140014",
    "image": "img/2027-10-23-aderaveday.webp",
+   "card": "img/2027-10-23-aderaveday-card.webp",
    "thumb": "img/2027-10-23-aderaveday-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Day-1920x1005-1.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-10-23",
@@ -2925,11 +3384,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/ade-rave-night/",
    "id": "2027-10-23-aderavenight",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-Infinity-ADE-Day-1920x1005_1.jpg?media=1796140014",
    "image": "img/2027-10-23-aderavenight.webp",
+   "card": "img/2027-10-23-aderavenight-card.webp",
    "thumb": "img/2027-10-23-aderavenight-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-Infinity-ADE-Day-1920x1005_1.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-10-23",
@@ -2949,11 +3412,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/infinity-day/",
    "id": "2027-10-23-infinityadeday",
-   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Night-1920x1005-1.jpg?media=1796140014",
    "image": "img/2027-10-23-infinityadeday.webp",
+   "card": "img/2027-10-23-infinityadeday-card.webp",
    "thumb": "img/2027-10-23-infinityadeday-thumb.webp",
    "image_w": 800,
-   "image_h": 419
+   "image_h": 419,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Night-1920x1005-1.jpg?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-11-20",
@@ -2973,11 +3440,15 @@
    "website": "https://freeyourmindfestival.nl/events/free-your-mind-groningen-martiniplaza-2027/",
    "description": "Free Your Mind Groningen Martiniplaza 2027 In November 2027, we return to Martiniplaza in Groningen for the 6th edition of Free Your Mind Groningen Martiniplaza. Pre-register now to stay updated and get access to the first tickets for €35! *Planned...",
    "id": "2027-11-20-freeyourmindgroningenmar",
-   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/FYM-Groningen-2027-Martiniplaza-2-1024x1024.png",
    "image": "img/2027-11-20-freeyourmindgroningenmar.webp",
+   "card": "img/2027-11-20-freeyourmindgroningenmar-card.webp",
    "thumb": "img/2027-11-20-freeyourmindgroningenmar-thumb.webp",
    "image_w": 800,
-   "image_h": 800
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/FYM-Groningen-2027-Martiniplaza-2-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   }
  ]
 }
