@@ -56,8 +56,8 @@
    "card": "img/org-awakenings-card.webp",
    "thumb": "img/org-awakenings-thumb.webp",
    "image_w": 800,
-   "image_h": 400,
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_h": 420,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "image_type": "organisator",
    "image_credit": "Awakenings",
    "image_ok": false
@@ -110,7 +110,7 @@
    "image_src": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png",
    "image_type": "locatie",
    "image_credit": "Toekomstmuziek",
-   "image_ok": false
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -324,7 +324,7 @@
    "image_src": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png",
    "image_type": "locatie",
    "image_credit": "Toekomstmuziek",
-   "image_ok": false
+   "image_ok": true
   },
   {
    "start": "2026-12-05",
@@ -938,7 +938,7 @@
    "image_src": "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp",
    "image_type": "flyer",
    "image_credit": "Colorado goes On Trail",
-   "image_ok": true
+   "image_ok": false
   },
   {
    "start": "2026-12-19",
@@ -959,15 +959,15 @@
    "time_end": "07:00",
    "website": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
    "id": "2026-12-19-funhousexmasedition2026",
-   "image": "img/2026-12-19-funhousexmasedition2026.webp",
-   "card": "img/2026-12-19-funhousexmasedition2026-card.webp",
-   "thumb": "img/2026-12-19-funhousexmasedition2026-thumb.webp",
+   "image": "img/locatie-westweelde.webp",
+   "card": "img/locatie-westweelde-card.webp",
+   "thumb": "img/locatie-westweelde-thumb.webp",
    "image_w": 800,
-   "image_h": 392,
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-   "image_type": "flyer",
+   "image_h": 571,
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/00cf41fee16a205047bf447bfa0a2e1f51aef326-770x550.jpg?w=1920&q=90",
+   "image_type": "locatie",
    "image_credit": "Westweelde",
-   "image_ok": false
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -1786,15 +1786,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-22-hotlinepresentsazzurroke",
-   "image": "img/locatie-complex-maastricht.webp",
-   "card": "img/locatie-complex-maastricht-card.webp",
-   "thumb": "img/locatie-complex-maastricht-thumb.webp",
-   "image_w": 800,
-   "image_h": 534,
-   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
-   "image_type": "locatie",
-   "image_credit": "Complex Maastricht",
-   "image_ok": true
+   "image_type": "gegenereerd"
   },
   {
    "start": "2027-01-23",
@@ -1832,15 +1824,15 @@
    "time_end": "23:59",
    "website": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
    "id": "2027-01-29-luminositypresentsmarkus",
-   "image": "img/2027-01-29-luminositypresentsmarkus.webp",
-   "card": "img/2027-01-29-luminositypresentsmarkus-card.webp",
-   "thumb": "img/2027-01-29-luminositypresentsmarkus-thumb.webp",
-   "image_w": 800,
-   "image_h": 392,
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-   "image_type": "flyer",
+   "image": "img/org-luminosity.webp",
+   "card": "img/org-luminosity-card.webp",
+   "thumb": "img/org-luminosity-thumb.webp",
+   "image_w": 768,
+   "image_h": 512,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+   "image_type": "organisator",
    "image_credit": "Luminosity",
-   "image_ok": false
+   "image_ok": true
   },
   {
    "start": "2027-01-29",
@@ -2288,8 +2280,8 @@
    "card": "img/org-awakenings-card.webp",
    "thumb": "img/org-awakenings-thumb.webp",
    "image_w": 800,
-   "image_h": 400,
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_h": 420,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "image_type": "festival",
    "image_credit": "Awakenings",
    "image_ok": false
@@ -2433,8 +2425,8 @@
    "card": "img/org-awakenings-card.webp",
    "thumb": "img/org-awakenings-thumb.webp",
    "image_w": 800,
-   "image_h": 400,
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_h": 420,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "image_type": "festival",
    "image_credit": "Awakenings",
    "image_ok": false
@@ -2720,15 +2712,15 @@
    "time_end": "00:00",
    "website": "https://westweelde.nl/events/tranceheaven-2027-03-20",
    "id": "2027-03-20-tranceheaven",
-   "image": "img/2027-03-20-tranceheaven.webp",
-   "card": "img/2027-03-20-tranceheaven-card.webp",
-   "thumb": "img/2027-03-20-tranceheaven-thumb.webp",
+   "image": "img/locatie-westweelde.webp",
+   "card": "img/locatie-westweelde-card.webp",
+   "thumb": "img/locatie-westweelde-thumb.webp",
    "image_w": 800,
-   "image_h": 392,
-   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-   "image_type": "flyer",
+   "image_h": 571,
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/00cf41fee16a205047bf447bfa0a2e1f51aef326-770x550.jpg?w=1920&q=90",
+   "image_type": "locatie",
    "image_credit": "Westweelde",
-   "image_ok": false
+   "image_ok": true
   },
   {
    "start": "2027-03-26",
@@ -3031,8 +3023,8 @@
    "card": "img/org-awakenings-card.webp",
    "thumb": "img/org-awakenings-thumb.webp",
    "image_w": 800,
-   "image_h": 400,
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_h": 420,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "image_type": "festival",
    "image_credit": "Awakenings",
    "image_ok": false
@@ -3382,8 +3374,8 @@
    "card": "img/org-awakenings-card.webp",
    "thumb": "img/org-awakenings-thumb.webp",
    "image_w": 800,
-   "image_h": 400,
-   "image_src": "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "image_h": 420,
+   "image_src": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "image_type": "festival",
    "image_credit": "Awakenings",
    "image_ok": false
