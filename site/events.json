@@ -664,7 +664,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/19-year-anniversary-by-day/",
-   "id": "2026-12-19-19yearanniversarybyday"
+   "id": "2026-12-19-19yearanniversarybyday",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2.jpg?media=1796140014",
+   "image": "img/2026-12-19-19yearanniversarybyday.webp",
+   "thumb": "img/2026-12-19-19yearanniversarybyday-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2026-12-19",
@@ -716,7 +721,8 @@
    "time_start": "22:00",
    "time_end": "07:00",
    "website": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
-   "id": "2026-12-19-funhousexmasedition2026"
+   "id": "2026-12-19-funhousexmasedition2026",
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
   },
   {
    "start": "2026-12-19",
@@ -774,7 +780,12 @@
    "region": "Noord-Holland",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2026-12-19-luminositypresentsthisis"
+   "id": "2026-12-19-luminositypresentsthisis",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+   "image": "img/2026-12-19-luminositypresentsthisis.webp",
+   "thumb": "img/2026-12-19-luminositypresentsthisis-thumb.webp",
+   "image_w": 768,
+   "image_h": 512
   },
   {
    "start": "2026-12-19",
@@ -1229,7 +1240,8 @@
    "region": "Noord-Brabant",
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
-   "id": "2027-01-09-tegendraadsindoor"
+   "id": "2027-01-09-tegendraadsindoor",
+   "image_src": "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png"
   },
   {
    "start": "2027-01-15",
@@ -1392,7 +1404,8 @@
    "time_start": "16:00",
    "time_end": "23:59",
    "website": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
-   "id": "2027-01-29-luminositypresentsmarkus"
+   "id": "2027-01-29-luminositypresentsmarkus",
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
   },
   {
    "start": "2027-01-29",
@@ -2091,7 +2104,8 @@
    "time_start": "15:00",
    "time_end": "00:00",
    "website": "https://westweelde.nl/events/tranceheaven-2027-03-20",
-   "id": "2027-03-20-tranceheaven"
+   "id": "2027-03-20-tranceheaven",
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
   },
   {
    "start": "2027-03-26",
@@ -2176,7 +2190,12 @@
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-28-luminosityseasonopening",
    "url": "https://luminosity-events.nl/events/luminosity-season-opening-2027/",
-   "website": "https://luminosity-events.nl/events/luminosity-season-opening-2027/"
+   "website": "https://luminosity-events.nl/events/luminosity-season-opening-2027/",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/549214239_1327154705436368_4894469006766202796_n.jpg?media=1796140014",
+   "image": "img/2027-03-28-luminosityseasonopening.webp",
+   "thumb": "img/2027-03-28-luminosityseasonopening-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-04-10",
@@ -2456,7 +2475,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-boat-party/",
-   "id": "2027-06-21-luminosity20yearannivers"
+   "id": "2027-06-21-luminosity20yearannivers",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/partyboot-docks-1-zijkant-voor-1800x1200-1.jpg?media=1796140014",
+   "image": "img/2027-06-21-luminosity20yearannivers.webp",
+   "thumb": "img/2027-06-21-luminosity20yearannivers-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-06-22",
@@ -2474,7 +2498,12 @@
    "last_seen": "2026-12-04T14:55Z",
    "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
-   "id": "2027-06-22-luminosity20yearannivers"
+   "id": "2027-06-22-luminosity20yearannivers",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Picture-Luminosity.jpg?media=1796140014",
+   "image": "img/2027-06-22-luminosity20yearannivers.webp",
+   "thumb": "img/2027-06-22-luminosity20yearannivers-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-06-23",
@@ -2493,7 +2522,12 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-beachclub-fuel/",
    "sold_out": true,
-   "id": "2027-06-23-luminosity20yearannivers"
+   "id": "2027-06-23-luminosity20yearannivers",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Season-Opener-beachclub-fuel.jpg?media=1796140014",
+   "image": "img/2027-06-23-luminosity20yearannivers.webp",
+   "thumb": "img/2027-06-23-luminosity20yearannivers-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-06-24",
@@ -2527,7 +2561,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-saturday-afterparty/",
-   "id": "2027-06-26-luminosity20yearannivers"
+   "id": "2027-06-26-luminosity20yearannivers",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Shot-beachclub-fuel-.jpg?media=1796140014",
+   "image": "img/2027-06-26-luminosity20yearannivers.webp",
+   "thumb": "img/2027-06-26-luminosity20yearannivers-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-06-27",
@@ -2545,7 +2584,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/",
-   "id": "2027-06-27-beachfestival"
+   "id": "2027-06-27-beachfestival",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
+   "image": "img/2027-06-27-beachfestival.webp",
+   "thumb": "img/2027-06-27-beachfestival-thumb.webp",
+   "image_w": 300,
+   "image_h": 300
   },
   {
    "start": "2027-06-27",
@@ -2563,7 +2607,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-sunday-afterparty/",
-   "id": "2027-06-27-luminosity20yearannivers"
+   "id": "2027-06-27-luminosity20yearannivers",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/611442099_1418851056266732_7371833417576499590_n.jpg?media=1796140014",
+   "image": "img/2027-06-27-luminosity20yearannivers.webp",
+   "thumb": "img/2027-06-27-luminosity20yearannivers-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-07-09",
@@ -2677,7 +2726,12 @@
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-07-31-luminosityatthebeach",
    "url": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/",
-   "website": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/"
+   "website": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/beach-club-fuel-opener-fireworks.jpg?media=1796140014",
+   "image": "img/2027-07-31-luminosityatthebeach.webp",
+   "thumb": "img/2027-07-31-luminosityatthebeach-thumb.webp",
+   "image_w": 800,
+   "image_h": 533
   },
   {
    "start": "2027-08-14",
@@ -2778,7 +2832,12 @@
    "url": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/",
    "time_start": "15:00",
    "time_end": "00:00",
-   "website": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/"
+   "website": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/2-4.jpeg?media=1796140014",
+   "image": "img/2027-10-02-luminositypresentsthethr.webp",
+   "thumb": "img/2027-10-02-luminositypresentsthethr-thumb.webp",
+   "image_w": 800,
+   "image_h": 800
   },
   {
    "start": "2027-10-22",
@@ -2796,7 +2855,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/this-is-trance-day/",
-   "id": "2027-10-22-thisistranceadeday"
+   "id": "2027-10-22-thisistranceadeday",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-This-Is-Trance-ADE-Day-1920x1005-1.jpg?media=1796140014",
+   "image": "img/2027-10-22-thisistranceadeday.webp",
+   "thumb": "img/2027-10-22-thisistranceadeday-thumb.webp",
+   "image_w": 800,
+   "image_h": 419
   },
   {
    "start": "2027-10-22",
@@ -2814,7 +2878,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/this-is-trance-night/",
-   "id": "2027-10-22-thisistranceadenight"
+   "id": "2027-10-22-thisistranceadenight",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/this-is-trance.jpg?media=1796140014",
+   "image": "img/2027-10-22-thisistranceadenight.webp",
+   "thumb": "img/2027-10-22-thisistranceadenight-thumb.webp",
+   "image_w": 800,
+   "image_h": 419
   },
   {
    "start": "2027-10-23",
@@ -2832,7 +2901,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/ade-rave-day/",
-   "id": "2027-10-23-aderaveday"
+   "id": "2027-10-23-aderaveday",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Day-1920x1005-1.jpg?media=1796140014",
+   "image": "img/2027-10-23-aderaveday.webp",
+   "thumb": "img/2027-10-23-aderaveday-thumb.webp",
+   "image_w": 800,
+   "image_h": 419
   },
   {
    "start": "2027-10-23",
@@ -2850,7 +2924,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/ade-rave-night/",
-   "id": "2027-10-23-aderavenight"
+   "id": "2027-10-23-aderavenight",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-Infinity-ADE-Day-1920x1005_1.jpg?media=1796140014",
+   "image": "img/2027-10-23-aderavenight.webp",
+   "thumb": "img/2027-10-23-aderavenight-thumb.webp",
+   "image_w": 800,
+   "image_h": 419
   },
   {
    "start": "2027-10-23",
@@ -2869,7 +2948,12 @@
    "source": "Luminosity",
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/infinity-day/",
-   "id": "2027-10-23-infinityadeday"
+   "id": "2027-10-23-infinityadeday",
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/Luminosity-ADE-Rave-Night-1920x1005-1.jpg?media=1796140014",
+   "image": "img/2027-10-23-infinityadeday.webp",
+   "thumb": "img/2027-10-23-infinityadeday-thumb.webp",
+   "image_w": 800,
+   "image_h": 419
   },
   {
    "start": "2027-11-20",
