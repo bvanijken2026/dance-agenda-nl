@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches-ignore: [main]   # testrun op een werkbranch: niets opslaan
-    paths: ["scripts/**", "data/sources.json", ".github/workflows/update.yml"]
+    paths: ["scripts/**", "tests/**", "data/sources.json", ".github/workflows/update.yml"]
 
 permissions:
   contents: write
