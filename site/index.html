@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dance Agenda NL</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, nightlife listing
+   IDEA a club flyer wall / ticket-office agenda board
+   PICTURE month strip: every event as a coloured block per genre, click a month to filter
+   COLOUR night ground, warm white ink, coral house, magenta hard house, sky trance, lime techno
+   TYPE Unbounded + Inter
+   LAYOUT title + filters top, month strip full width, agenda list with hanging dates; phone stacks */
+:root{color-scheme:dark;--bg:#0f0e14;--panel:#18171f;--line:#2b2935;--ink:#f4f1ea;--mute:#a7a3b3;--house:#ff6b4a;--hardhouse:#ef3f9c;--trance:#5cc8ff;--techno:#c6ef4a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:800 clamp(32px,5vw,52px)/1.05 Unbounded,Inter,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.lead{color:var(--mute);margin:0;max-width:60ch}
+.top{display:grid;gap:20px;align-items:end}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) auto}}
+.count{font:600 15px Inter;color:var(--mute);white-space:nowrap}
+.count b{font:800 40px/1 Unbounded;color:var(--ink);display:block}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;align-items:center}
+.chip{font:600 15px Inter;color:var(--ink);background:transparent;border:2px solid var(--c);border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--c);color:#0f0e14}
+.chip:focus-visible,select:focus-visible,input:focus-visible,.mo:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+select,input{font:16px Inter;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input{flex:1 1 200px}
+.reset{background:none;border:0;color:var(--mute);font:500 15px Inter;text-decoration:underline;cursor:pointer;min-height:44px}
+.strip{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:28px;align-items:end}
+.mo{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 6px 8px;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px}
+.mo[aria-pressed=true]{border-color:var(--ink);background:#23212c}
+.stack{display:flex;flex-wrap:wrap-reverse;gap:3px;justify-content:center;align-content:flex-start}
+.stack i{width:14px;height:14px;border-radius:3px;background:var(--c)}
+.mo span{display:block;font:600 13px Inter;margin-top:8px;text-align:center}
+.mo small{display:block;color:var(--mute);font-size:13px;text-align:center}
+@media(max-width:700px){.strip{grid-template-columns:repeat(6,minmax(0,1fr))}.mo{min-height:110px}.stack i{width:10px;height:10px}}
+.month{font:800 22px/1.2 Unbounded;margin:36px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.d{font:800 28px/1 Unbounded}
+.d small{display:block;font:500 13px Inter;color:var(--mute);margin-top:6px}
+.n{font:600 18px/1.3 Inter;margin:0}
+.w{color:var(--mute);margin:2px 0 8px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font:600 13px Inter;border-radius:6px;padding:2px 8px;background:var(--c);color:#0f0e14}
+.fest{font:600 13px Inter;border:1px solid var(--line);border-radius:6px;padding:1px 8px;color:var(--mute)}
+.src{color:var(--ink);font:600 15px Inter;white-space:nowrap;padding:8px 0}
+.src:hover{color:var(--trance)}
+@media(max-width:600px){.ev{grid-template-columns:64px minmax(0,1fr)}.d{font-size:22px}.src{grid-column:2}}
+.empty{padding:40px 0;color:var(--mute)}
+.note{color:var(--mute);font-size:14px;border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+</style>
+</head><body>
+
+<div class="band"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Dance Agenda NL</h1>
+      <p class="lead">House, hard house, trance en techno in Nederland, van clubnacht tot festival. Elk feest linkt naar de pagina waar het gecontroleerd is.</p>
+    </div>
+    <div class="count"><b id="cnt">0</b>feesten gevonden</div>
+  </div>
+
+  <div class="filters" id="genres"></div>
+  <div class="filters">
+    <select id="region" aria-label="Regio"></select>
+    <select id="type" aria-label="Soort">
+      <option value="">Clubnachten en festivals</option>
+      <option value="club">Alleen clubnachten</option>
+      <option value="fest">Alleen festivals</option>
+    </select>
+    <input id="q" type="search" placeholder="Zoek op naam, artiest, club of stad" aria-label="Zoeken">
+    <button class="reset" id="reset" type="button">Alles wissen</button>
+  </div>
+
+  <div class="strip" id="strip"></div>
+  <div id="list"></div>
+
+  <p class="note"><span id="upd"></span> De agenda wordt elke week automatisch bijgewerkt vanuit de agenda's van clubs en organisatoren. Het genre wordt ingeschat op basis van organisator en line-up; bij "genre?" is dat nog niet gecontroleerd. Check altijd de bron voor tickets en wijzigingen.</p>
+</div></div>
+
+<script>
+{
+const G={house:'House',hardhouse:'Hard house',trance:'Trance',techno:'Techno'};
+let E=[];
+const MN=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+const DN=['zo','ma','di','wo','do','vr','za'];
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const mk=s=>s.slice(0,7);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let months=[];
+function buildMonths(){months=[];const t=new Date();for(let i=0;i<12;i++){const d=new Date(t.getFullYear(),t.getMonth()+i,1);months.push(d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'))}}
+
+const st={g:new Set(),r:'',t:'',q:'',m:''};
+const $=id=>document.getElementById(id);
+$('genres').innerHTML=Object.entries(G).map(([k,l])=>`<button class="chip" type="button" data-g="${k}" aria-pressed="false" style="--c:var(--${k})">${l}</button>`).join('');
+
+const today=new Date();today.setHours(0,0,0,0);
+const match=(e,skipMonth)=>{
+  if(pd(e.e||e.s)<today)return false;
+  if(st.g.size&&!e.g.some(g=>st.g.has(g)))return false;
+  if(st.r&&e.r!==st.r)return false;
+  if(st.t==='club'&&e.f)return false;
+  if(st.t==='fest'&&!e.f)return false;
+  if(st.q){const h=(e.n+' '+e.v+' '+e.c).toLowerCase();if(!h.includes(st.q.toLowerCase()))return false}
+  if(!skipMonth&&st.m&&mk(e.s)!==st.m)return false;
+  return true};
+
+function render(){
+  const base=E.filter(e=>match(e,true));
+  $('strip').innerHTML=months.map(m=>{
+    const es=base.filter(e=>mk(e.s)===m);const[y,mm]=m.split('-');
+    return `<button class="mo" type="button" data-m="${m}" aria-pressed="${st.m===m}" aria-label="${MN[mm-1]} ${y}, ${es.length} feesten"><div class="stack">${es.map(e=>`<i style="--c:var(--${e.g[0]})" title="${esc(e.n)}"></i>`).join('')}</div><span>${MN[mm-1].slice(0,3)}</span><small>${es.length}</small></button>`}).join('');
+  const list=E.filter(e=>match(e,false)).sort((a,b)=>a.s.localeCompare(b.s));
+  $('cnt').textContent=list.length;
+  if(!list.length){$('list').innerHTML='<p class="empty">Geen feesten met deze filters. Probeer een ander genre of een andere regio.</p>';return}
+  let out='',cur='';
+  for(const e of list){
+    const m=mk(e.s);if(m!==cur){cur=m;const[y,mm]=m.split('-');out+=`<h2 class="month">${MN[mm-1]} ${y}</h2>`}
+    const d=pd(e.s),de=e.e?pd(e.e):null;
+    const sub=de?`t/m ${DN[de.getDay()]} ${de.getDate()}${de.getMonth()!==d.getMonth()?' '+MN[de.getMonth()].slice(0,3):''}`:DN[d.getDay()];
+    const where=!e.v||e.v===e.c?esc(e.c||''):`${esc(e.v)}${e.c?', '+esc(e.c):''}`;
+    out+=`<article class="ev"><div class="d">${d.getDate()}<small>${sub}</small></div><div><p class="n">${esc(e.n)}</p><p class="w">${where} · ${esc(e.r)}</p><div class="tags">${e.g.map(g=>`<span class="tag" style="--c:var(--${g})">${G[g]}</span>`).join('')}${e.f?'<span class="fest">Festival</span>':''}${e.z?'':'<span class="fest" title="Genre automatisch ingeschat">genre?</span>'}</div></div><a class="src" href="${esc(e.u)}" target="_blank" rel="noopener">Bron ↗</a></article>`}
+  $('list').innerHTML=out}
+
+$('genres').addEventListener('click',ev=>{const b=ev.target.closest('.chip');if(!b)return;const g=b.dataset.g;st.g.has(g)?st.g.delete(g):st.g.add(g);b.setAttribute('aria-pressed',st.g.has(g));render()});
+$('strip').addEventListener('click',ev=>{const b=ev.target.closest('.mo');if(!b)return;st.m=st.m===b.dataset.m?'':b.dataset.m;render()});
+$('region').addEventListener('change',e=>{st.r=e.target.value;render()});
+$('type').addEventListener('change',e=>{st.t=e.target.value;render()});
+$('q').addEventListener('input',e=>{st.q=e.target.value.trim();render()});
+$('reset').addEventListener('click',()=>{st.g.clear();st.r=st.t=st.q=st.m='';$('region').value='';$('type').value='';$('q').value='';document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));render()});
+fetch('events.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+  E=d.events.map(e=>({s:e.start,e:e.end||'',n:e.name,v:e.venue||'',c:e.city||'',g:e.genres,f:e.festival,u:e.url,r:e.region||'Onbekend',z:e.genre_zeker!==false}));
+  const regs=[...new Set(E.map(e=>e.r))].sort((a,b)=>(a==='Onbekend')-(b==='Onbekend')||a.localeCompare(b));
+  $('region').innerHTML='<option value="">Heel Nederland</option>'+regs.map(r=>`<option>${esc(r)}</option>`).join('');
+  const u=new Date(d.bijgewerkt);$('upd').textContent=isNaN(u)?'':'Bijgewerkt op '+u.toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'})+'.';
+  buildMonths();render();
+}).catch(()=>{$('list').innerHTML='<p class="empty">De agenda kon niet geladen worden. Probeer het later opnieuw.</p>'});
+}
+</script>
+</body></html>

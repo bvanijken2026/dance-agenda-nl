@@ -1,0 +1,5 @@
+{
+    "_uitleg": "correcties: {id: {genres: [...], ...}} past een feest aan. verbergen: [id, ...] haalt een feest weg. Het id staat in data/laatste-run.md.",
+    "correcties": {},
+    "verbergen": []
+}

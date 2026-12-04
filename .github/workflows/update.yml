@@ -1,0 +1,40 @@
+name: Agenda bijwerken
+
+on:
+  schedule:
+    - cron: "0 5 * * 1"   # elke maandag rond 06:00 Nederlandse tijd
+  workflow_dispatch: {}
+  push:
+    branches-ignore: [main]   # testrun op een werkbranch: niets opslaan
+    paths: ["scripts/**", "data/sources.json", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agenda-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Agenda's ophalen
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+        run: python scripts/update.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Wijzigingen opslaan
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "dance-agenda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/events.json data/laatste-run.md
+          git diff --cached --quiet || git commit -m "Agenda bijgewerkt $(date -u +%Y-%m-%d)"
+          git push

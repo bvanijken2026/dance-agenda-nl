@@ -1,0 +1,467 @@
+[
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "PIV presents: Octave One",
+  "venue": "Bajes Amsterdam",
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/piv-presents-octave-one-bajes-amsterdam-2026-12-04",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "Toy Tonics",
+  "venue": "SISSI'S Amsterdam",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/toy-tonics-sissis-amsterdam-2026-12-04",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-04",
+  "end": null,
+  "name": "BASIS: Luca Agnelli, Jo3y3t, BP-EM, Ultimo",
+  "venue": "Basis",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578197/basis-luca-agnelli-jo3y3t-bp-em-ultimo",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Thuishaven with Bart Skils 5HRS",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Vieze Asbak b2b Kruelty All Day Long",
+  "venue": "AFAS Live",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "De Interventie: JAPAU All Night Long",
+  "venue": "Now&Wow",
+  "city": "Rotterdam",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/504143/De-Interventie-JAPAU-All-Night-Long/Now-Wow/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-05",
+  "end": null,
+  "name": "Transcend ft. Vladimir Dubyshkin + Jessie Dols",
+  "venue": "Luxor Live",
+  "city": "Arnhem",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-11",
+  "end": null,
+  "name": "Toffler presents: Trancemaster Krause (3hr set)",
+  "venue": "Toffler",
+  "city": "Rotterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582319/toffler-presents-trancemaster-krause-3hr-set-trias-kinetica-lizzy",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-11",
+  "end": null,
+  "name": "Hotline presents Kyle Starkey (all night long)",
+  "venue": "Complex",
+  "city": "Maastricht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-12",
+  "end": null,
+  "name": "Winter of Love Festival",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/winter-of-love-festival-amsterdam-netherlands-2026",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-18",
+  "end": null,
+  "name": "Art of House",
+  "venue": "Club Up",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/582347/art-of-house",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-19",
+  "end": null,
+  "name": "Luminosity 19 Year Anniversary",
+  "venue": "Q-Factory",
+  "city": "Amsterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://trance-family.com/a-state-of-trance-festival-2027/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-19",
+  "end": null,
+  "name": "Soenda presents: DIØN All Day Long",
+  "venue": "KABUL à GoGo",
+  "city": "Utrecht",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/502214/Soenda-Presents-DION-All-Day-Long/KABUL-a-GoGo/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-19",
+  "end": null,
+  "name": "Colorado goes On Trail",
+  "venue": "Inter-City",
+  "city": "Den Haag",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-20",
+  "end": null,
+  "name": "Thuishaven w/ Mall Grab, Milion, Lucky Done Gone",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/496914/Thuishaven-w-Mall-Grab-Milion-Lucky-Done-Gone/Thuishaven-festivalterrein-/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-27",
+  "end": null,
+  "name": "Housequake's History of House Tour",
+  "venue": "Luxor Live",
+  "city": "Arnhem",
+  "genres": [
+   "house"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/561977/housequakes-history-of-house-tour-2026",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-31",
+  "end": null,
+  "name": "Free Your Mind x Teletech NYE",
+  "venue": "AFAS Live",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/575900/free-your-mind-x-teletech-new-years-eve",
+  "source": "handmatig"
+ },
+ {
+  "start": "2026-12-31",
+  "end": null,
+  "name": "NYE: Funky Fabrique x Supertrance",
+  "venue": "Nobel",
+  "city": "Leiden",
+  "genres": [
+   "house",
+   "trance"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581999/nye-funky-fabrique-x-supertrance",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-01",
+  "end": null,
+  "name": "Free Your Mind x Teletech New Year's Day",
+  "venue": "AFAS Live",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/575901/free-your-mind-x-teletech-new-years-day",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-09",
+  "end": null,
+  "name": "Tegendraads Indoor",
+  "venue": "Brabanthallen",
+  "city": "Den Bosch",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.djguide.nl/party.p/574302/tegendraads-indoor-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-15",
+  "end": null,
+  "name": "KELLAR all night",
+  "venue": "013",
+  "city": "Tilburg",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.djguide.nl/party.p/581704/kellar-all-nght",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-16",
+  "end": null,
+  "name": "IOSIO 10HRS",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse",
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/497390/IOSIO-10HRS/Thuishaven-festivalterrein-/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-17",
+  "end": null,
+  "name": "DIØN b2b Alignment",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/504080/DION-b2b-Alignment/Thuishaven-festivalterrein-/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-01-30",
+  "end": null,
+  "name": "Tony Junior presents",
+  "venue": "Melkweg",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-02-14",
+  "end": null,
+  "name": "Sam Hofman",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "hardhouse",
+   "techno"
+  ],
+  "festival": false,
+  "url": "https://www.podiuminfo.nl/concert/505027/Sam-Hofman/Thuishaven-festivalterrein-/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-02-26",
+  "end": "2027-02-27",
+  "name": "A State of Trance",
+  "venue": "Ahoy",
+  "city": "Rotterdam",
+  "genres": [
+   "trance"
+  ],
+  "festival": true,
+  "url": "https://www.festivalinfo.nl/festival/37130/A-State-of-Trance-Rotterdam/2027/",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-03-26",
+  "end": "2027-03-28",
+  "name": "DGTL",
+  "venue": null,
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/dgtl-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-04-10",
+  "end": null,
+  "name": "We Are IT Festival",
+  "venue": null,
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/we-are-it-festival-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-05-15",
+  "end": "2027-05-16",
+  "name": "Awakenings Upclose",
+  "venue": null,
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/awakenings-upclose-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-05-15",
+  "end": "2027-05-16",
+  "name": "Lentekabinet",
+  "venue": "Het Twiske",
+  "city": "Oostzaan",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://rts.fm/festivals/lente-kabinet",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-06-05",
+  "end": null,
+  "name": "Verknipt Festival",
+  "venue": "Aquabest",
+  "city": "Best",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.djguide.nl/party.p/581548/verknipt-festival-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-07-09",
+  "end": "2027-07-11",
+  "name": "Awakenings Festival",
+  "venue": "Beekse Bergen",
+  "city": "Hilvarenbeek",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/awakenings-festival-hilvarenbeek-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-07-29",
+  "end": "2027-08-02",
+  "name": "Dekmantel Festival",
+  "venue": "Amsterdamse Bos",
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-08-27",
+  "end": "2027-08-29",
+  "name": "Mysteryland",
+  "venue": "Haarlemmermeerse Bos",
+  "city": "Haarlemmermeer",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://www.technoairlines.com/festival/mysteryland-haarlemmermeer-netherlands-2027",
+  "source": "handmatig"
+ },
+ {
+  "start": "2027-09-10",
+  "end": "2027-09-11",
+  "name": "Draaimolen",
+  "venue": null,
+  "city": "Tilburg",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "url": "https://rts.fm/festivals/draaimolen",
+  "source": "handmatig"
+ }
+]

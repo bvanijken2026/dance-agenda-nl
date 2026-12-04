@@ -1,0 +1,93 @@
+"""Genre- en regiobepaling voor de dance-agenda.
+
+classify() kijkt naar trefwoorden en bekende artiesten/concepten in de tekst van
+een feest. Vul de lijsten gerust aan: dat is de makkelijkste manier om het
+script slimmer te maken.
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+
+GENRES = ("house", "hardhouse", "trance", "techno")
+
+# Trefwoorden en namen per genre. Alles in kleine letters, zonder accenten.
+WORDS: dict[str, list[str]] = {
+    "hardhouse": [
+        "hard house", "hardhouse", "hard groove", "hardgroove", "hard bounce",
+        "vieze asbak", "japau", "sam hofman", "iosio", "kruelty",
+    ],
+    "trance": [
+        "trance", "a state of trance", "asot", "luminosity", "dreamstate", "transmission",
+        "armin van buuren", "ferry corsten", "aly & fila", "aly and fila", "john o'callaghan",
+        "paul van dyk", "giuseppe ottaviani", "ilan bluestone", "vini vici", "gareth emery",
+        "markus schulz", "andrew rayel", "cosmic gate", "tiesto classics", "supertrance", "trancemaster krause",
+    ],
+    "techno": [
+        "techno", "awakenings", "verknipt", "dgtl", "dekmantel", "teletech", "free your mind",
+        "tegendraads", "draaimolen", "charlotte de witte", "amelie lens", "reinier zonneveld",
+        "adam beyer", "joris voorn", "bart skils", "kellar", "kyle starkey", "dax j",
+        "i hate models", "nico moreno", "sara landry", "indira paganotto", "speedy j",
+        "ben klock", "len faki", "octave one", "boiler room", "possession", "klubkrai",
+    ],
+    "house": [
+        "house", "disco", "deep house", "tech house", "afro house", "melodic house",
+        "housequake", "toy tonics", "mall grab", "fisher", "chris lake", "michael bibi",
+        "solomun", "black coffee", "dixon", "keinemusik", "mochakk", "art of house",
+        "lentekabinet", "mysteryland", "7th sunday", "het nest",
+    ],
+}
+
+# Genres die we bewust niet tonen. Een feest met alleen deze woorden valt af.
+EXCLUDE = ["hardstyle", "hardcore", "frenchcore", "uptempo", "raw classics", "qlimax",
+           "defqon", "masters of hardcore", "thunderdome", "drum & bass", "drum and bass",
+           "dnb", "hip hop", "hiphop", "r&b", "reggaeton", "latin", "foute party", "kerstconcert"]
+
+
+def _norm(s: str) -> str:
+    s = (s or "").replace("ø", "o").replace("Ø", "O")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"\s+", " ", s)
+
+
+def _has(text: str, word: str) -> bool:
+    return re.search(r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])", text) is not None
+
+
+def classify(text: str) -> tuple[list[str] | None, bool]:
+    """Geeft (genres, zeker).
+
+    genres is None als het feest duidelijk een ander genre is (bijv. hardstyle),
+    een lege lijst als er niets herkend is.
+    """
+    t = _norm(text)
+    found = [g for g in GENRES if any(_has(t, w) for w in WORDS[g])]
+    # "hard house" bevat "house": dan niet ook nog als gewone house tellen.
+    if "hardhouse" in found and "house" in found and not any(
+        _has(t.replace("hard house", ""), w) for w in WORDS["house"]
+    ):
+        found.remove("house")
+    if not found:
+        return (None if any(_has(t, w) for w in EXCLUDE) else []), False
+    return found, True
+
+
+CITY_TO_PROVINCE = {
+    "Noord-Holland": "amsterdam, haarlem, haarlemmermeer, hoofddorp, zaandam, oostzaan, velsen, velsen-zuid, alkmaar, hilversum, purmerend, hoorn, den helder, bloemendaal, spaarnwoude, amstelveen",
+    "Zuid-Holland": "rotterdam, den haag, 's-gravenhage, the hague, scheveningen, leiden, delft, dordrecht, zoetermeer, gouda, schiedam, vlaardingen",
+    "Utrecht": "utrecht, amersfoort, nieuwegein, zeist, veenendaal",
+    "Noord-Brabant": "eindhoven, tilburg, breda, den bosch, 's-hertogenbosch, rosmalen, hilvarenbeek, best, helmond, oss, haaren, roosendaal, bergen op zoom",
+    "Gelderland": "arnhem, nijmegen, apeldoorn, ede, doetinchem, harderwijk",
+    "Limburg": "maastricht, venlo, heerlen, roermond, sittard, weert, landgraaf",
+    "Overijssel": "zwolle, enschede, deventer, hengelo, almelo",
+    "Groningen": "groningen",
+    "Friesland": "leeuwarden, sneek, heerenveen",
+    "Drenthe": "assen, emmen",
+    "Flevoland": "almere, lelystad, biddinghuizen, dronten",
+    "Zeeland": "middelburg, vlissingen",
+}
+_CITY = {_norm(c): prov for prov, cities in CITY_TO_PROVINCE.items() for c in cities.split(", ")}
+
+
+def province(city: str | None) -> str:
+    return _CITY.get(_norm(city or "").strip(), "Onbekend")
