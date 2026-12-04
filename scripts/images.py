@@ -18,6 +18,7 @@ import json
 import re
 import sys
 import unicodedata
+import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -57,6 +58,7 @@ def generic_urls(events: list[dict]) -> set[str]:
 
 
 def download(url: str) -> bytes:
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.5"})
     with urllib.request.urlopen(req, timeout=25) as r:
         ctype = r.headers.get("Content-Type", "")
@@ -176,6 +178,14 @@ def write_review(res: dict) -> None:
 
 def main() -> int:
     data = json.loads(EVENTS.read_text())
+    if "--zonder-zoeken" not in sys.argv:
+        # Feesten zonder afbeelding: zoek de og:image op de officiële feest-, ticket- of organisatorpagina.
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import update
+        log: list[str] = []
+        update.MAX_IMAGE_FETCHES = 250
+        update.enrich_images([e for e in data["events"] if not (e.get("image") or e.get("image_src"))], log)
+        print("\n".join(log))
     res = process(data["events"])
     EVENTS.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write_review(res)
