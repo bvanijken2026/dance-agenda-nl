@@ -1,0 +1,71 @@
+name: Feest toevoegen
+description: Zet een house, hard house, trance of techno feest in Nederland in de agenda.
+title: "Feest: "
+labels: ["nieuw feest"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bedankt! We controleren elk feest voordat het online komt. Alleen house, hard house, trance en techno in Nederland.
+  - type: input
+    id: naam
+    attributes: {label: Naam van het feest}
+    validations: {required: true}
+  - type: input
+    id: datum
+    attributes: {label: Datum, description: "Formaat JJJJ-MM-DD, bijvoorbeeld 2027-01-23", placeholder: "2027-01-23"}
+    validations: {required: true}
+  - type: input
+    id: einddatum
+    attributes: {label: Einddatum (alleen bij meerdaagse festivals), placeholder: "2027-01-24"}
+  - type: input
+    id: tijd
+    attributes: {label: Tijd, placeholder: "23:00 - 05:00"}
+  - type: input
+    id: locatie
+    attributes: {label: Club of locatie}
+    validations: {required: true}
+  - type: input
+    id: adres
+    attributes: {label: Adres, placeholder: "Postjesweg 1"}
+  - type: input
+    id: stad
+    attributes: {label: Stad}
+    validations: {required: true}
+  - type: checkboxes
+    id: genres
+    attributes:
+      label: Genre
+      options:
+        - label: House
+        - label: Hard house
+        - label: Trance
+        - label: Techno
+  - type: textarea
+    id: lineup
+    attributes: {label: Line-up, description: Eén artiest per regel}
+  - type: textarea
+    id: timetable
+    attributes: {label: Timetable (optioneel), description: "Eén regel per set, bijvoorbeeld: 23:00 Olivia Lensen"}
+  - type: input
+    id: tickets
+    attributes: {label: Ticketlink}
+  - type: input
+    id: website
+    attributes: {label: Website of eventpagina}
+    validations: {required: true}
+  - type: input
+    id: instagram
+    attributes: {label: Instagram}
+  - type: input
+    id: afbeelding
+    attributes: {label: Link naar afbeelding (optioneel), description: Een poster of foto waarvan je de rechten hebt}
+  - type: input
+    id: prijs
+    attributes: {label: Prijs, placeholder: "€22,50"}
+  - type: checkboxes
+    id: festival
+    attributes:
+      label: Soort
+      options:
+        - label: Dit is een festival

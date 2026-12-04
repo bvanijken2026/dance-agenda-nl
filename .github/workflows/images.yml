@@ -1,0 +1,36 @@
+name: Afbeeldingen ophalen
+
+# Downloadt de flyers uit site/events.json naar site/img/ (WebP) en slaat ze op in de branch
+# waarop hij draait. Draait vanzelf als scripts/images.py op een werkbranch verandert.
+on:
+  workflow_dispatch: {}
+  push:
+    branches-ignore: [main]
+    paths: ["scripts/images.py", "scripts/update.py", ".github/workflows/images.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Afbeeldingen ophalen
+        run: python scripts/images.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Opslaan
+        run: |
+          git config user.name "dance-agenda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/events.json site/img data/nakijken.md data/afbeeldingen.json
+          git diff --cached --quiet || git commit -m "Afbeeldingen bijgewerkt"
+          git push

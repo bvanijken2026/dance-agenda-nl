@@ -1,0 +1,57 @@
+name: Agenda bijwerken
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # elke dag rond 06:00 Nederlandse tijd
+  workflow_dispatch: {}
+  push:
+    branches-ignore: [main]   # testrun op een werkbranch: niets opslaan
+    paths: ["scripts/**", "tests/**", "data/sources.json", ".github/workflows/update.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agenda-update
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pillow installeren (afbeeldingen)
+        run: pip install --quiet pillow
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Agenda's ophalen
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          DIAG_DIR: ${{ github.ref != 'refs/heads/main' && 'diag' || '' }}
+        run: python scripts/update.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Afbeeldingen ophalen en verkleinen
+        run: python scripts/images.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Website-bouw testen
+        run: python scripts/build_site.py
+      - name: Resultaat tonen (alleen testruns)
+        if: github.ref != 'refs/heads/main'
+        run: python -c "import json;print('EVENTS_JSON '+json.dumps(json.load(open('site/events.json')),ensure_ascii=False,separators=(',',':')))"
+      - name: Diagnose bewaren (alleen testruns)
+        if: github.ref != 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: diag
+          path: diag/
+          retention-days: 3
+      - name: Wijzigingen opslaan
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "dance-agenda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/events.json site/img data
+          git diff --cached --quiet || git commit -m "Agenda bijgewerkt $(date -u +%Y-%m-%d)"
+          git push
