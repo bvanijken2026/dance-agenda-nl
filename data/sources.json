@@ -411,12 +411,8 @@
    "naam": "Complex Maastricht",
    "url": "https://complexmaastricht.nl/",
    "stad": "Maastricht",
-   "dance_only": true,
-   "actief": true,
-   "genres": [
-    "techno",
-    "house"
-   ]
+   "dance_only": false,
+   "actief": true
   },
   {
    "naam": "De Vasim",

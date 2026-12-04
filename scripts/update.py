@@ -240,6 +240,10 @@ def scrape_source(src: dict, log: list[str]) -> list[dict]:
     except Exception as e:  # noqa: BLE001
         log.append(f"- {src['naam']}: niet bereikbaar ({e})")
         return []
+    if os.environ.get("DIAG_DIR"):  # diagnose: bewaar de agendapagina om de uitlezer te verbeteren
+        d = Path(os.environ["DIAG_DIR"])
+        d.mkdir(parents=True, exist_ok=True)
+        (d / (slug(src["naam"]) + ".html")).write_text(page[:400_000])
     events = events_from_jsonld(page, url)
     via = "agenda"
     if not events:
