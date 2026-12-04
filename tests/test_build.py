@@ -35,6 +35,13 @@ class T(unittest.TestCase):
             self.assertIn("/en/", sm)
             self.assertIn("<lastmod>", sm)
             self.assertTrue((out / "robots.txt").exists())
+            # Geen hotlinks: alle afbeeldingen zijn zelf gehost
+            import re as _re
+            for f in out.rglob("*.html"):
+                txt = f.read_text()
+                self.assertIsNone(_re.search(r'<img[^>]+src="https?://', txt), f"externe afbeelding in {f}")
+                self.assertNotIn("onerror=", txt)
+                self.assertNotIn('class="gdot"', txt)
             # Nooit links naar andere agenda's
             bad = ("djguide.nl", "technoairlines", "podiuminfo", "festivalinfo", "partyflock", "rts.fm", "trance-family")
             for f in out.rglob("*.html"):

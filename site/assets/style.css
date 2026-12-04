@@ -465,3 +465,4 @@ html.noscroll,html.noscroll body{overflow:hidden}
 @media(max-width:860px){.fpanel{max-height:calc(100dvh - 180px - env(safe-area-inset-bottom,0px))}}
 @media(max-width:899px){.lhero .collage{display:block;margin-top:4px}}
 @media(max-width:600px){.lsec .cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lsec .cgrid .ebody{padding:10px}.lsec .cgrid .ebody b{font-size:14.5px}.lsec .cgrid .ebody .meta{font-size:12.5px}.lsec .cgrid .tag{display:none}}
+@media(max-width:600px){.lrow .side:has(.tk,.so) .tag{display:none}}
