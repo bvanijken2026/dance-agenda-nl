@@ -15,6 +15,10 @@ Overzicht van house, hard house, trance en techno feesten en festivals in Nederl
 
 Bewust niet gebruikt: Resident Advisor (verbiedt scrapers in zijn voorwaarden) en agenda-sites zoals Partyflock, DJGuide en Podiuminfo zonder hun toestemming.
 
+## Organisatoren: feest toevoegen
+
+Via **Feest toevoegen** op de site (een GitHub-formulier) kan iedereen met een GitHub-account een feest insturen. Het komt binnen als issue met het label `nieuw feest`. Klopt het? Zet het label **goedgekeurd** erop: de workflow *Feest goedkeuren* zet het dan automatisch in `data/manual.json`, werkt de site bij en sluit het issue.
+
 ## Zelf bijsturen
 
 - **Genre klopt niet of feest hoort er niet in:** zet het id uit `data/laatste-run.md` in `data/overrides.json` onder `correcties` of `verbergen`.

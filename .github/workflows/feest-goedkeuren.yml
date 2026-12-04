@@ -1,0 +1,59 @@
+name: Feest goedkeuren
+
+# Zet het label "goedgekeurd" op een "Feest toevoegen"-issue: het feest komt dan in de agenda.
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: agenda-update
+  cancel-in-progress: false
+
+jobs:
+  add:
+    if: github.event.label.name == 'goedgekeurd' && contains(github.event.issue.labels.*.name, 'nieuw feest')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Feest toevoegen
+        id: add
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          if NAME=$(printf '%s' "$BODY" | python scripts/add_from_issue.py 2>err.txt); then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+            python scripts/update.py > /dev/null || true
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            { echo 'msg<<EOF'; cat err.txt; echo EOF; } >> "$GITHUB_OUTPUT"
+          fi
+      - name: Opslaan
+        if: steps.add.outputs.ok == 'true'
+        run: |
+          git config user.name "dance-agenda-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manual.json site/events.json data/laatste-run.md
+          git commit -m "Feest toegevoegd via #${{ github.event.issue.number }}"
+          git push
+      - name: Issue bijwerken
+        uses: actions/github-script@v7
+        env:
+          OK: ${{ steps.add.outputs.ok }}
+          MSG: ${{ steps.add.outputs.msg }}
+        with:
+          script: |
+            const ok = process.env.OK === 'true';
+            const body = ok
+              ? 'Bedankt! Het feest staat nu in de agenda. Het kan een paar minuten duren voordat het op de site zichtbaar is.'
+              : 'Dit feest kon niet automatisch worden toegevoegd: ' + process.env.MSG + '\n\nPas het formulier aan en zet het label opnieuw.';
+            await github.rest.issues.createComment({...context.repo, issue_number: context.issue.number, body});
+            if (ok) await github.rest.issues.update({...context.repo, issue_number: context.issue.number, state: 'closed'});

@@ -89,6 +89,22 @@ h2{font:300 clamp(28px,3.4vw,40px)/1.15 'Inter Tight';letter-spacing:-.015em;mar
 .more{display:flex;justify-content:center;margin-top:28px}
 .empty{padding:48px 0;color:var(--mute);text-align:center}
 .mhead{grid-column:1/-1;font:600 14px Inter;color:var(--mute);margin:12px 0 -4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+/* compact list (DJGuide-style) */
+.days{grid-column:1/-1}
+.day{margin-bottom:28px}
+.dayh{display:flex;align-items:baseline;gap:10px;font:600 17px Inter;padding:10px 0;border-bottom:2px solid var(--ink)}
+.dayh small{font:400 14px Inter;color:var(--mute)}
+.lrow{display:grid;grid-template-columns:max-content minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.lrow:hover{background:var(--soft)}
+.lrow .t{font:500 15px Inter;color:var(--mute);font-variant-numeric:tabular-nums}
+.lrow b{display:block;font:600 16px/1.35 Inter}
+.lrow span{display:block;color:var(--mute);font-size:14px}
+.gd{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:600px){.lrow{grid-template-columns:max-content minmax(0,1fr)}.lrow .gd{grid-column:2;justify-content:flex-start}}
+.viewseg button{min-height:40px}
+.lineup a{text-decoration:none;display:block}
+.lineup li:hover{border-color:var(--ink)}
+.plink{color:var(--trance)}
 /* tiles */
 .soft{background:var(--soft)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
@@ -146,7 +162,9 @@ footer a:hover{color:#fff}
     <a href="#agenda" data-preset="weekend">Dit weekend</a>
     <a href="#festivals">Festivals</a>
     <a href="#steden">Steden</a>
+    <a href="#clubs">Clubs</a>
     <a href="#genres">Genres</a>
+    <a href="https://github.com/bvanijken2026/dance-agenda-nl/issues/new?template=feest-toevoegen.yml" target="_blank" rel="noopener">Feest toevoegen</a>
     <a href="#over">Over</a>
   </div>
   <a class="btn" href="#agenda" data-focus="q">Zoek een feest</a>
@@ -185,7 +203,7 @@ footer a:hover{color:#fff}
 
 <section id="agenda"><div class="wrap">
   <div class="head"><div><h2 id="resTitle">Agenda</h2><p class="sub" id="resSub"></p></div>
-    <select id="type" aria-label="Soort"><option value="">Clubnachten en festivals</option><option value="club">Alleen clubnachten</option><option value="fest">Alleen festivals</option></select></div>
+    <div class="row"><div class="seg viewseg" role="group" aria-label="Weergave"><button type="button" data-view="list">Lijst</button><button type="button" data-view="cards">Kaarten</button></div><select id="type" aria-label="Soort"><option value="">Clubnachten en festivals</option><option value="club">Alleen clubnachten</option><option value="fest">Alleen festivals</option></select></div></div>
   <div class="grid" id="list"></div>
   <div class="more"><button class="btn" id="moreBtn" type="button" hidden>Meer feesten laden</button></div>
 </div></section>
@@ -195,12 +213,17 @@ footer a:hover{color:#fff}
   <div class="tiles" id="cityTiles"></div>
 </div></section>
 
-<section id="genres"><div class="wrap">
+<section id="clubs"><div class="wrap">
+  <h2>Clubs en locaties</h2><p class="sub">Alle komende nachten per club, op één pagina.</p>
+  <div class="tiles" id="venueTiles"></div>
+</div></section>
+
+<section class="soft" id="genres"><div class="wrap">
   <h2>Kies je sound</h2><p class="sub">Vier genres, van warme grooves tot snelle kicks.</p>
   <div class="genres" id="genreCards"></div>
 </div></section>
 
-<section class="soft" id="festivals"><div class="wrap">
+<section id="festivals"><div class="wrap">
   <div class="head"><div><h2>Festivals die eraan komen</h2><p class="sub">De grote dagen van het jaar, op datum.</p></div>
   <a class="btn ghost" href="#agenda" data-preset="fest">Alle festivals →</a></div>
   <div class="fests" id="festList"></div>
@@ -211,7 +234,7 @@ footer a:hover{color:#fff}
   <div class="fgrid">
     <div><h4>Dance Agenda NL</h4><p>Een onafhankelijk overzicht van house, hard house, trance en techno in Nederland. Elk feest linkt naar de officiële pagina of ticketverkoop.</p></div>
     <div><h4>Hoe we bijwerken</h4><p>Elke maandag haalt een script de agenda's van clubs en organisatoren op. Het genre wordt ingeschat op basis van organisator en line-up.</p></div>
-    <div><h4>Feest missen of fout zien?</h4><p><a href="https://github.com/bvanijken2026/dance-agenda-nl/issues/new">Meld het hier</a></p><p><a href="https://github.com/bvanijken2026/dance-agenda-nl">Broncode op GitHub</a></p></div>
+    <div><h4>Organisator?</h4><p><a href="https://github.com/bvanijken2026/dance-agenda-nl/issues/new?template=feest-toevoegen.yml">Zet je feest gratis in de agenda</a></p><p><a href="https://github.com/bvanijken2026/dance-agenda-nl/issues/new">Fout gezien? Meld het hier</a></p><p><a href="https://github.com/bvanijken2026/dance-agenda-nl">Broncode op GitHub</a></p></div>
   </div>
   <p class="small" id="upd"></p>
 </div></footer>
@@ -228,7 +251,11 @@ const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const today=new Date();today.setHours(0,0,0,0);const T=iso(today);
 let E=[],ALL=[];
-const st={q:'',city:'',when:'all',g:new Set(),type:'',shown:PAGE};
+const st={q:'',city:'',when:'all',g:new Set(),type:'',shown:PAGE,view:'list'};
+try{const v=localStorage.getItem('view');if(v==='cards'||v==='list')st.view=v}catch(_){}
+const slug=t=>String(t||'').replace(/ø/gi,'o').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const vkey=e=>slug(e.venue||e.city);
+const artistName=a=>String(a).replace(/\s*\(.*?\)\s*/g,' ').trim();
 
 function range(){
   if(st.when==='today')return[T,T];
@@ -243,7 +270,7 @@ function match(e){
   if(st.g.size&&!e.genres.some(g=>st.g.has(g)))return false;
   if(st.type==='club'&&e.festival)return false;
   if(st.type==='fest'&&!e.festival)return false;
-  if(st.q){const h=(e.name+' '+(e.venue||'')+' '+(e.city||'')).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
+  if(st.q){const h=(e.name+' '+(e.venue||'')+' '+(e.city||'')+' '+(e.lineup||[]).join(' ')).toLowerCase();if(!st.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
   return true;
 }
 function card(e){
@@ -253,6 +280,18 @@ function card(e){
   const where=[e.venue,e.city].filter(Boolean).map(esc).join(', ');
   return `<a class="card" href="#feest-${esc(e.id)}"><div class="date"><b>${d.getDate()}</b><span>${mon} · ${sub}</span></div><div><h3>${esc(e.name)}</h3><p class="where">${where}</p><div class="tags">${e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g][0]}</span>`:'').join('')}${e.festival?'<span class="tag f">Festival</span>':''}${e.genre_zeker===false?'<span class="tag f" title="Genre automatisch ingeschat">genre?</span>':''}</div></div></a>`;
 }
+function row(e){
+  const de=e.end?pd(e.end):null;
+  const t=e.time_start?e.time_start:(e.festival?'hele dag':'');
+  const where=[e.venue,e.city].filter(Boolean).map(esc).join(', ');
+  const lu=(e.lineup||[]).slice(0,4).map(artistName).join(', ');
+  return `<a class="lrow" href="#feest-${esc(e.id)}"><span class="t">${esc(t)}</span><div><b>${esc(e.name)}</b><span>${where}${de?' · t/m '+de.getDate()+' '+MN[de.getMonth()].slice(0,3):''}${lu&&!e.name.includes(lu.split(',')[0])?' · '+esc(lu):''}</span></div><div class="gd">${e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g][0]}</span>`:'').join('')}${e.festival?'<span class="tag f">Festival</span>':''}</div></a>`;
+}
+function dayList(list){
+  let out='',cur='';
+  for(const e of list){if(e.start!==cur){if(cur)out+='</div>';cur=e.start;const d=pd(e.start);const rel=e.start===T?'Vandaag':(pd(e.start)-today===864e5?'Morgen':'');out+=`<div class="day"><div class="dayh">${d.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})}${rel?`<small>${rel}</small>`:''}</div>`}out+=row(e)}
+  return `<div class="days">${out}</div></div>`;
+}
 function render(){
   const list=E.filter(match);
   const label={all:'Hele agenda',today:'Vandaag',weekend:'Dit weekend',month:'Deze maand'}[st.when];
@@ -261,7 +300,8 @@ function render(){
   $('resSub').textContent=`${list.length} ${list.length===1?'feest':'feesten'}${gs?' · '+gs:''}`;
   if(!list.length){$('list').innerHTML='<p class="empty">Geen feesten gevonden met deze filters. Probeer een andere stad of periode, of <button class="clear" type="button" data-reset>wis alle filters</button>.</p>';$('moreBtn').hidden=true;return}
   let out='',cur='';
-  for(const e of list.slice(0,st.shown)){const m=e.start.slice(0,7);if(m!==cur&&st.when==='all'){cur=m;const d=pd(e.start);out+=`<div class="mhead">${MN[d.getMonth()]} ${d.getFullYear()}</div>`}out+=card(e)}
+  if(st.view==='list')out=dayList(list.slice(0,st.shown));
+  else for(const e of list.slice(0,st.shown)){const m=e.start.slice(0,7);if(m!==cur&&st.when==='all'){cur=m;const d=pd(e.start);out+=`<div class="mhead">${MN[d.getMonth()]} ${d.getFullYear()}</div>`}out+=card(e)}
   $('list').innerHTML=out;
   $('moreBtn').hidden=list.length<=st.shown;
   $('moreBtn').textContent=`Meer feesten laden (${list.length-st.shown} over)`;
@@ -269,6 +309,7 @@ function render(){
 }
 function syncControls(){
   $('q').value=st.q;$('city').value=st.city;$('type').value=st.type;
+  document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===st.view));
   document.querySelectorAll('#when button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===st.when));
   document.querySelectorAll('#genreChips .chip[data-g]').forEach(b=>b.setAttribute('aria-pressed',st.g.has(b.dataset.g)));
 }
@@ -281,6 +322,8 @@ function boot(){
   const byCount=Object.entries(cities).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
   $('city').innerHTML='<option value="">Alle steden</option>'+Object.keys(cities).sort((a,b)=>a.localeCompare(b,'nl')).map(c=>`<option value="${esc(c)}">${esc(c)} (${cities[c]})</option>`).join('');
   $('cityTiles').innerHTML=byCount.slice(0,12).map(([c,n])=>`<button class="tile" type="button" data-city="${esc(c)}">${esc(c)}<small>${n} ${n===1?'feest':'feesten'}</small></button>`).join('');
+  const venues={};E.forEach(e=>{if(!e.venue||/geheim|secret|tba/i.test(e.venue))return;const k=vkey(e);venues[k]=venues[k]||{n:e.venue,c:e.city,k,count:0};venues[k].count++});
+  $('venueTiles').innerHTML=Object.values(venues).sort((a,b)=>b.count-a.count||a.n.localeCompare(b.n)).slice(0,24).map(v=>`<a class="tile" href="#locatie-${esc(v.k)}" style="text-decoration:none"><span>${esc(v.n)}<br><small>${esc(v.c||'')}</small></span><small>${v.count}</small></a>`).join('');
   $('genreCards').innerHTML=Object.entries(G).map(([k,[l,d]])=>`<button class="gcard" type="button" data-only="${k}" style="--c:var(--${k})"><h3>${l}<small>${E.filter(e=>e.genres.includes(k)).length}</small></h3><p>${d}</p></button>`).join('');
   $('festList').innerHTML=E.filter(e=>e.festival).slice(0,10).map(card).join('')||'<p class="empty">Nog geen festivals bekend.</p>';
   $('sAll').textContent=E.length;$('sCity').textContent=Object.keys(cities).length;$('sFest').textContent=E.filter(e=>e.festival).length;
@@ -296,8 +339,9 @@ $('type').addEventListener('change',e=>set({type:e.target.value}));
 $('moreBtn').addEventListener('click',()=>{st.shown+=PAGE;render()});
 const go=()=>document.getElementById('agenda').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 document.addEventListener('click',ev=>{
-  const t=ev.target.closest('[data-w],[data-g],[data-reset],[data-city],[data-only],[data-quick],[data-preset],[data-focus]');if(!t)return;
-  if(t.dataset.w)set({when:t.dataset.w});
+  const t=ev.target.closest('[data-view],[data-w],[data-g],[data-reset],[data-city],[data-only],[data-quick],[data-preset],[data-focus]');if(!t)return;
+  if(t.dataset.view){st.view=t.dataset.view;try{localStorage.setItem('view',st.view)}catch(_){}render()}
+  else if(t.dataset.w)set({when:t.dataset.w});
   else if(t.dataset.g){const g=t.dataset.g;st.g.has(g)?st.g.delete(g):st.g.add(g);set({})}
   else if(t.hasAttribute('data-reset'))reset();
   else if(t.dataset.city){set({city:t.dataset.city,when:'all'});go()}
@@ -330,9 +374,9 @@ function showDetail(id){
   <div class="dhero"><div class="dimg">${e.image?`<img src="${esc(e.image)}" alt="${esc(e.name)}" loading="lazy" onerror="this.replaceWith(document.createRange().createContextualFragment(window.__art))">`:art(e)}</div>
   <div class="dinfo"><div class="tags">${e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g][0]}</span>`:'').join('')}${e.festival?'<span class="tag f">Festival</span>':''}</div>
   <h1>${esc(e.name)}</h1>
-  <dl class="facts">${fact('Datum',esc(day))}${fact('Tijd',esc(time))}${fact('Locatie',place?`<a href="${MAPS(place)}" target="_blank" rel="noopener">${esc(place)}</a>`:'')}${fact('Prijs',esc(e.price||''))}${fact('Leeftijd',esc(e.age||''))}</dl>
+  <dl class="facts">${fact('Datum',esc(day))}${fact('Tijd',esc(time))}${fact('Locatie',place?`${e.venue?`<a class="plink" href="#locatie-${esc(vkey(e))}">${esc(e.venue)}</a><br>`:''}<a href="${MAPS(place)}" target="_blank" rel="noopener">${esc(e.address||e.city||'')}</a>`:'')}${fact('Prijs',esc(e.price||''))}${fact('Leeftijd',esc(e.age||''))}</dl>
   <div class="acts">${e.tickets?ext(e.tickets,'Tickets'):ext(e.url,'Tickets en info')}${ext(e.website,'Website','line')}${ext(e.instagram,'Instagram','line')}${e.tickets&&e.url&&e.url!==e.tickets?ext(e.url,'Bron','line'):''}</div></div></div>
-  <div class="dgrid"><div><h2>Line-up</h2>${(e.lineup||[]).length?`<ul class="lineup">${e.lineup.map(a=>`<li>${esc(a)}</li>`).join('')}</ul>`:'<p class="note2">De line-up staat nog niet in onze agenda. Kijk op de pagina van de organisator via de knoppen hierboven.</p>'}
+  <div class="dgrid"><div><h2>Line-up</h2>${(e.lineup||[]).length?`<ul class="lineup">${e.lineup.map(a=>`<li><a href="#artiest-${esc(slug(artistName(a)))}">${esc(a)}</a></li>`).join('')}</ul>`:'<p class="note2">De line-up staat nog niet in onze agenda. Kijk op de pagina van de organisator via de knoppen hierboven.</p>'}
   ${e.description?`<h2 style="margin-top:32px">Over dit feest</h2><p class="desc">${esc(e.description)}</p>`:''}</div>
   <div><h2>Timetable</h2>${tt?`<div style="overflow-x:auto"><table class="tt">${tt}</table></div>`:'<p class="note2">Nog geen timetable bekend. Die verschijnt meestal een paar dagen voor het feest.</p>'}</div></div>
   ${rel.length?`<div style="margin-top:56px"><h2>Meer in ${esc(e.city)}</h2><div class="grid">${rel.map(card).join('')}</div></div>`:''}`;
@@ -340,9 +384,19 @@ function showDetail(id){
   document.title=e.name+' · Dance Agenda NL';
   $('detail').hidden=false;$('top').hidden=true;$('agenda-bar').hidden=true;window.scrollTo(0,0);
 }
+function showList(kind,key){
+  const up=ALL.filter(x=>(x.end||x.start)>=T);
+  let list,title,sub;
+  if(kind==='locatie'){list=up.filter(x=>vkey(x)===key);const v=list[0];title=v?v.venue||v.city:'Locatie';sub=v?[v.address||'',v.city].filter(Boolean).join(', '):''}
+  else{list=up.filter(x=>(x.lineup||[]).some(a=>slug(artistName(a))===key)||slug(x.name).includes(key));const a=list.flatMap(x=>x.lineup||[]).map(artistName).find(n=>slug(n)===key);title=a||key.replace(/-/g,' ');sub='Waar draait '+title+' binnenkort?'}
+  $('detailBody').innerHTML=`<a class="back" href="#agenda">← Terug naar de agenda</a><div class="dinfo" style="margin:8px 0 24px"><h1>${esc(title)}</h1><p class="sub">${esc(sub)}${list.length?` · ${list.length} ${list.length===1?'feest':'feesten'}`:''}</p>${kind==='locatie'&&list[0]?`<div class="acts"><a class="btn line" href="${MAPS([list[0].venue,list[0].address||list[0].city].filter(Boolean).join(', '))}" target="_blank" rel="noopener">Route</a></div>`:''}</div>${list.length?`<div class="grid">${dayList(list)}</div>`:'<p class="empty">Geen komende feesten gevonden.</p>'}`;
+  document.title=title+' · Dance Agenda NL';
+  $('detail').hidden=false;$('top').hidden=true;$('agenda-bar').hidden=true;window.scrollTo(0,0);
+}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   if(h.startsWith("feest-")&&ALL.length){showDetail(h.slice(6));return}
+  const m=h.match(/^(locatie|artiest)-(.+)$/);if(m&&ALL.length){showList(m[1],m[2]);return}
   if(!$('detail').hidden){$('detail').hidden=true;$('top').hidden=false;$('agenda-bar').hidden=false;document.title='Dance Agenda NL';const t=document.getElementById(h||'top');if(t)t.scrollIntoView()}
 }
 window.addEventListener('hashchange',route);
