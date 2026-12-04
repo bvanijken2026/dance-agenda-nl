@@ -462,6 +462,106 @@
     "techno",
     "hardhouse"
    ]
+  },
+  {
+   "naam": "Mono",
+   "url": "https://uitagendarotterdam.nl/en/locations/location/mono",
+   "stad": "Rotterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "BIRD",
+   "url": "https://bird-rotterdam.nl/",
+   "stad": "Rotterdam",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Annabel",
+   "url": "https://annabel.nu/",
+   "stad": "Rotterdam",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "NAR",
+   "url": "https://discover-utrecht.com/location/art-cafe-nar",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "EKKO",
+   "url": "https://ekko.nl/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "WAS.",
+   "url": "https://www.was030.nl/",
+   "stad": "Utrecht",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "PIP",
+   "url": "https://denhaag.com/nl/agenda/pip-clubbing-maandkalender",
+   "stad": "Den Haag",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "Pixl Club",
+   "url": "https://www.thisiseindhoven.com/en/locations/pixl-club",
+   "stad": "Eindhoven",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno",
+    "house"
+   ]
+  },
+  {
+   "naam": "Area 51",
+   "url": "https://www.thisiseindhoven.com/en/locations/area51-skatepark",
+   "stad": "Eindhoven",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Klokgebouw",
+   "url": "https://www.thisiseindhoven.com/en/locations/klokgebouw",
+   "stad": "Eindhoven",
+   "dance_only": false,
+   "actief": true
+  },
+  {
+   "naam": "Paradigm",
+   "url": "https://paradigm050.com/",
+   "stad": "Groningen",
+   "dance_only": true,
+   "actief": true,
+   "genres": [
+    "techno"
+   ]
   }
  ]
 }
