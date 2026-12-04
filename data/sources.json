@@ -1,5 +1,5 @@
 {
- "_uitleg": "Bronnen die het wekelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren.",
+ "_uitleg": "Bronnen die het wekelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren. Optioneel 'detail_patroon': regex voor links naar feestpagina's als die niet in /event/, /agenda/ enz. staan.",
  "bronnen": [
   {
    "naam": "Thuishaven",
@@ -25,7 +25,7 @@
   },
   {
    "naam": "RADION",
-   "url": "https://radion.amsterdam/",
+   "url": "https://radion.amsterdam/program/",
    "stad": "Amsterdam",
    "dance_only": true,
    "genres": [
@@ -76,7 +76,7 @@
   },
   {
    "naam": "Awakenings",
-   "url": "https://www.awakenings.com/en/events/",
+   "url": "https://www.awakenings.com/",
    "stad": null,
    "dance_only": true,
    "genres": [
@@ -125,7 +125,8 @@
     "trance",
     "house"
    ],
-   "actief": true
+   "actief": false,
+   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda"
   },
   {
    "naam": "A State of Trance",
@@ -273,11 +274,12 @@
    "url": "https://toekomstmuziek.nl/",
    "stad": "Amsterdam",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "house",
     "techno"
-   ]
+   ],
+   "opmerking": "site is afgeschermd (alleen inlogpagina)"
   },
   {
    "naam": "Westweelde",
@@ -300,7 +302,7 @@
   },
   {
    "naam": "BRET",
-   "url": "https://www.bret.bar/",
+   "url": "https://www.bret.bar/club",
    "stad": "Amsterdam",
    "dance_only": true,
    "actief": true,
@@ -369,10 +371,11 @@
    "url": "https://gietijzer.nl/",
    "stad": "Utrecht",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno"
-   ]
+   ],
+   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda"
   },
   {
    "naam": "Club Organza",
@@ -390,14 +393,14 @@
   },
   {
    "naam": "Nobel",
-   "url": "https://nobel.nl/",
+   "url": "https://nobel.nl/agenda",
    "stad": "Leiden",
    "dance_only": false,
    "actief": true
   },
   {
    "naam": "Wibar",
-   "url": "https://wibar.nl/",
+   "url": "https://wibar.nl/program",
    "stad": "Leiden",
    "dance_only": true,
    "actief": true,
@@ -436,7 +439,7 @@
   },
   {
    "naam": "Luminosity",
-   "url": "https://luminosity-events.nl/",
+   "url": "https://luminosity-events.nl/events/",
    "stad": "Amsterdam",
    "dance_only": true,
    "actief": true,
@@ -446,7 +449,7 @@
   },
   {
    "naam": "Free Your Mind",
-   "url": "https://freeyourmindfestival.nl/",
+   "url": "https://freeyourmindfestival.nl/events/",
    "stad": "Amsterdam",
    "dance_only": true,
    "actief": true,
@@ -470,47 +473,50 @@
    "url": "https://uitagendarotterdam.nl/en/locations/location/mono",
    "stad": "Rotterdam",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "opmerking": "stadspagina bestaat niet meer (404)"
   },
   {
    "naam": "BIRD",
-   "url": "https://bird-rotterdam.nl/",
+   "url": "https://bird-rotterdam.nl/agenda/",
    "stad": "Rotterdam",
    "dance_only": false,
    "actief": true
   },
   {
    "naam": "Annabel",
-   "url": "https://annabel.nu/",
+   "url": "https://annabel.nu/agenda/",
    "stad": "Rotterdam",
    "dance_only": true,
    "actief": true,
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "detail_patroon": "^/(?!agenda|info|vacatures|verhuur|annas-terras|wp-)[a-z0-9-]+/?$"
   },
   {
    "naam": "NAR",
    "url": "https://discover-utrecht.com/location/art-cafe-nar",
    "stad": "Utrecht",
    "dance_only": false,
-   "actief": true
+   "actief": false,
+   "opmerking": "stadspagina niet bereikbaar"
   },
   {
    "naam": "EKKO",
-   "url": "https://ekko.nl/",
+   "url": "https://ekko.nl/agenda/",
    "stad": "Utrecht",
    "dance_only": false,
    "actief": true
   },
   {
    "naam": "WAS.",
-   "url": "https://www.was030.nl/",
+   "url": "https://www.was030.nl/program/",
    "stad": "Utrecht",
    "dance_only": true,
    "actief": true,
@@ -524,40 +530,43 @@
    "url": "https://denhaag.com/nl/agenda/pip-clubbing-maandkalender",
    "stad": "Den Haag",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "opmerking": "stadspagina weigert bezoek (403)"
   },
   {
    "naam": "Pixl Club",
    "url": "https://www.thisiseindhoven.com/en/locations/pixl-club",
    "stad": "Eindhoven",
    "dance_only": true,
-   "actief": true,
+   "actief": false,
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "opmerking": "alleen stadspagina, geen agenda"
   },
   {
    "naam": "Area 51",
    "url": "https://www.thisiseindhoven.com/en/locations/area51-skatepark",
    "stad": "Eindhoven",
    "dance_only": false,
-   "actief": true
+   "actief": false,
+   "opmerking": "alleen stadspagina, geen agenda"
   },
   {
    "naam": "Klokgebouw",
-   "url": "https://www.thisiseindhoven.com/en/locations/klokgebouw",
+   "url": "https://www.klokgebouw.nl/agenda",
    "stad": "Eindhoven",
    "dance_only": false,
    "actief": true
   },
   {
    "naam": "Paradigm",
-   "url": "https://paradigm050.com/",
+   "url": "https://paradigm050.com/events/",
    "stad": "Groningen",
    "dance_only": true,
    "actief": true,
