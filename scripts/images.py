@@ -69,6 +69,8 @@ def source_of(e: dict) -> str | None:
     img = e.get("image") or ""
     if img.startswith("http"):
         return img
+    if e.get("image_type") not in (None, "flyer"):  # beeld van festival/organisator/locatie is geen flyer
+        return None
     return e.get("image_src")
 
 
@@ -179,7 +181,8 @@ def assess(im) -> list[str]:
     square = 0.85 <= w / h <= 1.18
     if share[0] >= 0.85 or (n90 <= 4 and sat < 0.1 and edge < 0.11) or (square and n90 <= 6 and sat < 0.15):
         flags.append("logo")
-    elif (share[0] >= 0.6 and sat < 0.2 and edge >= 0.08) or (share[0] + share[1] >= 0.8 and n90 <= 6 and edge >= 0.1):
+    elif ((share[0] >= 0.6 and sat < 0.2 and edge >= 0.08) or (share[0] + share[1] >= 0.8 and n90 <= 6 and edge >= 0.1)
+          or (share[0] >= 0.45 and share[0] + share[1] >= 0.6 and n90 <= 8 and edge >= 0.15)):
         flags.append("tekst")
     return flags
 
@@ -263,6 +266,7 @@ def entry(manifest: dict, name: str) -> dict:
     return {"src": v} if isinstance(v, str) else (v or {})
 
 
+ASSESS_VERSION = 2
 OLD_FILES: dict[str, Path] = {}  # bron-URL -> eerder opgeslagen bestand (oude clubbeelden)
 
 
@@ -272,6 +276,13 @@ def ensure(name: str, src: str, manifest: dict, fetch) -> dict:
     m = entry(manifest, name)
     files_ok = all((IMG / f"{name}{s}.webp").exists() for s in ("", "-card", "-thumb"))
     if m.get("src") == src and files_ok and "flags" in m:
+        if m.get("av") != ASSESS_VERSION:  # beoordeling verbeterd: opnieuw beoordelen uit het opgeslagen bestand
+            from PIL import Image
+            with Image.open(IMG / f"{name}.webp") as im:
+                im.load()
+                m["flags"] = [f for f in m["flags"] if f == "smal"] + [f for f in assess(im) if f != "smal"]
+            m["av"] = ASSESS_VERSION
+            manifest[name] = m
         return m
     old = IMG / f"{name}.webp" if m.get("src") == src and (IMG / f"{name}.webp").exists() else OLD_FILES.get(src)
     if old and old.exists():
@@ -286,7 +297,7 @@ def ensure(name: str, src: str, manifest: dict, fetch) -> dict:
             write_variants(im, base)
     else:
         meta = save(fetch(src), base)
-    manifest[name] = {"src": src, **meta}
+    manifest[name] = {"src": src, **meta, "av": ASSESS_VERSION}
     return manifest[name]
 
 
