@@ -1964,7 +1964,11 @@
    "website": "https://paradigm050.com/events/paradigm-x-zeezout-4/",
    "description": "We’re teaming up again with our friends from ZeeZout! Make sure to join us! Adiel aotp Blawan (DJ-set) Carista Doppelgang […]",
    "id": "2027-02-27-paradigmxzeezout",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.35.01.png"
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.35.01.png",
+   "image": "img/2027-02-27-paradigmxzeezout.webp",
+   "thumb": "img/2027-02-27-paradigmxzeezout-thumb.webp",
+   "image_w": 800,
+   "image_h": 447
   },
   {
    "start": "2027-03-05",
@@ -2693,7 +2697,11 @@
    "website": "https://paradigm050.com/events/paradigm-festival/",
    "description": "Another year, another adventure!",
    "id": "2027-08-14-paradigmfestival",
-   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.43.25.png"
+   "image_src": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.43.25.png",
+   "image": "img/2027-08-14-paradigmfestival.webp",
+   "thumb": "img/2027-08-14-paradigmfestival-thumb.webp",
+   "image_w": 800,
+   "image_h": 449
   },
   {
    "start": "2027-08-27",
