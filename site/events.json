@@ -77,7 +77,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-basislucaagnellijo3y3tbp",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-basis.webp",
+   "card": "img/locatie-basis-card.webp",
+   "thumb": "img/locatie-basis-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-scaled.png",
+   "image_type": "locatie",
+   "image_credit": "BASIS",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -94,7 +102,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-discobiscuit",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-toekomstmuziek.webp",
+   "card": "img/locatie-toekomstmuziek-card.webp",
+   "thumb": "img/locatie-toekomstmuziek-thumb.webp",
+   "image_w": 800,
+   "image_h": 476,
+   "image_src": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png",
+   "image_type": "locatie",
+   "image_credit": "Toekomstmuziek",
+   "image_ok": false
   },
   {
    "start": "2026-12-04",
@@ -111,7 +127,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-houserules",
-   "image_type": "gegenereerd"
+   "url": "https://escape.nl/en/2026-12-04_houserules/",
+   "tickets": "https://tickets.escape.nl/",
+   "image": "img/2026-12-04-houserules.webp",
+   "card": "img/2026-12-04-houserules-card.webp",
+   "thumb": "img/2026-12-04-houserules-thumb.webp",
+   "image_w": 800,
+   "image_h": 800,
+   "image_src": "https://escape.nl/en/2026-12-04_houserules/HouseRules-800px.jpg",
+   "image_type": "flyer",
+   "image_credit": "HouseRules",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -178,7 +204,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-kultfunktionxbret",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-bret.webp",
+   "card": "img/locatie-bret-card.webp",
+   "thumb": "img/locatie-bret-thumb.webp",
+   "image_w": 800,
+   "image_h": 533,
+   "image_src": "https://static.wixstatic.com/media/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg/v1/fill/w_2500,h_1666,al_c/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg",
+   "image_type": "locatie",
+   "image_credit": "BRET",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -213,7 +247,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-samalfredallnight",
-   "image_type": "gegenereerd"
+   "url": "https://www.fourvenues.com/shelter-amsterdam/35BK",
+   "tickets": "https://www.fourvenues.com/shelter-amsterdam/35BK",
+   "image": "img/locatie-shelter.webp",
+   "card": "img/locatie-shelter-card.webp",
+   "thumb": "img/locatie-shelter-thumb.webp",
+   "image_w": 800,
+   "image_h": 427,
+   "image_src": "https://www.datocms-assets.com/221509/1791294283-shelter26_oktober-11-7-still0320-jpg.jpeg?auto=format%2Ccompress&fit=crop&h=1600&w=3000",
+   "image_type": "locatie",
+   "image_credit": "Shelter",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -230,7 +274,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-04-soulkitcheninvitesnaya",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-soulkitchen.webp",
+   "card": "img/locatie-soulkitchen-card.webp",
+   "thumb": "img/locatie-soulkitchen-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://soulkitchenamsterdam.nl/images/header.jpg",
+   "image_type": "locatie",
+   "image_credit": "Soulkitchen",
+   "image_ok": true
   },
   {
    "start": "2026-12-04",
@@ -264,7 +316,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-05-15yearsofvantaravichitra",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-toekomstmuziek.webp",
+   "card": "img/locatie-toekomstmuziek-card.webp",
+   "thumb": "img/locatie-toekomstmuziek-thumb.webp",
+   "image_w": 800,
+   "image_h": 476,
+   "image_src": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png",
+   "image_type": "locatie",
+   "image_credit": "Toekomstmuziek",
+   "image_ok": false
   },
   {
    "start": "2026-12-05",
@@ -298,7 +358,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-05-indruipenxzwolle",
-   "image_type": "gegenereerd"
+   "url": "https://www.hedon-zwolle.nl/voorstelling/33105/indruipen",
+   "tickets": "https://www.hedon-zwolle.nl/voorstelling/33105/indruipen",
+   "image": "img/locatie-hedon.webp",
+   "card": "img/locatie-hedon-card.webp",
+   "thumb": "img/locatie-hedon-thumb.webp",
+   "image_w": 800,
+   "image_h": 500,
+   "image_src": "https://hedon-zwolle.nl/media/TANKY%20BANNER%205.jpg?ranchor=top&rmode=crop&format=webp",
+   "image_type": "locatie",
+   "image_credit": "Hedon",
+   "image_ok": true
   },
   {
    "start": "2026-12-05",
@@ -315,7 +385,16 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-05-ponyclubwjaniszielinskij",
-   "image_type": "gegenereerd"
+   "tickets": "https://wibar.stager.co/shop/wibar-ticketshop/events/111659768",
+   "image": "img/locatie-wibar.webp",
+   "card": "img/locatie-wibar-card.webp",
+   "thumb": "img/locatie-wibar-thumb.webp",
+   "image_w": 800,
+   "image_h": 389,
+   "image_src": "https://cdn.sanity.io/images/nezsl6ca/production/b268ffc653387e2b299e4a0240d9ab730cd3f45f-3592x1746.png?w=2500&fm=webp&q=70",
+   "image_type": "locatie",
+   "image_credit": "Wibar",
+   "image_ok": true
   },
   {
    "start": "2026-12-05",
@@ -361,7 +440,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-05-thuishavenwithbartskils5",
-   "image_type": "gegenereerd"
+   "url": "https://thuishaven.nl/05-dec-bart-skils-5hrs-tec/",
+   "tickets": "https://thuishaven.nl/05-dec-bart-skils-5hrs-tec/",
+   "image": "img/2026-12-05-thuishavenwithbartskils5.webp",
+   "card": "img/2026-12-05-thuishavenwithbartskils5-card.webp",
+   "thumb": "img/2026-12-05-thuishavenwithbartskils5-thumb.webp",
+   "image_w": 750,
+   "image_h": 938,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2026/12/5-DEC-2026_3_POST.jpg",
+   "image_type": "flyer",
+   "image_credit": "Thuishaven with Bart Skils 5HRS",
+   "image_ok": true
   },
   {
    "start": "2026-12-05",
@@ -378,7 +467,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-05-transcendftvladimirdubys",
-   "image_type": "gegenereerd"
+   "url": "https://www.luxorlive.nl/agenda/transcend-ft-vladimir-dubyshkin-jessie-dols/",
+   "tickets": "https://www.luxorlive.nl/agenda/transcend-ft-vladimir-dubyshkin-jessie-dols/",
+   "image": "img/2026-12-05-transcendftvladimirdubys.webp",
+   "card": "img/2026-12-05-transcendftvladimirdubys-card.webp",
+   "thumb": "img/2026-12-05-transcendftvladimirdubys-thumb.webp",
+   "image_w": 800,
+   "image_h": 533,
+   "image_src": "https://www.luxorlive.nl/wp-content/uploads/2026/10/transcend.jpg",
+   "image_type": "flyer",
+   "image_credit": "Transcend ft. Vladimir Dubyshkin + Jessie Dols",
+   "image_ok": true
   },
   {
    "start": "2026-12-05",
@@ -430,7 +529,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-11-basisberydkoxyjazjagerss",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-basis.webp",
+   "card": "img/locatie-basis-card.webp",
+   "thumb": "img/locatie-basis-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-scaled.png",
+   "image_type": "locatie",
+   "image_credit": "BASIS",
+   "image_ok": true
   },
   {
    "start": "2026-12-11",
@@ -479,14 +586,14 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-11-hrmnypresentsroseringeda",
-   "image": "img/locatie-tivolivredenburg.webp",
-   "card": "img/locatie-tivolivredenburg-card.webp",
-   "thumb": "img/locatie-tivolivredenburg-thumb.webp",
+   "image": "img/org-hrmny.webp",
+   "card": "img/org-hrmny-card.webp",
+   "thumb": "img/org-hrmny-thumb.webp",
    "image_w": 800,
-   "image_h": 534,
-   "image_src": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
-   "image_type": "locatie",
-   "image_credit": "TivoliVredenburg",
+   "image_h": 420,
+   "image_src": "https://hrmny.nl/assets/Artworks/home/share.jpg",
+   "image_type": "organisator",
+   "image_credit": "HRMNY",
    "image_ok": true
   },
   {
@@ -504,6 +611,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-11-tofflerpresentstrancemas",
+   "tickets": "https://shop.paylogic.com/fb454faa6d49414fb05267e0d27ff41e",
    "image_type": "gegenereerd"
   },
   {
@@ -565,7 +673,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-12-motionautoflowerb2bfredd",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-het-sieraad.webp",
+   "card": "img/locatie-het-sieraad-card.webp",
+   "thumb": "img/locatie-het-sieraad-thumb.webp",
+   "image_w": 800,
+   "image_h": 420,
+   "image_src": "https://hetsieraad.nl/hetsieraad/images/og-share.jpg",
+   "image_type": "locatie",
+   "image_credit": "Het Sieraad",
+   "image_ok": true
   },
   {
    "start": "2026-12-12",
@@ -633,7 +749,7 @@
    "image_h": 1131,
    "image_src": "https://www.thebeginningofhouse.nl/winteroflove/poster.jpg",
    "image_type": "flyer",
-   "image_credit": "Winter of Love Festival",
+   "image_credit": "The Beginning of House",
    "image_ok": true
   },
   {
@@ -787,7 +903,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-19-basisburnrnovablueunregu",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-basis.webp",
+   "card": "img/locatie-basis-card.webp",
+   "thumb": "img/locatie-basis-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-scaled.png",
+   "image_type": "locatie",
+   "image_credit": "BASIS",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -804,7 +928,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-19-coloradogoesontrail",
-   "image_type": "gegenereerd"
+   "url": "https://inter-city.nl/events/colorado-goes-on-trail",
+   "tickets": "https://weeztix.shop/95ac8stq",
+   "image": "img/2026-12-19-coloradogoesontrail.webp",
+   "card": "img/2026-12-19-coloradogoesontrail-card.webp",
+   "thumb": "img/2026-12-19-coloradogoesontrail-thumb.webp",
+   "image_w": 800,
+   "image_h": 1067,
+   "image_src": "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp",
+   "image_type": "flyer",
+   "image_credit": "Colorado goes On Trail",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -825,7 +959,15 @@
    "time_end": "07:00",
    "website": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
    "id": "2026-12-19-funhousexmasedition2026",
-   "image_type": "gegenereerd"
+   "image": "img/2026-12-19-funhousexmasedition2026.webp",
+   "card": "img/2026-12-19-funhousexmasedition2026-card.webp",
+   "thumb": "img/2026-12-19-funhousexmasedition2026-thumb.webp",
+   "image_w": 800,
+   "image_h": 392,
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "image_type": "flyer",
+   "image_credit": "Westweelde",
+   "image_ok": false
   },
   {
    "start": "2026-12-19",
@@ -888,13 +1030,13 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-19-luminositypresentsthisis",
-   "image": "img/2026-12-19-luminositypresentsthisis.webp",
-   "card": "img/2026-12-19-luminositypresentsthisis-card.webp",
-   "thumb": "img/2026-12-19-luminositypresentsthisis-thumb.webp",
+   "image": "img/org-luminosity.webp",
+   "card": "img/org-luminosity-card.webp",
+   "thumb": "img/org-luminosity-thumb.webp",
    "image_w": 768,
    "image_h": 512,
    "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
-   "image_type": "flyer",
+   "image_type": "organisator",
    "image_credit": "Luminosity",
    "image_ok": true
   },
@@ -945,7 +1087,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-19-soendapresentsdinalldayl",
-   "image_type": "gegenereerd"
+   "image": "img/org-soenda.webp",
+   "card": "img/org-soenda-card.webp",
+   "thumb": "img/org-soenda-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://www.soenda.net/wp-content/smush-webp/2026/12/SOENDA-RECAP-2026-NO-FX.00_00_00_15.Still001-1600x900.jpg.webp",
+   "image_type": "organisator",
+   "image_credit": "Soenda",
+   "image_ok": true
   },
   {
    "start": "2026-12-19",
@@ -1017,7 +1167,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-20-thuishavenwmallgrabmilio",
-   "image_type": "gegenereerd"
+   "url": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
+   "tickets": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
+   "image": "img/2026-12-20-thuishavenwmallgrabmilio.webp",
+   "card": "img/2026-12-20-thuishavenwmallgrabmilio-card.webp",
+   "thumb": "img/2026-12-20-thuishavenwmallgrabmilio-thumb.webp",
+   "image_w": 800,
+   "image_h": 1000,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2026/12/20-DEC-2026_POST-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "Thuishaven w/ Mall Grab, Milion, Lucky Done Gone",
+   "image_ok": true
   },
   {
    "start": "2026-12-26",
@@ -1066,7 +1226,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-26-superstringsbacktoearth",
-   "image_type": "gegenereerd"
+   "url": "https://www.superstrings2000.com/back-to-earth",
+   "website": "https://www.superstrings2000.com/",
+   "image": "img/2026-12-26-superstringsbacktoearth.webp",
+   "card": "img/2026-12-26-superstringsbacktoearth-card.webp",
+   "thumb": "img/2026-12-26-superstringsbacktoearth-thumb.webp",
+   "image_w": 800,
+   "image_h": 800,
+   "image_src": "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1200x1200-high.png",
+   "image_type": "flyer",
+   "image_credit": "Superstrings",
+   "image_ok": true
   },
   {
    "start": "2026-12-27",
@@ -1114,7 +1284,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-27-housequakeshistoryofhous",
-   "image_type": "gegenereerd"
+   "url": "https://www.luxorlive.nl/agenda/sundaypeople-xxl-8/",
+   "tickets": "https://luxorlive.stager.co/shop/luxor-live/events/111550940",
+   "image": "img/2026-12-27-housequakeshistoryofhous.webp",
+   "card": "img/2026-12-27-housequakeshistoryofhous-card.webp",
+   "thumb": "img/2026-12-27-housequakeshistoryofhous-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://www.luxorlive.nl/wp-content/uploads/2026/03/HOUSEQUAKE_HOH_2026_FACEBOOK_EVENT_BANNER_Sundaypeople-XXL-Arnhem_verkleind.jpg",
+   "image_type": "flyer",
+   "image_credit": "Housequake",
+   "image_ok": true
   },
   {
    "start": "2026-12-29",
@@ -1143,14 +1323,14 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-29-superstringsfriends",
-   "image": "img/locatie-tivolivredenburg.webp",
-   "card": "img/locatie-tivolivredenburg-card.webp",
-   "thumb": "img/locatie-tivolivredenburg-thumb.webp",
+   "image": "img/org-superstrings.webp",
+   "card": "img/org-superstrings-card.webp",
+   "thumb": "img/org-superstrings-thumb.webp",
    "image_w": 800,
-   "image_h": 534,
-   "image_src": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
-   "image_type": "locatie",
-   "image_credit": "TivoliVredenburg",
+   "image_h": 800,
+   "image_src": "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/u6cvdx/278934143_5105354852878280_996322999230728730_n.jpg",
+   "image_type": "organisator",
+   "image_credit": "Superstrings",
    "image_ok": true
   },
   {
@@ -1215,6 +1395,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2026-12-31-nyefunkyfabriquexsupertr",
+   "url": "https://nobel.nl/agenda/nye-funky-fabrique-x-supertrance-31-dec-2026",
    "image_type": "gegenereerd"
   },
   {
@@ -1345,7 +1526,18 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-01-freeyourmindxteletechnew",
-   "image_type": "gegenereerd"
+   "url": "https://freeyourmindfestival.nl/events/fym-x-teletech-new-years/",
+   "tickets": "https://shop.tickets.cm.com/b2e2956b-665b-ae5a-e8fe-16b21a2ea786",
+   "website": "https://freeyourmindfestival.nl/",
+   "image": "img/2027-01-01-freeyourmindxteletechnew.webp",
+   "card": "img/2027-01-01-freeyourmindxteletechnew-card.webp",
+   "thumb": "img/2027-01-01-freeyourmindxteletechnew-thumb.webp",
+   "image_w": 800,
+   "image_h": 800,
+   "image_src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2026-12-31-2027-01-01-Teletech-Amsterdam-Square-1024x1024.png",
+   "image_type": "flyer",
+   "image_credit": "Free Your Mind",
+   "image_ok": true
   },
   {
    "start": "2027-01-01",
@@ -1433,7 +1625,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-15-kellarallnight",
-   "image_type": "gegenereerd"
+   "url": "https://www.013.nl/programma/163277/kellar-all-night",
+   "tickets": "https://shop.celebratix.io/?c=36dpb",
+   "image": "img/2027-01-15-kellarallnight.webp",
+   "card": "img/2027-01-15-kellarallnight-card.webp",
+   "thumb": "img/2027-01-15-kellarallnight-thumb.webp",
+   "image_w": 800,
+   "image_h": 420,
+   "image_src": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/KELLAR-BANNER.jpg?mtime=1794560334",
+   "image_type": "flyer",
+   "image_credit": "KELLAR all night",
+   "image_ok": true
   },
   {
    "start": "2027-01-16",
@@ -1475,7 +1677,16 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-16-iosio10hrs",
-   "image_type": "gegenereerd"
+   "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
+   "image": "img/2027-01-16-iosio10hrs.webp",
+   "card": "img/2027-01-16-iosio10hrs-card.webp",
+   "thumb": "img/2027-01-16-iosio10hrs-thumb.webp",
+   "image_w": 800,
+   "image_h": 1000,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2026/10/16-JAN-2027_POST-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "IOSIO 10HRS",
+   "image_ok": true
   },
   {
    "start": "2027-01-16",
@@ -1492,7 +1703,16 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-16-unregularinvites",
-   "image_type": "gegenereerd"
+   "url": "https://www.mezz.nl/programma/unregular-invites/",
+   "image": "img/2027-01-16-unregularinvites.webp",
+   "card": "img/2027-01-16-unregularinvites-card.webp",
+   "thumb": "img/2027-01-16-unregularinvites-thumb.webp",
+   "image_w": 800,
+   "image_h": 500,
+   "image_src": "https://www.mezz.nl/assets/uploads/2026/11/Header.jpg",
+   "image_type": "flyer",
+   "image_credit": "Unregular Invites",
+   "image_ok": true
   },
   {
    "start": "2027-01-17",
@@ -1509,7 +1729,16 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-17-dinb2balignment",
-   "image_type": "gegenereerd"
+   "url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/",
+   "image": "img/2027-01-17-dinb2balignment.webp",
+   "card": "img/2027-01-17-dinb2balignment-card.webp",
+   "thumb": "img/2027-01-17-dinb2balignment-thumb.webp",
+   "image_w": 800,
+   "image_h": 1000,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2026/11/17-JAN-2026_POST-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "DIØN b2b Alignment",
+   "image_ok": true
   },
   {
    "start": "2027-01-22",
@@ -1603,7 +1832,15 @@
    "time_end": "23:59",
    "website": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
    "id": "2027-01-29-luminositypresentsmarkus",
-   "image_type": "gegenereerd"
+   "image": "img/2027-01-29-luminositypresentsmarkus.webp",
+   "card": "img/2027-01-29-luminositypresentsmarkus-card.webp",
+   "thumb": "img/2027-01-29-luminositypresentsmarkus-thumb.webp",
+   "image_w": 800,
+   "image_h": 392,
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": false
   },
   {
    "start": "2027-01-29",
@@ -1747,6 +1984,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-01-30-tonyjuniorpresents",
+   "url": "https://www.melkweg.nl/en/agenda/tony-junior-presents-30-01-2027/",
    "image_type": "gegenereerd"
   },
   {
@@ -1965,7 +2203,16 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-02-14-samhofman",
-   "image_type": "gegenereerd"
+   "url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/",
+   "image": "img/2027-02-14-samhofman.webp",
+   "card": "img/2027-02-14-samhofman-card.webp",
+   "thumb": "img/2027-02-14-samhofman-thumb.webp",
+   "image_w": 800,
+   "image_h": 1000,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2026/11/14-FEB-2027_POST-1-scaled.jpg",
+   "image_type": "flyer",
+   "image_credit": "Sam Hofman",
+   "image_ok": true
   },
   {
    "start": "2027-02-19",
@@ -1982,6 +2229,7 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-02-19-erickeallnight",
+   "url": "https://nobel.nl/agenda/erick-e-all-night-19-feb-2027",
    "image_type": "gegenereerd"
   },
   {
@@ -2006,13 +2254,13 @@
    "website": "https://complexmaastricht.nl/agenda/hotline-19-02-27",
    "description": "Maastricht’s hottest party is back! Headlining this edition is one of the standout acts from Complex Festival 2026’s Groove Stage: 2HOT2PLAY! They are coming back to Complex for round three! Get ready for a night packed with the finest Trance, Hard House, Groove, and everything in between.\r\n𝗟𝗜𝗡𝗘 𝗨𝗣 𝗔-𝗭- 2HOT2PLAY- Coûteux- NYCO𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29\r\nGroup Deal (5/10/15/20 Tickets) - €24 each\r\nTicket link: https://tinyurl.com/HOTLINE-19-02-27Ticket sale starts Saturday, 17 October, at 12:00 sharp. Set your alarm as we expect the majority of tickets to be gone in no time.𝗟𝗢𝗖𝗞𝗘𝗥𝗦Secure your locker online in advance to avoid waiting. Please make sure",
    "id": "2027-02-19-hotlinepresents2hot2play",
-   "image": "img/locatie-complex-maastricht.webp",
-   "card": "img/locatie-complex-maastricht-card.webp",
-   "thumb": "img/locatie-complex-maastricht-thumb.webp",
+   "image": "img/2027-02-19-hotlinepresents2hot2play.webp",
+   "card": "img/2027-02-19-hotlinepresents2hot2play-card.webp",
+   "thumb": "img/2027-02-19-hotlinepresents2hot2play-thumb.webp",
    "image_w": 800,
-   "image_h": 534,
-   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
-   "image_type": "locatie",
+   "image_h": 800,
+   "image_src": "https://complexmaastricht.nl/storage/3071/conversions/Square-medium.jpg",
+   "image_type": "flyer",
    "image_credit": "Complex Maastricht",
    "image_ok": true
   },
@@ -2123,7 +2371,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-02-20-intrancewetrustbreda",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-mezz.webp",
+   "card": "img/locatie-mezz-card.webp",
+   "thumb": "img/locatie-mezz-thumb.webp",
+   "image_w": 800,
+   "image_h": 500,
+   "image_src": "https://www.mezz.nl/assets/uploads/2026/11/The-Orb_Header.jpg",
+   "image_type": "locatie",
+   "image_credit": "Mezz",
+   "image_ok": true
   },
   {
    "start": "2027-02-20",
@@ -2319,7 +2575,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-05-basisoguzallnightlong",
-   "image_type": "gegenereerd"
+   "url": "https://clubbasis.nl/event/basis-oguz-all-night-long/",
+   "website": "https://clubbasis.nl/",
+   "image": "img/2027-03-05-basisoguzallnightlong.webp",
+   "card": "img/2027-03-05-basisoguzallnightlong-card.webp",
+   "thumb": "img/2027-03-05-basisoguzallnightlong-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-6-scaled.png",
+   "image_type": "flyer",
+   "image_credit": "BASIS: Oguz (all night long)",
+   "image_ok": true
   },
   {
    "start": "2027-03-06",
@@ -2336,7 +2602,17 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-06-basisanouquecisnoimagepa",
-   "image_type": "gegenereerd"
+   "url": "https://clubbasis.nl/event/basis-anouque-cis-noimage-pawlowski/",
+   "website": "https://clubbasis.nl/",
+   "image": "img/2027-03-06-basisanouquecisnoimagepa.webp",
+   "card": "img/2027-03-06-basisanouquecisnoimagepa-card.webp",
+   "thumb": "img/2027-03-06-basisanouquecisnoimagepa-thumb.webp",
+   "image_w": 800,
+   "image_h": 450,
+   "image_src": "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-3-scaled.png",
+   "image_type": "flyer",
+   "image_credit": "BASIS: Anouque, CIS, Noimage, Pawlowski",
+   "image_ok": true
   },
   {
    "start": "2027-03-13",
@@ -2444,7 +2720,15 @@
    "time_end": "00:00",
    "website": "https://westweelde.nl/events/tranceheaven-2027-03-20",
    "id": "2027-03-20-tranceheaven",
-   "image_type": "gegenereerd"
+   "image": "img/2027-03-20-tranceheaven.webp",
+   "card": "img/2027-03-20-tranceheaven-card.webp",
+   "thumb": "img/2027-03-20-tranceheaven-thumb.webp",
+   "image_w": 800,
+   "image_h": 392,
+   "image_src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "image_type": "flyer",
+   "image_credit": "Westweelde",
+   "image_ok": false
   },
   {
    "start": "2027-03-26",
@@ -2475,7 +2759,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-26-dgtl",
-   "image_type": "gegenereerd"
+   "image": "img/2027-03-26-dgtl.webp",
+   "card": "img/2027-03-26-dgtl-card.webp",
+   "thumb": "img/2027-03-26-dgtl-thumb.webp",
+   "image_w": 800,
+   "image_h": 533,
+   "image_src": "https://www.datocms-assets.com/146604/1740145522-dgtlhrsaturday2023-byinfo-kirstenvansanten-nl-179.jpg?auto=format&fit=max&w=1200",
+   "image_type": "flyer",
+   "image_credit": "DGTL",
+   "image_ok": true
   },
   {
    "start": "2027-03-27",
@@ -2492,14 +2784,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-27-hotlinepresentsnewtoneal",
-   "image": "img/locatie-complex-maastricht.webp",
-   "card": "img/locatie-complex-maastricht-card.webp",
-   "thumb": "img/locatie-complex-maastricht-thumb.webp",
+   "url": "https://complexmaastricht.nl/agenda/hotline-27-03-27",
+   "image": "img/2027-03-27-hotlinepresentsnewtoneal.webp",
+   "card": "img/2027-03-27-hotlinepresentsnewtoneal-card.webp",
+   "thumb": "img/2027-03-27-hotlinepresentsnewtoneal-thumb.webp",
    "image_w": 800,
-   "image_h": 534,
-   "image_src": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
-   "image_type": "locatie",
-   "image_credit": "Complex Maastricht",
+   "image_h": 800,
+   "image_src": "https://complexmaastricht.nl/storage/3109/conversions/Web-medium.jpg",
+   "image_type": "flyer",
+   "image_credit": "Hotline presents Newtone (all night long)",
    "image_ok": true
   },
   {
@@ -2613,7 +2906,15 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-04-10-weareitfestival",
-   "image_type": "gegenereerd"
+   "image": "img/locatie-thuishaven.webp",
+   "card": "img/locatie-thuishaven-card.webp",
+   "thumb": "img/locatie-thuishaven-thumb.webp",
+   "image_w": 497,
+   "image_h": 490,
+   "image_src": "https://thuishaven.nl/wp-content/uploads/2024/10/Middel-2.png",
+   "image_type": "locatie",
+   "image_credit": "Thuishaven",
+   "image_ok": false
   },
   {
    "start": "2027-04-17",
@@ -2773,7 +3074,7 @@
    "url": "https://dekmantel.com/events/lente-kabinet-2027",
    "time_start": "11:00",
    "time_end": "23:00",
-   "tickets": "https://tickets.lentekabinet.com/c66bf7a1709e46afb188c2e4a20021e4/",
+   "tickets": "https://lentekabinet.com/tickets",
    "price": "€119,90",
    "website": "https://dekmantel.com/events/lente-kabinet-2027",
    "description": "Lentekabinet returns to Het Twiske for two days over Pentecost weekend 2027.",
@@ -2858,6 +3159,9 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-06-05-verkniptfestival",
+   "url": "https://www.verknipt.org/festival-2027/",
+   "tickets": "https://www.verknipt.org/verknipt/tickets/",
+   "website": "https://www.verknipt.org/",
    "image_type": "gegenereerd"
   },
   {
@@ -2957,7 +3261,18 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-06-24-luminositybeachfestival2",
-   "image_type": "gegenereerd"
+   "url": "https://luminosity-events.nl/luminosity-beach-festival-2027-20-years-anniversary/",
+   "tickets": "https://luminosity-events.nl/cevent/luminosity-beach-festival-2027-20-year-anniversary/",
+   "website": "https://www.luminositybeachfestival.com/",
+   "image": "img/2027-06-24-luminositybeachfestival2.webp",
+   "card": "img/2027-06-24-luminositybeachfestival2-card.webp",
+   "thumb": "img/2027-06-24-luminositybeachfestival2-thumb.webp",
+   "image_w": 800,
+   "image_h": 1003,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/06/Naamloos-29-juni-2026-om-18.36.31-817x1024.png?media=1796140014",
+   "image_type": "flyer",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-26",
@@ -3003,7 +3318,15 @@
    "last_seen": "2026-12-04T14:55Z",
    "website": "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/",
    "id": "2027-06-27-beachfestival",
-   "image_type": "gegenereerd"
+   "image": "img/org-luminosity.webp",
+   "card": "img/org-luminosity-card.webp",
+   "thumb": "img/org-luminosity-thumb.webp",
+   "image_w": 768,
+   "image_h": 512,
+   "image_src": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+   "image_type": "festival",
+   "image_credit": "Luminosity",
+   "image_ok": true
   },
   {
    "start": "2027-06-27",
@@ -3080,6 +3403,8 @@
    "genre_zeker": true,
    "last_seen": "2026-12-04T14:55Z",
    "id": "2027-07-10-moonbazefestival",
+   "url": "https://www.full-moon.events/festival/",
+   "website": "https://www.fullmoonfestival.events/",
    "image_type": "gegenereerd"
   },
   {

@@ -1,9 +1,271 @@
 {
+ "https://annabel.nu/": {
+  "checked": "2026-12-04",
+  "image": "https://annabel.nu/wp-content/uploads/2026/10/TLE_DettyDecember_zonder-lineup_Liggend_1920x1080-1024x576.jpg",
+  "images": [
+   "https://annabel.nu/wp-content/uploads/2026/10/TLE_DettyDecember_zonder-lineup_Liggend_1920x1080-1024x576.jpg",
+   "https://annabel.nu/wp-content/uploads/2026/10/FBeventbanner-03-1024x576.png",
+   "https://annabel.nu/wp-content/uploads/2026/11/Hiz_Ya_Wiz_Rotterdam_12_Dec_Annabel_Hero1-1024x430.png",
+   "https://annabel.nu/wp-content/uploads/2026/04/banner-gallowstreet-1024x576.png",
+   "https://annabel.nu/wp-content/uploads/2026/11/1l8O5YMw-768x1024.png",
+   "https://annabel.nu/wp-content/uploads/2026/07/jackbanner-05-1024x576.png"
+  ],
+  "v": 3
+ },
+ "https://bird-rotterdam.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://images.prismic.io/bird-rotterdam/ZvrwIbVsGrYSwK35_over-ons.jpeg?auto=format%2Ccompress&rect=0%2C182%2C2560%2C1344&w=2400&h=1260",
+  "images": [
+   "https://images.prismic.io/bird-rotterdam/ZvrwIbVsGrYSwK35_over-ons.jpeg?auto=format%2Ccompress&rect=0%2C182%2C2560%2C1344&w=2400&h=1260",
+   "https://images.prismic.io/bird-rotterdam/bFB4yniwkd5egPWp_IMG_0683.JPG.jpeg?auto=format%2Ccompress&fit=max&w=3840",
+   "https://images.prismic.io/bird-rotterdam/CHjnvNHyxoLOTL7__WebsiteBanners.png?auto=format%2Ccompress&fit=max&w=3840",
+   "https://images.prismic.io/bird-rotterdam/doBbd57ARn4WNJIP_Mama%27sGun-1-.png?auto=format%2Ccompress&fit=max&w=3840",
+   "https://images.prismic.io/bird-rotterdam/5yLZbCZJL_HkxItT_Gallowstreet.png?auto=format%2Ccompress&fit=max&w=3840",
+   "https://images.prismic.io/bird-rotterdam/Z0A2jK8jQArT1Kcf_kerst-website-cover.jpg?auto=format%2Ccompress&fit=max&w=3840"
+  ],
+  "v": 3
+ },
  "https://club.lofi.amsterdam/ts/wCHwGExZt3n6?s=HJqfHDkSjD5": {
   "checked": "2026-12-04",
   "image": "https://bash.social/images/website/bash-social-preview.png",
   "images": [
    "https://bash.social/images/website/bash-social-preview.png"
+  ],
+  "v": 3
+ },
+ "https://clubbasis.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-scaled.png",
+  "images": [
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/09/1920x1080-LINE-UP-14-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-1-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/09/1920x1080-LINE-UP-12-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-4-scaled.png"
+  ],
+  "v": 3
+ },
+ "https://clubbasis.nl/event/basis-anouque-cis-noimage-pawlowski/": {
+  "checked": "2026-12-04",
+  "image": "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-3-scaled.png",
+  "images": [
+   "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-3-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-4-1024x576.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-3-1024x576.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-1024x576.png"
+  ],
+  "v": 3
+ },
+ "https://clubbasis.nl/event/basis-oguz-all-night-long/": {
+  "checked": "2026-12-04",
+  "image": "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-6-scaled.png",
+  "images": [
+   "https://clubbasis.nl/wp-content/uploads/2026/11/1920x1080-LINE-UP-BySOLO-6-scaled.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/10/1920x1080-LINE-UP-2-1024x576.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/09/1920x1080-LINE-UP-14-1024x576.png",
+   "https://clubbasis.nl/wp-content/uploads/2026/09/1920x1080-LINE-UP-12-1024x576.png"
+  ],
+  "v": 3
+ },
+ "https://clubjohndoe.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://cluborganza.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.cluborganza.nl/wp-content/uploads/2025/10/footer_retina.png",
+  "images": [
+   "https://www.cluborganza.nl/wp-content/uploads/2025/10/footer_retina.png",
+   "https://www.cluborganza.nl/wp-content/uploads/2025/10/footer.webp"
+  ],
+  "v": 3
+ },
+ "https://complexmaastricht.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://complexmaastricht.nl/agenda/hotline-19-02-27": {
+  "checked": "2026-12-04",
+  "image": "https://complexmaastricht.nl/storage/3071/conversions/Square-medium.jpg",
+  "images": [
+   "https://complexmaastricht.nl/storage/3071/conversions/Square-medium.jpg"
+  ],
+  "v": 3
+ },
+ "https://complexmaastricht.nl/agenda/hotline-27-03-27": {
+  "checked": "2026-12-04",
+  "image": "https://complexmaastricht.nl/storage/3109/conversions/Web-medium.jpg",
+  "images": [
+   "https://complexmaastricht.nl/storage/3109/conversions/Web-medium.jpg"
+  ],
+  "v": 3
+ },
+ "https://degraanfabriek.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://dekmantel.com/": {
+  "checked": "2026-12-04",
+  "image": "https://dekmantel.com/share/dekmantel.png",
+  "images": [
+   "https://dekmantel.com/share/dekmantel.png",
+   "https://dekmantel.com/assets/uploads/17a2663b-65c4-406c-8062-ecfba8adc2af/atmosphere-lk26-0064_132a46aca60e.jpg?w=2000",
+   "https://dekmantel.com/assets/uploads/a5320fca-9895-4057-be6c-a4d60f838187/ben-ufo-1280_aa9c92be8bed.jpg?w=640",
+   "https://dekmantel.com/assets/uploads/e08345ef-811c-41bd-85ab-1b2ea01ba0a5/juan-atkins-1280_aeecba7ec8e0.jpg?w=640",
+   "https://dekmantel.com/assets/uploads/a46f0c99-676a-49ef-9aad-02a704f1c5e5/alex-wilcox-1280_cea352b38f27.jpg?w=640",
+   "https://dekmantel.com/assets/uploads/ee9f9d7d-bcda-4ef0-bc8b-f30d4a04936c/amoral-1280_26a25cc6bdeb.jpg?w=640"
+  ],
+  "v": 3
+ },
+ "https://denhaag.com/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://devasim.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://dgtl-festival.com/en/dgtl-amsterdam/": {
+  "checked": "2026-12-04",
+  "image": "https://www.datocms-assets.com/146604/1740145522-dgtlhrsaturday2023-byinfo-kirstenvansanten-nl-179.jpg?auto=format&fit=max&w=1200",
+  "images": [
+   "https://www.datocms-assets.com/146604/1740145522-dgtlhrsaturday2023-byinfo-kirstenvansanten-nl-179.jpg?auto=format&fit=max&w=1200",
+   "https://image.mux.com/021Fidea76hSasBagHRdQWanF12XLrVto/thumbnail.jpg",
+   "https://www.datocms-assets.com/146604/1741642794-tb_dgtl_ams_highres_5326.jpg?fit=crop&fp-x=0.38&fp-y=0.73&crop=focalpoint&auto=format%2Ccompress&q=80&w=640&h=640&focalPointX=0.38&focalPointY=0.73",
+   "https://www.datocms-assets.com/146604/1736354357-charlottevdgaag-301.jpg?fit=crop&fp-x=0.5&fp-y=0.5&crop=focalpoint&auto=format%2Ccompress&q=80&w=320&h=480&focalPointX=0.5&focalPointY=0.5",
+   "https://www.datocms-assets.com/146604/1740145522-dgtlhrsaturday2023-byinfo-kirstenvansanten-nl-179.jpg?fit=crop&fp-x=0.5&fp-y=0.5&crop=focalpoint&auto=format%2Ccompress&q=80&w=320&h=480&focalPointX=0.5&focalPointY=0.5",
+   "https://www.datocms-assets.com/146604/1738080850-04_17-dgtl-52.jpg?fit=crop&fp-x=0.31&fp-y=0.51&crop=focalpoint&auto=format%2Ccompress&q=80&w=320&h=480&focalPointX=0.31&focalPointY=0.51"
+  ],
+  "v": 3
+ },
+ "https://discover-utrecht.com/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://doka.amsterdam/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://draaimolenfestival.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://ekko.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://ekko.nl/wp-content/uploads/2022/10/vlcsnap-2022-10-13-15h59m58s333.webp",
+  "images": [
+   "https://ekko.nl/wp-content/uploads/2022/10/vlcsnap-2022-10-13-15h59m58s333.webp",
+   "https://ekko.nl/wp-content/uploads/2026/09/flyer-600x800.png",
+   "https://ekko.nl/wp-content/uploads/2026/10/Social-Dance-Club-Vibes-26-12-05-MAIN-Post-1-1-600x800.png",
+   "https://ekko.nl/wp-content/uploads/2026/11/BUJA_foto_slider_slide_1-768x1024.png",
+   "https://ekko.nl/wp-content/uploads/2026/11/BUJA_slider_1-25-900x900.png",
+   "https://ekko.nl/wp-content/uploads/2026/11/Brent3-900x600.jpg"
+  ],
+  "v": 3
+ },
+ "https://escape.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://escape.nl/en/2026-12-04_houserules/HouseRules-320px.jpg?u=1793699501273",
+  "images": [
+   "https://escape.nl/en/2026-12-04_houserules/HouseRules-320px.jpg?u=1793699501273",
+   "https://escape.nl/en/2026-12-05_brainwash/Brainwash-320px.jpg?u=1793699633937",
+   "https://escape.nl/en/2026-12-06_juice/Juice-320px.png?u=1791878809867",
+   "https://escape.nl/en/2026-12-07_mondays-are-epic/Mondays-are-Epic-320px.png?u=1791879335071",
+   "https://escape.nl/en/2026-12-08_rmx/RMX-320px.jpg?u=1791879106514",
+   "https://escape.nl/en/2026-12-09_amsterdam-hotspot/Amsterdam-Hotspot-320px.jpg?u=1791878945364"
+  ],
+  "v": 3
+ },
+ "https://escape.nl/en/2026-12-04_houserules/": {
+  "checked": "2026-12-04",
+  "image": "https://escape.nl/en/2026-12-04_houserules/HouseRules-800px.jpg",
+  "images": [
+   "https://escape.nl/en/2026-12-04_houserules/HouseRules-800px.jpg",
+   "https://escape.nl/en/2026-12-04_houserules/h_600px.jpg?u=1793699501273"
+  ],
+  "v": 3
+ },
+ "https://festival.astateoftrance.com/": {
+  "checked": "2026-12-04",
+  "image": "https://festival.astateoftrance.com/wp-content/uploads/230305-003559-ASOT-1488-JB.jpg",
+  "images": [
+   "https://festival.astateoftrance.com/wp-content/uploads/230305-003559-ASOT-1488-JB.jpg"
+  ],
+  "v": 3
+ },
+ "https://freeyourmindfestival.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2023/01/share-image-fym.jpg",
+  "images": [
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2023/01/share-image-fym.jpg",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/05/2026-05-12-Teletech-Amsterdam-Square-300x300.jpg",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2026-12-31-2027-01-01-Teletech-Amsterdam-Square-300x300.png",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-13-Teletech-Eindhoven-Square-300x300.png",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-20-Teletech-Zandaam-Square-300x300.png",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/HSS-Amsterdam_1-1-300x300.png"
+  ],
+  "v": 3
+ },
+ "https://freeyourmindfestival.nl/events/fym-x-teletech-new-years/": {
+  "checked": "2026-12-04",
+  "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2026-12-31-2027-01-01-Teletech-Amsterdam-Square-1024x1024.png",
+  "images": [
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2026-12-31-2027-01-01-Teletech-Amsterdam-Square-1024x1024.png",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2022/12/B93I6699-Chiel-Eijt.jpg",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2026-12-31-Teletech-Amsterdam-Square-300x300.png",
+   "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/08/2027-01-01-Teletech-Amsterdam-Square-300x300.png"
+  ],
+  "v": 3
+ },
+ "https://garagenoord.com/": {
+  "checked": "2026-12-04",
+  "image": "https://garagenoord.com/media/site/ea9e14ea5b-1708948230/garage.png",
+  "images": [
+   "https://garagenoord.com/media/site/ea9e14ea5b-1708948230/garage.png"
+  ],
+  "v": 3
+ },
+ "https://gietijzer.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://hetsieraad.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://hetsieraad.nl/hetsieraad/images/og-share.jpg",
+  "images": [
+   "https://hetsieraad.nl/hetsieraad/images/og-share.jpg"
+  ],
+  "v": 3
+ },
+ "https://inter-city.nl/events/colorado-goes-on-trail": {
+  "checked": "2026-12-04",
+  "image": "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp",
+  "images": [
+   "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp",
+   "https://inter-city.nl/media/pages/events/cultuur-kartel/be7fb4fbfe-1794494671/046c1571-def3-4418-80af-0be954f3e565-300x400-crop.webp",
+   "https://inter-city.nl/media/pages/events/jungle-by-night/b5f2c893b6-1782136407/1080_1920-vs-300x400-crop.webp",
+   "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440-300x400-crop.webp",
+   "https://inter-city.nl/media/pages/events/nye-26-27/2eb1fa42e4-1793207900/posdternye-02-300x400-crop.webp",
+   "https://inter-city.nl/media/pages/events/pip-x-benwal-next-door-at-inter-city/da17d09250-1795610322/013-300x400-crop.webp"
   ],
   "v": 3
  },
@@ -35,6 +297,32 @@
   "checked": "2026-12-04",
   "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
   "v": 2
+ },
+ "https://luminosity-events.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+  "images": [
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/548727664_1327155628769609_7845030335095886119_n-768x512.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/549214239_1327154705436368_4894469006766202796_n-768x512.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/partyboot-docks-1-zijkant-voor-1800x1200-1-768x512.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Club-Picture-Luminosity-768x512.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/Season-Opener-beachclub-fuel-768x512.jpg?media=1796140014"
+  ],
+  "v": 3
+ },
+ "https://luminosity-events.nl/cevent/luminosity-beach-festival-2027-20-year-anniversary/": {
+  "checked": "2026-12-04",
+  "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
+  "images": [
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aeon.jpeg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/AF-PP-NEW-300x300.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.44.50-pm.png?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/carmenlisa-2-300x300.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.39.10-pm.png?media=1796140014"
+  ],
+  "v": 3
  },
  "https://luminosity-events.nl/events/19-year-anniversary-by-day/": {
   "checked": "2026-12-04",
@@ -89,7 +377,15 @@
  "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/": {
   "checked": "2026-12-04",
   "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
-  "v": 2
+  "images": [
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aaron-300x300.webp?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/aeon.jpeg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/09/AF-PP-NEW-300x300.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.44.50-pm.png?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/carmenlisa-2-300x300.jpg?media=1796140014",
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-3.39.10-pm.png?media=1796140014"
+  ],
+  "v": 3
  },
  "https://luminosity-events.nl/events/luminosity-season-opening-2027/": {
   "checked": "2026-12-04",
@@ -111,10 +407,215 @@
   "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/11/this-is-trance.jpg?media=1796140014",
   "v": 2
  },
+ "https://luminosity-events.nl/luminosity-beach-festival-2027-20-years-anniversary/": {
+  "checked": "2026-12-04",
+  "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/06/Naamloos-29-juni-2026-om-18.36.31-817x1024.png?media=1796140014",
+  "images": [
+   "https://www-static.luminosity-events.nl/wp-content/uploads/2026/06/Naamloos-29-juni-2026-om-18.36.31-817x1024.png?media=1796140014"
+  ],
+  "v": 3
+ },
+ "https://maassilo.com/": {
+  "checked": "2026-12-04",
+  "image": "https://maassilo.com/app/uploads/2026/04/20251115_2148_MODULAR_BRADAMEDIA_JORDYBRADA_3009-1024x682.jpg",
+  "images": [
+   "https://maassilo.com/app/uploads/2026/04/20251115_2148_MODULAR_BRADAMEDIA_JORDYBRADA_3009-1024x682.jpg"
+  ],
+  "v": 3
+ },
+ "https://nobel.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://nobel.nl/agenda/erick-e-all-night-19-feb-2027": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://nobel.nl/agenda/nye-funky-fabrique-x-supertrance-31-dec-2026": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://nowandwow.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://paradigm050.com/": {
+  "checked": "2026-12-04",
+  "image": "https://paradigm050.com/wp-content/uploads/2023/10/Mask-group.png",
+  "images": [
+   "https://paradigm050.com/wp-content/uploads/2023/10/Mask-group.png"
+  ],
+  "v": 3
+ },
+ "https://parallel.amsterdam/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://queue.dgtl-festival.com/eo-JHOVGTVa8eQuaM017gg": {
+  "checked": "2026-12-04",
+  "image": "https://img.justbleep.it/92094/1718638493-dgtl-ade-24-bg.jpeg?w=512&h=512",
+  "images": [
+   "https://img.justbleep.it/92094/1718638493-dgtl-ade-24-bg.jpeg?w=512&h=512"
+  ],
+  "v": 3
+ },
+ "https://radion.amsterdam/": {
+  "checked": "2026-12-04",
+  "image": "https://radion.amsterdam/storage/2026/08/hero-photo-1024x683.jpg",
+  "images": [
+   "https://radion.amsterdam/storage/2026/08/hero-photo-1024x683.jpg",
+   "https://radion.amsterdam/core/views/bd87ec0436/assets/img/wordmark-offwhite.png",
+   "https://radion.amsterdam/storage/2026/09/WhatsApp-Image-2026-09-10-at-19.06.47-b4b0-819x1024.jpeg",
+   "https://radion.amsterdam/storage/2026/10/Aura_radion_5_12_26_1080x1440h-2-768x1024.png",
+   "https://radion.amsterdam/storage/2026/10/RADION-presents-dj-fuckoff-0d68-819x1024.png",
+   "https://radion.amsterdam/storage/2026/10/Bassiani_Eventbanner2026_v1-2.jpg"
+  ],
+  "v": 3
+ },
+ "https://radioradio.amsterdam/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://shelteramsterdam.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.datocms-assets.com/221509/1792058070-shelter-website-share-image-jpg.jpeg",
+  "images": [
+   "https://www.datocms-assets.com/221509/1792058070-shelter-website-share-image-jpg.jpeg",
+   "https://www.datocms-assets.com/221509/1791988115-screenshot-2026-10-14-at-16-28-30.png?auto=format%2Ccompress&h=1400",
+   "https://www.datocms-assets.com/221509/1791294283-shelter26_oktober-11-7-still0320-jpg.jpeg?auto=format%2Ccompress&fit=crop&h=1600&w=3000"
+  ],
+  "v": 3
+ },
+ "https://shop.awakenings.com/en/awakenings-festival-2027": {
+  "checked": "2026-12-04",
+  "image": "https://shop.awakenings.com/92094/1751641331-landmark-wit.png",
+  "images": [
+   "https://shop.awakenings.com/92094/1751641331-landmark-wit.png"
+  ],
+  "v": 3
+ },
+ "https://shop.tickets.cm.com/b2e2956b-665b-ae5a-e8fe-16b21a2ea786": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
  "https://shop.tickets.cm.com/f95c8259-9001-f038-b0ab-c6da94b7957c": {
   "checked": "2026-12-04",
   "image": null,
   "images": [],
+  "v": 3
+ },
+ "https://soulkitchenamsterdam.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://soulkitchenamsterdam.nl/images/header.jpg",
+  "images": [
+   "https://soulkitchenamsterdam.nl/images/header.jpg",
+   "https://soulkitchenamsterdam.nl/images/soulkitchen-food-01.jpg",
+   "https://soulkitchenamsterdam.nl/images/soulkitchen-food-02.jpg",
+   "https://soulkitchenamsterdam.nl/images/soulkitchen-food-03.jpg",
+   "https://soulkitchenamsterdam.nl/images/soulkitchen-food-04.jpg",
+   "https://soulkitchenamsterdam.nl/images/soulkitchen-food-05.jpg"
+  ],
+  "v": 3
+ },
+ "https://thuishaven.nl/05-dec-bart-skils-5hrs-tec/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2026/12/5-DEC-2026_3_POST.jpg",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2026/12/5-DEC-2026_3_POST.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/CALENDER.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/MAPS.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/BIRTHDAY-CAKE-.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/11/Middel-122-1.png"
+  ],
+  "v": 3
+ },
+ "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2026/11/14-FEB-2027_POST-1-scaled.jpg",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2026/11/14-FEB-2027_POST-1-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/CALENDER.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/MAPS.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/BIRTHDAY-CAKE-.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/11/Middel-123.png"
+  ],
+  "v": 3
+ },
+ "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2026/10/16-JAN-2027_POST-scaled.jpg",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2026/10/16-JAN-2027_POST-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/CALENDER.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/MAPS.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/BIRTHDAY-CAKE-.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/11/Middel-121.png"
+  ],
+  "v": 3
+ },
+ "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2026/11/17-JAN-2026_POST-scaled.jpg",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2026/11/17-JAN-2026_POST-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/CALENDER.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/MAPS.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/BIRTHDAY-CAKE-.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/11/Middel-122.png"
+  ],
+  "v": 3
+ },
+ "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2026/12/20-DEC-2026_POST-scaled.jpg",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2026/12/20-DEC-2026_POST-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/CALENDER.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/MAPS.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/08/BIRTHDAY-CAKE-.png",
+   "https://thuishaven.nl/wp-content/uploads/2024/11/Middel-121.png"
+  ],
+  "v": 3
+ },
+ "https://toekomstmuziek.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png",
+  "images": [
+   "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png"
+  ],
+  "v": 3
+ },
+ "https://toffler.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://uitagendarotterdam.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://uitagendarotterdam.nl/media/ajllwybg/13-motel-mozaique-2015-rh-198-1.jpg?rxy=0.23057644110275688,0.1652648928234837&width=1200&height=630&quality=70&v=1d955b8b1b5ded0",
+  "images": [
+   "https://uitagendarotterdam.nl/media/ajllwybg/13-motel-mozaique-2015-rh-198-1.jpg?rxy=0.23057644110275688,0.1652648928234837&width=1200&height=630&quality=70&v=1d955b8b1b5ded0",
+   "https://uitagendarotterdam.nl/media/q54hh24f/publiek-blijdorp_2022_bynikkivantoorn-165.jpg?width=120&height=120&v=1d97daa5263e110",
+   "https://uitagendarotterdam.nl/media/nflhcafm/pleinbioscoop-2021_fleur-beerthuis_01.jpg?width=120&height=120&v=1dbe43de44385d0",
+   "https://uitagendarotterdam.nl/media/5wmn20dg/kimdehoop_uitagenda_lr-7.jpg?rxy=0.44490796913892927,0.37643016402378676&width=120&height=120&v=1dbe05596065140",
+   "https://uitagendarotterdam.nl/media/drrf0you/clubuniek_mare-annemoon-kater.jpeg?width=120&height=120&v=1db3426e1d584f0",
+   "https://uitagendarotterdam.nl/media/l1ibp1n0/jazz-muziek-pixa-bay.jpg?rxy=0.5,0.4417293233082707&width=120&height=120&v=1db671c697d5bd0"
+  ],
   "v": 3
  },
  "https://weeztix.shop/3q2654f9": {
@@ -142,6 +643,12 @@
   "v": 3
  },
  "https://weeztix.shop/8yusgyby": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/95ac8stq": {
   "checked": "2026-12-04",
   "image": null,
   "images": [],
@@ -219,6 +726,19 @@
   "images": [],
   "v": 3
  },
+ "https://westweelde.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://cdn.sanity.io/images/qcf0k7mi/production/00cf41fee16a205047bf447bfa0a2e1f51aef326-770x550.jpg?w=1920&q=90",
+  "images": [
+   "https://cdn.sanity.io/images/qcf0k7mi/production/00cf41fee16a205047bf447bfa0a2e1f51aef326-770x550.jpg?w=1920&q=90",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/a98f9c9730929b684670a96ecf378b30a8e65aa7-2048x1366.jpg?w=1920&q=90",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/3bac50e807b6a7beb5edbf1e4db3f924894dedfc-2048x1365.jpg?w=1920&q=90",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/3063b2e9b7e1a3f4b6df653797cebcae2ac4dbdd-2048x1365.jpg?w=1920&q=90",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/fb59edd71b0954c17a6d0dcadac16d5787ff6fce-2160x1080.jpg?w=800&q=90",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/9680aa36be4c187d2f63d434e353468b01af9f45-1917x1280.jpg?w=800&q=90"
+  ],
+  "v": 3
+ },
  "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19": {
   "checked": "2026-12-04",
   "image": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
@@ -246,10 +766,70 @@
   ],
   "v": 3
  },
+ "https://wibar.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://cdn.sanity.io/images/nezsl6ca/production/b268ffc653387e2b299e4a0240d9ab730cd3f45f-3592x1746.png?w=2500&fm=webp&q=70",
+  "images": [
+   "https://cdn.sanity.io/images/nezsl6ca/production/b268ffc653387e2b299e4a0240d9ab730cd3f45f-3592x1746.png?w=2500&fm=webp&q=70"
+  ],
+  "v": 3
+ },
  "https://wijzijntegendraads.nl": {
   "checked": "2026-12-04",
   "image": "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png",
   "v": 2
+ },
+ "https://wijzijntegendraads.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png",
+  "images": [
+   "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png"
+  ],
+  "v": 3
+ },
+ "https://www.013.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.013.nl/programma/163277/kellar-all-night": {
+  "checked": "2026-12-04",
+  "image": "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/KELLAR-BANNER.jpg?mtime=1794560334",
+  "images": [
+   "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1200x630_crop_center-center_82_none/KELLAR-BANNER.jpg?mtime=1794560334",
+   "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_800x418_crop_center-center_82_none/KELLAR-BANNER.jpg?mtime=1794560334",
+   "https://013.ams3.cdn.digitaloceanspaces.com/resized/main/events/_1250x680_crop_center-center_none/KELLAR-BANNER.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.afaslive.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.afaslive.nl/files/Agenda/2027/02.-februari/Role-Model.jpg",
+  "images": [
+   "https://www.afaslive.nl/files/Agenda/2027/02.-februari/Role-Model.jpg",
+   "https://www.afaslive.nl/files/Agenda/2026/december/jagged-edge.jpg",
+   "https://www.afaslive.nl/files/Agenda/2027/03.-maart/Lizzy-McAlpine.jpg",
+   "https://www.afaslive.nl/files/Agenda/2027/05.-mei/Weezer.jpg",
+   "https://www.afaslive.nl/files/Agenda/2027/02.-februari/bullet-for-my-valentine.jpg",
+   "https://www.afaslive.nl/files/Agenda/2026/december/beth-hart-2.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.alda.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.awakenings.com/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png"
+  ],
+  "v": 3
  },
  "https://www.awakenings.com/en/events/2026/12/awakenings-exo-colombia/375067/": {
   "checked": "2026-12-04",
@@ -309,13 +889,376 @@
   ],
   "v": 3
  },
+ "https://www.brabanthallen.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.brabanthallen.nl/wp-content/uploads/2024/05/MagrietWinterfair_Brabanthallen_1200630.jpg",
+  "images": [
+   "https://www.brabanthallen.nl/wp-content/uploads/2024/05/MagrietWinterfair_Brabanthallen_1200630.jpg",
+   "https://www.brabanthallen.nl/wp-content/uploads/2024/05/ShowUP_Brabanthallen_708x708.jpg",
+   "https://www.brabanthallen.nl/wp-content/uploads/2024/04/mainstage-636x392.webp",
+   "https://www.brabanthallen.nl/wp-content/uploads/2024/04/1931-congrescentrum-636x392.webp"
+  ],
+  "v": 3
+ },
+ "https://www.bret.bar/": {
+  "checked": "2026-12-04",
+  "image": "https://static.wixstatic.com/media/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg/v1/fill/w_2500,h_1666,al_c/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg",
+  "images": [
+   "https://static.wixstatic.com/media/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg/v1/fill/w_2500,h_1666,al_c/069fa4_6bbeb7f6ab7b4ee8902dfaa98ad5f541~mv2.jpg",
+   "https://static.wixstatic.com/media/23fd2a2be53141ed810f4d3dcdcd01fa.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/facebook.png",
+   "https://static.wixstatic.com/media/81af6121f84c41a5b4391d7d37fce12a.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/instagram.png",
+   "https://static.wixstatic.com/media/e3496b0865884e4ca74ea5377ed41068.png/v1/fill/w_20,h_20,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/soundcloud.png",
+   "https://static.wixstatic.com/media/327b25_91e46c743df848b4924e1af44e3e664b~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/327b25_91e46c743df848b4924e1af44e3e664b~mv2.jpg",
+   "https://static.wixstatic.com/media/327b25_89d31d658d9741dba11f91c6fda31042f000.jpg/v1/fill/w_147,h_83,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/327b25_89d31d658d9741dba11f91c6fda31042f000.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.doornroosje.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.doornroosje.nl/app/uploads/2021/10/dEUS-Jimmy-Israel-scaled.jpg",
+  "images": [
+   "https://www.doornroosje.nl/app/uploads/2021/10/dEUS-Jimmy-Israel-scaled.jpg"
+  ],
+  "v": 3
+ },
  "https://www.draaimolen.nu": {
   "checked": "2026-12-04",
   "image": null,
   "images": [],
   "v": 3
  },
+ "https://www.effenaar.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-11/%20%E2%80%93%201920x1080%20Websiteracoon.png?itok=2aO9T53U",
+  "images": [
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-11/%20%E2%80%93%201920x1080%20Websiteracoon.png?itok=2aO9T53U",
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-09/Effenaar%20O%26N%20%E2%80%93%20Website%20Header.jpg?itok=Jj-DARSS",
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-12/Young%20The%20Giant%20-%20Effenaar%20-%2014-10-2026%20%2818%20van%2018%29.png?itok=m-yBb0vl",
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-11/20261108_0303_KOLLEKTIV_TiffanyKonings_631238_LR.jpg?itok=O9YniTY0",
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-11/D%20horizontaal_%20Miranda%20Gashi.jpg?itok=IVA62S8D",
+   "https://d12y285rxlbnxt.cloudfront.net/styles/320w/s3/2026-11/IST%20IST%20%E2%80%93%201920x1080%20Website.jpg?itok=HKmeUVPM"
+  ],
+  "v": 3
+ },
+ "https://www.fourvenues.com/shelter-amsterdam/35BK": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.full-moon.events/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.full-moon.events/festival/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.hedon-zwolle.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.hedon-zwolle.nl/media/uploads/Hedon_RaymondvanOlpen.jpg",
+  "images": [
+   "https://www.hedon-zwolle.nl/media/uploads/Hedon_RaymondvanOlpen.jpg",
+   "https://hedon-zwolle.nl/media/TANKY%20BANNER%205.jpg?ranchor=top&rmode=crop&format=webp",
+   "https://hedon-zwolle.nl/media/TannoWitkamp-1792.jpg?height=500&width=500&ranchor=center&format=webp&scale=both",
+   "https://hedon-zwolle.nl/media/BLUESZ%20AND%20MORE%20PNG%202.png?height=500&width=500&ranchor=center&format=webp&scale=both",
+   "https://hedon-zwolle.nl/media/KST%202026%20bandphoto%203.jpg?height=500&width=500&ranchor=center&format=webp&scale=both",
+   "https://hedon-zwolle.nl/media/DAISIES%20X%20HEDON%20[CLEAN].png?height=500&width=500&ranchor=center&format=webp&scale=both"
+  ],
+  "v": 3
+ },
+ "https://www.hedon-zwolle.nl/voorstelling/33105/indruipen": {
+  "checked": "2026-12-04",
+  "image": "https://hedon-zwolle.nl/media/Banner (1).png",
+  "images": [
+   "https://hedon-zwolle.nl/media/Banner (1).png",
+   "https://hedon-zwolle.nl/media/Banner%20(1).png?ranchor=center&rmode=crop&format=webp",
+   "https://hedon-zwolle.nl/media/DEEP-HEADER-2026.jpg?height=500&width=500&ranchor=left&format=webp&scale=both",
+   "https://hedon-zwolle.nl/media/HEADER-WEBSITE.jpg?height=500&width=500&ranchor=center&format=webp&scale=both",
+   "https://hedon-zwolle.nl/media/DEEP-HEADER-2026-2.jpg?height=500&width=500&ranchor=right&format=webp&scale=both"
+  ],
+  "v": 3
+ },
+ "https://www.housequake.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.hrmny.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://hrmny.nl/assets/Artworks/home/share.jpg",
+  "images": [
+   "https://hrmny.nl/assets/Artworks/home/share.jpg",
+   "https://www.hrmny.nl/assets/Artworks/home/hero-l-1440.jpg",
+   "https://www.hrmny.nl/assets/Artworks/home/pink-1200.jpg",
+   "https://www.hrmny.nl/assets/Artworks/home/purple-1200.jpg",
+   "https://www.hrmny.nl/assets/Artworks/home/red-l-1600.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.inter-city.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.inter-city.nl/media/site/52b66997e2-1779372655/og.webp",
+  "images": [
+   "https://www.inter-city.nl/media/site/52b66997e2-1779372655/og.webp",
+   "https://www.inter-city.nl/media/pages/events/cultuur-kartel/be7fb4fbfe-1794494671/046c1571-def3-4418-80af-0be954f3e565-300x400-crop.webp",
+   "https://www.inter-city.nl/media/pages/events/jungle-by-night/b5f2c893b6-1782136407/1080_1920-vs-300x400-crop.webp",
+   "https://www.inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440-300x400-crop.webp",
+   "https://www.inter-city.nl/media/pages/events/nye-26-27/2eb1fa42e4-1793207900/posdternye-02-300x400-crop.webp",
+   "https://www.inter-city.nl/media/site/1ef997a4ad-1779371857/fritz-kola-300x300.webp"
+  ],
+  "v": 3
+ },
+ "https://www.kabulagogo.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.kabulagogo.nl/images/webclip.png",
+  "images": [
+   "https://www.kabulagogo.nl/images/webclip.png",
+   "https://cdn.sanity.io/files/0jtx8gmz/production/36dcc1588902d67379db2a97698c36b0aa466728.png",
+   "https://cdn.sanity.io/images/0jtx8gmz/production/dbe49eef6bee80da1e44c727b38b910d06f036f4-1080x1440.png?w=640&fit=max&auto=format&q=80",
+   "https://cdn.sanity.io/images/0jtx8gmz/production/71961b8e254826edd67cc9e8ad524c54a062a867-1440x1920.jpg?w=640&fit=max&auto=format&q=80",
+   "https://cdn.sanity.io/images/0jtx8gmz/production/0c77293f3a554ed4b094bf3eb9af533017f081d8-1080x1350.jpg?w=640&fit=max&auto=format&q=80",
+   "https://cdn.sanity.io/images/0jtx8gmz/production/e2555b6d6027655e2f9cb1a8921523b5eeb54d29-2010x2673.jpg?w=640&fit=max&auto=format&q=80"
+  ],
+  "v": 3
+ },
+ "https://www.klokgebouw.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.lentekabinet.com/": {
+  "checked": "2026-12-04",
+  "image": "https://lentekabinet.com/assets/uploads/c98f3ce7-ceb5-43e8-8116-db551f7bcfb2/lk27-social-sharing-landing-page-2_ead56600067c.png",
+  "images": [
+   "https://lentekabinet.com/assets/uploads/c98f3ce7-ceb5-43e8-8116-db551f7bcfb2/lk27-social-sharing-landing-page-2_ead56600067c.png",
+   "https://www.lentekabinet.com/sites/lentekabinet-min/monogram-pink.webp?c=1",
+   "https://www.lentekabinet.com/assets/uploads/b3e2cace-5496-494b-9e2a-c5ba820ed4ee/lk26-nature-0026_93746f0836eb.webp",
+   "https://www.lentekabinet.com/assets/uploads/2efe9c0b-9b94-43f6-9212-eff425ae86d8/lk27-slide-atmosphere-lk26-0064_99d7e1000f28.webp",
+   "https://www.lentekabinet.com/assets/uploads/58512f96-efa5-4b52-baee-9d06e63a673a/lk27-slide-atmosphere-lk26-0069_a95b42fbfac4.webp",
+   "https://www.lentekabinet.com/assets/uploads/67343303-cf9b-4230-a03a-ce83944ad3ae/lk27-slide-atmosphere-lk26-0196_1be75daa318a.webp"
+  ],
+  "v": 3
+ },
+ "https://www.luxorlive.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.luxorlive.nl/wp-content/uploads/2026/11/RONDE_Luxor-Live_website.jpg",
+  "images": [
+   "https://www.luxorlive.nl/wp-content/uploads/2026/11/RONDE_Luxor-Live_website.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/08/Luxor-Live_Bazart_web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/Luxor-Live_Robben-Ford-meets-Licks-en-Brains_web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/Luxor-Live_Tape-Toy_web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/Luxor-Live_Vive-La-Fe╠ete_web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/themes/luxorlive/images/footer_start_bg_2.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.luxorlive.nl/agenda/sundaypeople-xxl-8/": {
+  "checked": "2026-12-04",
+  "image": "https://www.luxorlive.nl/wp-content/uploads/2026/03/HOUSEQUAKE_HOH_2026_FACEBOOK_EVENT_BANNER_Sundaypeople-XXL-Arnhem_verkleind.jpg",
+  "images": [
+   "https://www.luxorlive.nl/wp-content/uploads/2026/03/HOUSEQUAKE_HOH_2026_FACEBOOK_EVENT_BANNER_Sundaypeople-XXL-Arnhem_verkleind.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/03/HOUSEQUAKE_HOH_2026_FACEBOOK_EVENT_BANNER_Sundaypeople-XXL-Arnhem_verkleind-1920x630.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/DEHAZE_Luxor-Live_website-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/09/Luxor-Live_Black-Bottle-Riot_web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/06/RobinVanStraatenFotografie.Top200Live-avond-web-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/11/Back-to-The-Move-XXL_Luxor-Live_website-342x340.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.luxorlive.nl/agenda/transcend-ft-vladimir-dubyshkin-jessie-dols/": {
+  "checked": "2026-12-04",
+  "image": "https://www.luxorlive.nl/wp-content/uploads/2026/10/transcend.jpg",
+  "images": [
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/transcend.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/10/transcend-1920x630.jpg",
+   "https://www.luxorlive.nl/wp-content/uploads/2026/09/TijmenBerens_defusie_030326-LR-31-kopie-342x340.jpg",
+   "https://www.luxorlive.nl/wp-content/themes/luxorlive/images/footer_start_bg_2.jpg",
+   "https://www.luxorlive.nl/wp-content/themes/luxorlive/images/footer_fallback_bg_2.jpg",
+   "https://www.luxorlive.nl/wp-content/themes/luxorlive/images/footer_mobile_bg.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.melkweg.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.melkweg.nl/en/agenda/tony-junior-presents-30-01-2027/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.mezz.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.mezz.nl/assets/uploads/2026/11/The-Orb_Header.jpg",
+  "images": [
+   "https://www.mezz.nl/assets/uploads/2026/11/The-Orb_Header.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/06/New-Cool-Collective_4.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/11/Header-1.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/11/Ronde_header.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/12/Bongloard_Header.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/12/unnamed-file-1.png"
+  ],
+  "v": 3
+ },
+ "https://www.mezz.nl/programma/unregular-invites/": {
+  "checked": "2026-12-04",
+  "image": "https://www.mezz.nl/assets/uploads/2026/11/Header.jpg",
+  "images": [
+   "https://www.mezz.nl/assets/uploads/2026/11/Header.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/11/unnamed-file-4.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/11/unnamed-file-5.jpg",
+   "https://www.mezz.nl/assets/uploads/2026/09/Black-Box-Revelation_header.jpg"
+  ],
+  "v": 3
+ },
  "https://www.mysteryland.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.ndsm.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://cdn.prod.website-files.com/6907160f4f7d87999d61854d/691c9a121e47b8f7de960f64_Share%20NDSM.webp",
+  "images": [
+   "https://cdn.prod.website-files.com/6907160f4f7d87999d61854d/691c9a121e47b8f7de960f64_Share%20NDSM.webp",
+   "https://cdn.prod.website-files.com/6907160f4f7d87999d61854d/6924429673e7f76c97a3f1ad_NL-vlag.png",
+   "https://cdn.prod.website-files.com/6909cf96cf3cd5be51dbc4c9/6afc2bde34f790fdea449dff_Ontwerp%20zonder%20titel%20(39)%20(1).jpg",
+   "https://cdn.prod.website-files.com/6909cf96cf3cd5be51dbc4c9/6abb8b618cc5f787b05b6675_ndsm_ivan_morison_the_argonauts%20(1).jpg",
+   "https://cdn.prod.website-files.com/6909cf96cf3cd5be51dbc4c9/691da17d5efe5deaad80ddc4_68d54b533d1cb70afd7c2f61_003.NDSMWERF%2520-LILY%2520VAN%2520DER%2520STOKKER%25202025%2520(2).webp",
+   "https://cdn.prod.website-files.com/6909cf96cf3cd5be51dbc4c9/6a3110080a3db201746ad694_060.NDSM%20WERF%20-TUIN%20-2026-PH.GJ.vanROOIJ%20(1).webp"
+  ],
+  "v": 3
+ },
+ "https://www.paradiso.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.paradiso.nl/images/transforms/_1200x630_crop_center-center_none/drone-shot2.jpg",
+  "images": [
+   "https://assets.paradiso.nl/images/transforms/_1200x630_crop_center-center_none/drone-shot2.jpg",
+   "https://assets.paradiso.nl/images/transforms/_1024x512_crop_center-center_none/drone-shot2.jpg",
+   "https://assets.paradiso.nl/images/transforms/sub-brand/_10x10_crop_center-center_35_none/ClubParadiso.jpg",
+   "https://assets.paradiso.nl/images/transforms/sub-brand/_10x10_crop_center-center_35_none/vinylclub.png",
+   "https://assets.paradiso.nl/images/transforms/event/_73x91_crop_center-center_35_none/angusjuliastone-1795796221.jpg",
+   "https://assets.paradiso.nl/images/transforms/video-thumbnails/_73x91_crop_center-center_35_none/Homepage-still-Elephant-Indiestad-Nieuwjaarsborrel.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.qfactory-amsterdam.nl/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.soenda.net/": {
+  "checked": "2026-12-04",
+  "image": "https://www.soenda.net/wp-content/smush-webp/2026/12/SOENDA-RECAP-2026-NO-FX.00_00_00_15.Still001-1600x900.jpg.webp",
+  "images": [
+   "https://www.soenda.net/wp-content/smush-webp/2026/12/SOENDA-RECAP-2026-NO-FX.00_00_00_15.Still001-1600x900.jpg.webp",
+   "https://www.soenda.net/wp-content/smush-webp/2026/11/DSC05632-480x320.jpg.webp",
+   "https://www.soenda.net/wp-content/smush-webp/2026/11/ElskeNissen_SoendaLammer_19122025_231309-480x320.jpg.webp",
+   "https://www.soenda.net/wp-content/smush-webp/2026/11/SOENDA_KINGSNIGHT_byNoahSchielen_HR-151-480x320.jpg.webp",
+   "https://www.soenda.net/wp-content/smush-webp/2026/11/MartijnKuyvenhoven-FunkAssault-Drop-Sunday-54-480x320.jpg.webp",
+   "https://www.soenda.net/wp-content/smush-webp/2026/11/DJI_20260530212856_0364_D-2-384x480.jpg.webp"
+  ],
+  "v": 3
+ },
+ "https://www.superstrings2000.com/": {
+  "checked": "2026-12-04",
+  "image": "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/u6cvdx/278934143_5105354852878280_996322999230728730_n.jpg",
+  "images": [
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/u6cvdx/278934143_5105354852878280_996322999230728730_n.jpg",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1ktz3b/dolfijn.png?enable-io=true&enable=upscale&height=70",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/banner-website-high-b562c0.png?enable-io=true&enable=upscale&crop=2.8761%3A1&width=800",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1181456c-ea8d-4b7c-aa35-b50966a6aa24-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=414",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/kbjmh2/ef8c7a6b-bf83-464f-97fa-014cbda66b67_rw_1920.jpg?enable-io=true&enable=upscale&fit=bounds&width=414",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/fq7m6j/dsc05344.jpg?enable-io=true&enable=upscale&fit=bounds&width=414"
+  ],
+  "v": 3
+ },
+ "https://www.superstrings2000.com/back-to-earth": {
+  "checked": "2026-12-04",
+  "image": "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1200x1200-high.png",
+  "images": [
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1200x1200-high.png",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/1ktz3b/dolfijn.png?enable-io=true&enable=upscale&height=70",
+   "https://primary.jwwb.nl/public/r/k/e/temp-sngdxzpllulfmwmltrrh/superstrings_returntoearth_1080x1350_updated-high.jpg?enable-io=true&enable=upscale&crop=0.8%3A1&width=800"
+  ],
+  "v": 3
+ },
+ "https://www.thebeginningofhouse.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.thebeginningofhouse.nl/RG%20fb_1920x1080.jpg",
+  "images": [
+   "https://www.thebeginningofhouse.nl/RG%20fb_1920x1080.jpg",
+   "https://www.thebeginningofhouse.nl/THE%20BEGINNING.jpg",
+   "https://www.thebeginningofhouse.nl/20260411%20We_Are_It%200654_%C2%A9DennisBouman.jpg",
+   "https://www.thebeginningofhouse.nl/DSC01216-Enhanced-NR-Edit.jpg",
+   "https://www.thebeginningofhouse.nl/knallen26.jpg",
+   "https://www.thebeginningofhouse.nl/sol2026.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.thisiseindhoven.com/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.thuishaven.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://thuishaven.nl/wp-content/uploads/2024/10/Middel-2.png",
+  "images": [
+   "https://thuishaven.nl/wp-content/uploads/2024/10/Middel-2.png",
+   "https://thuishaven.nl/wp-content/uploads/2026/12/5-DEC-2026_3_POST.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2026/12/6-DEC-2026_3_POST-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2026/12/13-DEC-2026_2_POST-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2026/10/19-DEC-2026_post-scaled.jpg",
+   "https://thuishaven.nl/wp-content/uploads/2026/12/20-DEC-2026_POST-scaled.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.tivolivredenburg.nl/": {
+  "checked": "2026-12-04",
+  "image": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
+  "images": [
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2025/01/Young-Gun-Silver-Fox-TivoliVredenburg-Ben-Houdijk-760x428.jpg",
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2026/03/TV-2627-Klassiek-campagne-600-x-350-px2.jpg",
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2022/04/52001826474_bff1c092ce_c-760x428.jpg",
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2024/03/Transition-festival-2024-159-760x428.png",
+   "https://www.tivolivredenburg.nl/wp-content/uploads/2023/06/0602FaalFestival_JoyDelima07_byWardMevis-760x428.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.verknipt.org/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.verknipt.org/festival-2027/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.verknipt.org/verknipt/tickets/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.was030.nl/": {
   "checked": "2026-12-04",
   "image": null,
   "images": [],
@@ -346,6 +1289,12 @@
   "v": 3
  },
  "https://www.was030.nl/event/was-x-hiss-hertz-3/": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://www.ziggodome.nl/": {
   "checked": "2026-12-04",
   "image": null,
   "images": [],
