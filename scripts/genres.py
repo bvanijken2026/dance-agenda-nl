@@ -18,7 +18,7 @@ WORDS: dict[str, list[str]] = {
         "vieze asbak", "japau", "sam hofman", "iosio", "kruelty",
     ],
     "trance": [
-        "trance", "a state of trance", "asot", "luminosity", "dreamstate", "transmission",
+        "trance", "tranceheaven", "a state of trance", "asot", "luminosity", "dreamstate", "transmission",
         "armin van buuren", "ferry corsten", "aly & fila", "aly and fila", "john o'callaghan",
         "paul van dyk", "giuseppe ottaviani", "ilan bluestone", "vini vici", "gareth emery",
         "markus schulz", "andrew rayel", "cosmic gate", "tiesto classics", "supertrance", "trancemaster krause",
@@ -52,6 +52,32 @@ def _norm(s: str) -> str:
 
 def _has(text: str, word: str) -> bool:
     return re.search(r"(?<![a-z0-9])" + re.escape(word) + r"(?![a-z0-9])", text) is not None
+
+
+# Woorden die bij gemengde zalen (poppodia, cafés) wijzen op iets anders dan een dancefeest.
+NOT_DANCE = ["jazz", "indie", "band", "live band", "bingo", "burlesque", "latin", "singer-songwriter", "tribute",
+             "comedy", "cabaret", "theater", "theatre", "musical", "metal", "punk", "rock", "pop", "hip hop", "hiphop",
+             "rap", "afrobeats", "amapiano", "reggae", "dancehall", "koor", "choir", "quiz", "brunch", "kinderen",
+             "karaoke", "salsa", "kizomba", "bachata", "schlager", "carnaval", "student", "studenten", "erasmus",
+             "top 2000", "80s", "90s", "00s", "fout", "apres ski", "nederlandstalig", "zanger", "zangeres", "album"]
+# Losse woorden die alleen in de naam genoeg zeggen (in een omschrijving vaak toevallig: "house rules", "disco").
+WEAK = {"house", "disco"}
+
+
+def classify_strict(name: str, text: str) -> tuple[list[str] | None, bool]:
+    """Voor gemengde zalen: genre moet in de naam staan, of als duidelijk trefwoord in de tekst,
+    en de tekst mag niet op een ander soort avond wijzen."""
+    n, t = _norm(name), _norm(text)
+    # Een sterk genrewoord in de naam ("techno", "trance") is genoeg.
+    if any(_has(n, w) for g in GENRES for w in WORDS[g] if w not in WEAK):
+        return classify(name + " " + text)
+    if any(_has(n + " " + t, w) for w in NOT_DANCE + EXCLUDE):
+        return None, False
+    # Een zwak woord ("house", "disco") telt alleen in de naam, en alleen als niets op iets anders wijst.
+    if any(_has(n, w) for g in GENRES for w in WORDS[g]):
+        return classify(name + " " + text)
+    strong = [g for g in GENRES if any(_has(t, w) for w in WORDS[g] if w not in WEAK)]
+    return (strong, False) if strong else (None, False)
 
 
 def classify(text: str) -> tuple[list[str] | None, bool]:

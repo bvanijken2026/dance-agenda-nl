@@ -35,13 +35,16 @@ DELAY = 2.0  # seconden tussen verzoeken naar dezelfde site
 MAX_DETAIL_PAGES = 20  # per bron, als de agenda zelf geen eventdata bevat
 KEEP_DAYS = 28
 AGG = re.compile(r"djguide\.nl|technoairlines\.com|podiuminfo\.nl|festivalinfo\.nl|rts\.fm|trance-family\.com|partyflock\.nl|ra\.co/|residentadvisor")
+ARCHIVE = DATA / "archief.json"  # voorbije feesten: hun pagina blijft bestaan
+ARCHIVE_DAYS = 365
 IMAGES = DATA / "afbeeldingen.json"  # cache: officiële pagina -> og:image
 MAX_IMAGE_FETCHES = 120
+JUNK_TITLES = {"events", "event", "agenda", "programma", "program", "tickets", "home", "club", "nieuws", "news"}
 DETAIL_FIELDS = ("url", "ticketswap", "time_start", "time_end", "address", "tickets", "price", "lineup", "image",
                  "instagram", "website", "description", "timetable", "age", "sold_out")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from genres import classify, province  # noqa: E402
+from genres import classify, classify_strict, province  # noqa: E402
 
 
 # ---------------------------------------------------------------- ophalen
@@ -404,6 +407,11 @@ def scrape_source(src: dict, log: list[str]) -> list[dict]:
             events += found
         if guessed:
             via += f", {guessed} zonder eventgegevens"
+            dates = [e["start"] for e in events if e.get("guessed")]
+            bad = {d for d in set(dates) if dates.count(d) >= 3}
+            if bad:  # veel feesten op dezelfde datum: die datum komt van de pagina zelf, niet van het feest
+                events = [e for e in events if not (e.get("guessed") and e["start"] in bad)]
+                via += f", {len(dates) - sum(1 for e in events if e.get('guessed'))} zonder betrouwbare datum overgeslagen"
     if not events and "tribe-events" in page:  # WordPress The Events Calendar heeft een openbare API
         api = urllib.parse.urljoin(url, "/wp-json/tribe/events/v1/events?per_page=50")
         try:
@@ -475,9 +483,24 @@ def key_of(e: dict) -> str:
     return f"{e['start']}-{slug(e['name'])[:24]}"
 
 
+ABROAD = re.compile(r"\b(croatia|kroati[eë]|belgi[eu]m?|belgi[eë]|germany|duitsland|deutschland|spain|spanje|espa[nñ]a|ibiza|"
+                    r"france|frankrijk|portugal|italy|itali[eë]|united kingdom|uk|london|berlin|antwerpen|antwerp|brussel|brussels|gent|"
+                    r"tisno|mallorca|malta|greece|griekenland)\b", re.I)
+
+
+def abroad(raw: dict) -> bool:
+    """Feest in het buitenland (bijv. Dekmantel Selectors in Kroatië): niet tonen."""
+    return bool(ABROAD.search(f"{raw.get('venue') or ''} {raw.get('address') or ''}"))
+
+
 def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
     """Bepaal genre en regio. Geeft None als het geen house/hard house/trance/techno is."""
-    genres, sure = classify(f"{raw['name']} {raw.get('venue') or ''} {raw.get('text') or ''}")
+    if raw["name"].strip().lower() in JUNK_TITLES or abroad(raw):
+        return None
+    if src and not src.get("dance_only"):
+        genres, sure = classify_strict(raw["name"], raw.get("text") or "")
+    else:
+        genres, sure = classify(f"{raw['name']} {raw.get('venue') or ''} {raw.get('text') or ''}")
     sure = sure and not raw.get("onzeker")
     if not genres:
         if src and src.get("dance_only") and genres is not None:
@@ -515,14 +538,22 @@ def _words(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z0-9]{3,}", unicodedata.normalize("NFKD", s or "").lower())}
 
 
+STOP = {"the", "and", "with", "presents", "pres", "festival", "edition", "editie", "live", "night", "nacht", "x", "feat", "all", "long",
+        "day", "dag", "open", "close", "2026", "2027", "2028", "new", "years", "year", "nye", "eve"}
+
+
 def same_party(a: dict, b: dict) -> bool:
-    """Zelfde datum en zaal, en de namen lijken op elkaar (bijv. handmatig feest en clubagenda)."""
-    if a["start"] != b["start"]:
-        return False
-    if slug(a.get("venue") or "") != slug(b.get("venue") or "") and slug(a.get("venue") or "") != slug(b.get("source") or ""):
-        return False
-    wa, wb = _words(a["name"]), _words(b["name"])
-    return bool(wa & wb) or len(wa) == 0 or len(wb) == 0
+    """Zelfde feest onder een andere naam (bijv. handmatig ingevoerd en uit de clubagenda)."""
+    da, db = dt.date.fromisoformat(a["start"]), dt.date.fromisoformat(b["start"])
+    wa, wb = _words(a["name"]) - STOP, _words(b["name"]) - STOP
+    shared = wa & wb
+    same_venue = slug(a.get("venue") or "") in (slug(b.get("venue") or ""), slug(b.get("source") or ""))
+    if da == db and same_venue:
+        return bool(shared) or not wa or not wb
+    if da == db:
+        return bool(shared) and len(shared) >= max(1, min(len(wa), len(wb)) // 2)
+    near = abs((da - db).days) <= 1 and (a.get("festival") or b.get("festival") or a.get("end") or b.get("end"))
+    return bool(near) and len(shared) / max(1, len(wa | wb)) >= 0.4
 
 
 def og_image(page: str, page_url: str) -> str | None:
@@ -565,6 +596,19 @@ def enrich_images(events: list[dict], log: list[str]) -> None:
     IMAGES.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     log.append(f"- Afbeeldingen: {found} nieuw gevonden ({fetched} pagina's bekeken), "
                f"{sum(1 for e in events if e.get('image'))} van {len(events)} feesten hebben er een")
+
+
+def archive_past(today: str) -> None:
+    """Bewaar feesten uit de vorige run die nu voorbij zijn, zodat hun pagina blijft bestaan."""
+    if not OUT.exists():
+        return
+    arch = json.loads(ARCHIVE.read_text()) if ARCHIVE.exists() else {}
+    keep = (dt.date.fromisoformat(today) - dt.timedelta(days=ARCHIVE_DAYS)).isoformat()
+    for e in json.loads(OUT.read_text()).get("events", []):
+        if (e.get("end") or e["start"]) < today and e.get("id"):
+            arch[e["id"]] = {k: v for k, v in clean_links(dict(e)).items() if k not in ("last_seen", "genre_zeker")}
+    arch = {k: v for k, v in arch.items() if (v.get("end") or v["start"]) >= keep}
+    ARCHIVE.write_text(json.dumps(dict(sorted(arch.items())), ensure_ascii=False, indent=1) + "\n")
 
 
 def main() -> int:
@@ -624,6 +668,7 @@ def main() -> int:
     enrich_images(events, log)
     for e in events:
         e["id"] = key_of(e)
+    archive_past(today)
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps({"bijgewerkt": now, "events": events}, ensure_ascii=False, indent=1) + "\n")
 

@@ -5,7 +5,7 @@ Overzicht van house, hard house, trance en techno feesten en festivals in Nederl
 ## Hoe het werkt
 
 - `scripts/build_site.py` bouwt de website in `_site/`: een startpagina plus een eigen pagina per feest, stad, provincie, genre, locatie en artiest (goed voor Google), met agenda-export (.ics) per feest. De stijl en filters staan in `site/assets/`, de feesten in `site/events.json`.
-- Elke maandagochtend draait **Agenda bijwerken** (GitHub Actions). Het script `scripts/update.py`:
+- Elke ochtend (rond 06:00) draait **Agenda bijwerken** (GitHub Actions). Het script `scripts/update.py`:
   1. leest de agenda's van de clubs en organisatoren in `data/sources.json` (via de gestructureerde eventgegevens die die sites zelf publiceren, en alleen waar `robots.txt` het toestaat);
   2. haalt optioneel dance-evenementen op via de officiële Ticketmaster Discovery API;
   3. bepaalt het genre met de trefwoorden en artiesten in `scripts/genres.py` en laat hardstyle, hardcore enzovoort weg;

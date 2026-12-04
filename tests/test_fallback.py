@@ -58,3 +58,14 @@ class Links(unittest.TestCase):
         page = '<meta property="og:image" content="/img/flyer.jpg">'
         self.assertEqual(u.og_image(page, "https://club.nl/event/x"), "https://club.nl/img/flyer.jpg")
         self.assertIsNone(u.og_image('<meta property="og:image" content="https://club.nl/logo.png">', "https://club.nl/"))
+
+
+class Filters(unittest.TestCase):
+    def test_abroad(self):
+        self.assertTrue(u.abroad({"venue": "The Garden, Tisno, Croatia"}))
+        self.assertFalse(u.abroad({"venue": "Lofi Amsterdam", "address": "Basisweg 63, Amsterdam"}))
+
+    def test_indie_disco_is_not_dance(self):
+        from genres import classify_strict
+        self.assertIsNone(classify_strict("Perfect Indie Disco XL", "")[0])
+        self.assertEqual(classify_strict("Techno Tuesday", "")[0], ["techno"])

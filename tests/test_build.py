@@ -22,8 +22,25 @@ class T(unittest.TestCase):
             if ev:
                 page = list((out / "feest").glob("*/index.html"))
                 self.assertTrue(page)
-                self.assertIn('"@type": "MusicEvent"', page[0].read_text())
+                html = page[0].read_text()
+                self.assertTrue('"@type": "MusicEvent"' in html or '"@type": "Festival"' in html)
                 self.assertTrue(list((out / "feest").glob("*/event.ics")))
+                self.assertTrue(list((out / "en" / "event").glob("*/index.html")))
+            # Engelse versie, taalwissel en sitemap met beide talen
+            self.assertTrue((out / "en" / "index.html").exists())
+            home = (out / "index.html").read_text()
+            self.assertIn('hreflang="en"', home)
+            self.assertIn('hreflang="x-default"', home)
+            sm = (out / "sitemap.xml").read_text()
+            self.assertIn("/en/", sm)
+            self.assertIn("<lastmod>", sm)
+            self.assertTrue((out / "robots.txt").exists())
+            # Nooit links naar andere agenda's
+            bad = ("djguide.nl", "technoairlines", "podiuminfo", "festivalinfo", "partyflock", "rts.fm", "trance-family")
+            for f in out.rglob("*.html"):
+                txt = f.read_text()
+                for b in bad:
+                    self.assertNotIn(b, txt, f"{b} in {f}")
 
 
 if __name__ == "__main__":

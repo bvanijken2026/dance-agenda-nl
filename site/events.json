@@ -1,9 +1,53 @@
 {
- "bijgewerkt": "2026-12-04T14:26Z",
+ "bijgewerkt": "2026-12-04T14:55Z",
  "events": [
   {
    "start": "2026-12-04",
+   "end": "2026-12-05",
+   "name": "Amsterdub Weekend",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/5cs87we3",
+   "website": "https://lofi.amsterdam/",
+   "description": "Amsterdub Weekend",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-04-amsterdubweekend"
+  },
+  {
+   "start": "2026-12-04",
    "end": null,
+   "name": "Awakenings EXO",
+   "venue": "Awakenings",
+   "city": null,
+   "region": "Onbekend",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.awakenings.com/en/events/2026/12/awakenings-exo-colombia/375067/",
+   "source": "Awakenings",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "17:00",
+   "time_end": "05:00",
+   "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "website": "https://www.awakenings.com/en/events/2026/12/awakenings-exo-colombia/375067/",
+   "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
+   "id": "2026-12-04-awakeningsexo"
+  },
+  {
+   "start": "2026-12-04",
    "name": "BASIS: Luca Agnelli, Jo3y3t, BP-EM, Ultimo",
    "venue": "Basis",
    "city": "Utrecht",
@@ -11,17 +55,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/578197/basis-luca-agnelli-jo3y3t-bp-em-ultimo",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-basislucaagnellijo3y3tbp",
-   "source_url": "https://www.djguide.nl/party.p/578197/basis-luca-agnelli-jo3y3t-bp-em-ultimo"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-basislucaagnellijo3y3tbp"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Disco Biscuit",
    "venue": "Toekomstmuziek",
    "city": "Amsterdam",
@@ -29,17 +71,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582298/disco-biscuit",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-discobiscuit",
-   "source_url": "https://www.djguide.nl/party.p/582298/disco-biscuit"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-discobiscuit"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "HouseRules",
    "venue": "Escape",
    "city": "Amsterdam",
@@ -47,17 +87,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/579119/houserules",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-houserules",
-   "source_url": "https://www.djguide.nl/party.p/579119/houserules"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-houserules"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "In The Kitchen by D-Rachid",
    "venue": "Basement",
    "city": "Amsterdam",
@@ -65,17 +103,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582312/in-the-kitchen-by-d-rachid",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-inthekitchenbydrachid",
-   "source_url": "https://www.djguide.nl/party.p/582312/in-the-kitchen-by-d-rachid"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-inthekitchenbydrachid"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Joris Voorn, Nicky Elisabeth",
    "venue": "TivoliVredenburg",
    "city": "Utrecht",
@@ -84,17 +120,23 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/573525/joris-voorn-nicky-elisabeth",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-jorisvoornnickyelisabeth",
-   "source_url": "https://www.djguide.nl/party.p/573525/joris-voorn-nicky-elisabeth"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://www.tivolivredenburg.nl/agenda/73056473/joris-voorn-nicky-elisabeth-04-12-2026",
+   "time_start": "23:55",
+   "time_end": "05:00",
+   "tickets": "https://ticket.tivolivredenburg.nl/nl/buyingflow/tickets/60610/123334",
+   "price": "€35,25",
+   "image": "https://media.tivolivredenburg.nl/YmxYexzGq9",
+   "website": "https://www.tivolivredenburg.nl/agenda/73056473/joris-voorn-nicky-elisabeth-04-12-2026",
+   "description": "Joris Voorn behoort al jaren tot de absolute top van de internationale house- en technoscene. Met zijn gevoel voor melodie en zijn brede muzikale smaak verovert hij al jarenlang de harten van muziekliefhebbers. De Nederlandse producer en dj staat bekend om zijn zorgvuldig opgebouwde sets, met sterke en diepgaande elektronische muziek. In Ronda laat hij horen waarom hij al twee decennia wereldwijd geliefd is. Dit wordt geen standaard dansnacht, maar een muzikale reis van begin tot eind.Joris Voorn komt niet alleen. Nicky Elisabeth past perfect bij de melodische reis die hij die avond gaat afleggen. De Nederlandse dj en producer maakt eigenzinnige melodische techno, zoals ze zelf zegt: \"with a",
+   "id": "2026-12-04-jorisvoornnickyelisabeth"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Kult Funktion x BRET",
    "venue": "BRET",
    "city": "Amsterdam",
@@ -102,17 +144,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.technoairlines.com/event/kult-funktion-x-bret-bret-2026-12-04",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-kultfunktionxbret",
-   "source_url": "https://www.technoairlines.com/event/kult-funktion-x-bret-bret-2026-12-04"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-kultfunktionxbret"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "PIV presents: Octave One",
    "venue": "Bajes Amsterdam",
    "city": "Amsterdam",
@@ -121,17 +161,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.technoairlines.com/event/piv-presents-octave-one-bajes-amsterdam-2026-12-04",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-pivpresentsoctaveone",
-   "source_url": "https://www.technoairlines.com/event/piv-presents-octave-one-bajes-amsterdam-2026-12-04"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-pivpresentsoctaveone"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Sam Alfred (all night)",
    "venue": "Shelter",
    "city": "Amsterdam",
@@ -139,17 +177,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.technoairlines.com/event/sam-alfred-all-night-shelter-2026-12-04",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-samalfredallnight",
-   "source_url": "https://www.technoairlines.com/event/sam-alfred-all-night-shelter-2026-12-04"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-samalfredallnight"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Soulkitchen invites: NAYA",
    "venue": "Soulkitchen",
    "city": "Amsterdam",
@@ -157,17 +193,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581178/soulkitchen-invites-naya",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-soulkitcheninvitesnaya",
-   "source_url": "https://www.djguide.nl/party.p/581178/soulkitchen-invites-naya"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-soulkitcheninvitesnaya"
   },
   {
    "start": "2026-12-04",
-   "end": null,
    "name": "Toy Tonics",
    "venue": "SISSI'S Amsterdam",
    "city": "Amsterdam",
@@ -175,17 +209,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.technoairlines.com/event/toy-tonics-sissis-amsterdam-2026-12-04",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-04-toytonics",
-   "source_url": "https://www.technoairlines.com/event/toy-tonics-sissis-amsterdam-2026-12-04"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-04-toytonics"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "15 Years of Vantara Vichitra Records",
    "venue": "Toekomstmuziek",
    "city": "Amsterdam",
@@ -193,17 +225,15 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/579205/15-years-of-vantara-vichitra-records-amsterdam",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-15yearsofvantaravichitra",
-   "source_url": "https://www.djguide.nl/party.p/579205/15-years-of-vantara-vichitra-records-amsterdam"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-15yearsofvantaravichitra"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "De Interventie: JAPAU All Night Long",
    "venue": "Now&Wow",
    "city": "Rotterdam",
@@ -211,17 +241,15 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/504143/De-Interventie-JAPAU-All-Night-Long/Now-Wow/",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-deinterventiejapauallnig",
-   "source_url": "https://www.podiuminfo.nl/concert/504143/De-Interventie-JAPAU-All-Night-Long/Now-Wow/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-deinterventiejapauallnig"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Indruipen x Zwolle",
    "venue": "Hedon",
    "city": "Zwolle",
@@ -229,17 +257,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/574518/indruipen-x-zwolle",
    "region": "Overijssel",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-indruipenxzwolle",
-   "source_url": "https://www.djguide.nl/party.p/574518/indruipen-x-zwolle"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-indruipenxzwolle"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Ponyclub w/ Janis Zielinski & Jessie Dols",
    "venue": "Wibar",
    "city": "Leiden",
@@ -247,17 +273,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/579770/ponyclub-w-janis-zielinski-jessie-dols",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-ponyclubwjaniszielinskij",
-   "source_url": "https://www.djguide.nl/party.p/579770/ponyclub-w-janis-zielinski-jessie-dols"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-ponyclubwjaniszielinskij"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Stuck in a Loop with POLAR & Subgate",
    "venue": "Club John Doe",
    "city": "Amsterdam",
@@ -265,17 +289,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/570853/saturday",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-stuckinaloopwithpolarsub",
-   "source_url": "https://www.djguide.nl/party.p/570853/saturday"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-stuckinaloopwithpolarsub"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Thuishaven with Bart Skils 5HRS",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -283,7 +305,6 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "13:00",
    "lineup": [
@@ -297,16 +318,14 @@
     "neska",
     "Zeynep"
    ],
-   "tickets": null,
+   "source_url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-thuishavenwithbartskils5",
-   "source_url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-thuishavenwithbartskils5"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Transcend ft. Vladimir Dubyshkin + Jessie Dols",
    "venue": "Luxor Live",
    "city": "Arnhem",
@@ -314,17 +333,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols",
    "region": "Gelderland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-transcendftvladimirdubys",
-   "source_url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-05-transcendftvladimirdubys"
   },
   {
    "start": "2026-12-05",
-   "end": null,
    "name": "Vieze Asbak b2b Kruelty All Day Long",
    "venue": "AFAS Live",
    "city": "Amsterdam",
@@ -332,23 +349,26 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "17:00",
    "lineup": [
     "Vieze Asbak",
     "Kruelty"
    ],
-   "tickets": null,
+   "source_url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-05-viezeasbakb2bkrueltyalld",
-   "source_url": "https://www.podiuminfo.nl/concert/486196/Vieze-Asbak-B2B-Kruelty-All-Day-Long/AFAS-Live/"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://www.afaslive.nl/agenda/vieze-asbak-b2b-kruelty-all-day-long",
+   "image": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/Vieze-Asbak.jpg",
+   "website": "https://www.afaslive.nl/agenda/vieze-asbak-b2b-kruelty-all-day-long",
+   "description": "Free Your Mind & Teletech present: Vieze Asbak b2b Kruelty – All Day Long  On December 5th, the b2b everyone is talking about takes over AFAS Live for a very special All Day Long.  Expect nothing soft. Vieze Asbak b2b Kruelty will take you on a relentless journey from start to finish.",
+   "sold_out": true,
+   "time_end": "23:59",
+   "id": "2026-12-05-viezeasbakb2bkrueltyalld"
   },
   {
    "start": "2026-12-11",
-   "end": null,
    "name": "BASIS: BØĘRY, D|K|OXY, Jaz Jagers, SEMPLIFIER",
    "venue": "Basis",
    "city": "Utrecht",
@@ -356,17 +376,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/576647/basis-bry-d-k-oxy-jaz-jagers-semplifier",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-11-basisberydkoxyjazjagerss",
-   "source_url": "https://www.djguide.nl/party.p/576647/basis-bry-d-k-oxy-jaz-jagers-semplifier"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-11-basisberydkoxyjazjagerss"
   },
   {
    "start": "2026-12-11",
-   "end": null,
    "name": "Hotline presents Kyle Starkey (all night long)",
    "venue": "Complex",
    "city": "Maastricht",
@@ -374,17 +392,22 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long",
    "region": "Limburg",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-11-hotlinepresentskylestark",
-   "source_url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://complexmaastricht.nl/agenda/hotline-11-09-26",
+   "time_start": "23:00",
+   "time_end": "05:00",
+   "address": "Griend 6-7, Maastricht",
+   "image": "https://complexmaastricht.nl/storage/2967/112_JeroenMol_Complex_Hotline_Malugi_Web_ZW_20251221.jpg",
+   "website": "https://complexmaastricht.nl/agenda/hotline-11-09-26",
+   "description": "Maastricht’s hottest party is back! From Trance and Hard House to Groove and everything in between, Kyle Starkey takes you on an all-night journey from open to close. Expect relentless energy on the dancefloor!𝗟𝗜𝗡𝗘 𝗨𝗣 - Kyle Starkey (All Night Long)𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29\r\nGroup Deal (5/10/15/20 Tickets) - €26 each\r\nTicket link: https://tinyurl.com/HOTLINE-11-12-26\r\nTicket sale starts Saturday, 13 June, at 12:00 sharp. Set your alarm as we expect the majority of tickets to be gone in no time.𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're switching to a new payment system in the club. From now on, all bar payments will be made using token",
+   "id": "2026-12-11-hotlinepresentskylestark"
   },
   {
    "start": "2026-12-11",
-   "end": null,
    "name": "HRMNY presents: Rose Ringed (all night)",
    "venue": "TivoliVredenburg",
    "city": "Utrecht",
@@ -393,17 +416,15 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/580306/hrmny-presents-rose-ringed-all-night",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-11-hrmnypresentsroseringeda",
-   "source_url": "https://www.djguide.nl/party.p/580306/hrmny-presents-rose-ringed-all-night"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-11-hrmnypresentsroseringeda"
   },
   {
    "start": "2026-12-11",
-   "end": null,
    "name": "Toffler presents: Trancemaster Krause (3hr set)",
    "venue": "Toffler",
    "city": "Rotterdam",
@@ -411,17 +432,38 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582319/toffler-presents-trancemaster-krause-3hr-set-trias-kinetica-lizzy",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-11-tofflerpresentstrancemas",
-   "source_url": "https://www.djguide.nl/party.p/582319/toffler-presents-trancemaster-krause-3hr-set-trias-kinetica-lizzy"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-11-tofflerpresentstrancemas"
   },
   {
    "start": "2026-12-12",
    "end": null,
+   "name": "Herrensauna",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/u2u7fj66",
+   "website": "https://lofi.amsterdam/",
+   "description": "Herrensauna",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-12-herrensauna"
+  },
+  {
+   "start": "2026-12-12",
    "name": "Motion: AUTOFLOWER b2b Freddi, Olivia Lensen, Lumine",
    "venue": "Het Sieraad",
    "city": "Amsterdam",
@@ -430,7 +472,6 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "23:00",
    "time_end": "05:00",
@@ -444,15 +485,37 @@
    "age": "18+",
    "description": "Hard house, trance en alles daartussen.",
    "featured": true,
+   "source_url": "https://www.djguide.nl/party.p/580504/autoflower-freddi-olivia-lensen-and-lumine",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-12-motionautoflowerb2bfredd",
-   "source_url": "https://www.djguide.nl/party.p/580504/autoflower-freddi-olivia-lensen-and-lumine"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-12-motionautoflowerb2bfredd"
   },
   {
    "start": "2026-12-12",
    "end": null,
+   "name": "Sven Väth [3hr set], Luna Ludmila [live], Kyra Khaldi",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/ygx3ed3c",
+   "website": "https://lofi.amsterdam/",
+   "description": "Sven Väth [3hr set], Luna Ludmila [live], Kyra Khaldi",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-12-svenvath3hrsetlunaludmil"
+  },
+  {
+   "start": "2026-12-12",
    "name": "Winter of Love Festival",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -460,7 +523,6 @@
     "house"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "time_start": "13:00",
    "time_end": "23:00",
@@ -475,15 +537,60 @@
     "Erick Eerdhuizen",
     "Roog"
    ],
+   "source_url": "https://www.technoairlines.com/festival/winter-of-love-festival-amsterdam-netherlands-2026",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-12-winteroflovefestival",
-   "source_url": "https://www.technoairlines.com/festival/winter-of-love-festival-amsterdam-netherlands-2026"
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://www.thebeginningofhouse.nl/winteroflove/poster.jpg",
+   "id": "2026-12-12-winteroflovefestival"
+  },
+  {
+   "start": "2026-12-13",
+   "end": null,
+   "name": "Sunday by Malugi",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "website": "https://lofi.amsterdam/",
+   "description": "Sunday by Malugi",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-13-sundaybymalugi"
   },
   {
    "start": "2026-12-18",
    "end": null,
+   "name": "Antal & HUNEE [all night long]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/cre775nu",
+   "website": "https://lofi.amsterdam/",
+   "description": "Antal & HUNEE [all night long]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-18-antalhuneeallnightlong"
+  },
+  {
+   "start": "2026-12-18",
    "name": "Art of House",
    "venue": "Club Up",
    "city": "Amsterdam",
@@ -491,17 +598,56 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582347/art-of-house",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-18-artofhouse",
-   "source_url": "https://www.djguide.nl/party.p/582347/art-of-house"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-18-artofhouse"
+  },
+  {
+   "start": "2026-12-18",
+   "end": null,
+   "name": "Complex presents Mall Grab (3 Hour Set)",
+   "venue": "Complex Maastricht",
+   "city": "Maastricht",
+   "region": "Limburg",
+   "genres": [
+    "house"
+   ],
+   "genre_zeker": true,
+   "festival": false,
+   "url": "https://complexmaastricht.nl/agenda/complex-18-12-26",
+   "source": "Complex Maastricht",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "05:00",
+   "address": "Griend 6-7, Maastricht",
+   "image": "https://complexmaastricht.nl/storage/3057/082_JeroenMol_Complex_MallGrab_Web_ZW_20240406.jpg",
+   "website": "https://complexmaastricht.nl/agenda/complex-18-12-26",
+   "description": "𝗠𝗔𝗟𝗟 𝗚𝗥𝗔𝗕 𝗥𝗘𝗧𝗨𝗥𝗡𝗦 𝗧𝗢 𝗖𝗢𝗠𝗣𝗟𝗘𝗫! It’s been almost 2 years, but Mall Grab is finally making his long-awaited and highly requested return to Complex for his fifh time! His previous editions all sold out well in advance, and we expect nothing less this time around. Don't miss out one of the absolute highlights of the club season! 🖤𝗟𝗜𝗡𝗘 𝗨𝗣- Mall Grab (3 hour set)- Lola Edo𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29Group Deal (5/10/15/20 Tickets) - €24 eachTicket link: https://tinyurl.com/Complex-18-12-26Ticket sale starts Saturday 10 October at 12:00 sharp. Set your alarm, we expect this show to be sold out in no time!𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're",
+   "id": "2026-12-18-complexpresentsmallgrab3"
   },
   {
    "start": "2026-12-19",
    "end": null,
+   "name": "19 YEAR ANNIVERSARY (BY DAY)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/19-year-anniversary-by-day/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/19-year-anniversary-by-day/",
+   "id": "2026-12-19-19yearanniversarybyday"
+  },
+  {
+   "start": "2026-12-19",
    "name": "BASIS: BURNR, Nova Blue, Unregular, ZUKE",
    "venue": "Basis",
    "city": "Utrecht",
@@ -509,17 +655,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/578992/basis-burnr-nova-blue-unregular-zuke",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-19-basisburnrnovablueunregu",
-   "source_url": "https://www.djguide.nl/party.p/578992/basis-burnr-nova-blue-unregular-zuke"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-19-basisburnrnovablueunregu"
   },
   {
    "start": "2026-12-19",
-   "end": null,
    "name": "Colorado goes On Trail",
    "venue": "Inter-City",
    "city": "Den Haag",
@@ -527,17 +671,56 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-19-coloradogoesontrail",
-   "source_url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-19-coloradogoesontrail"
   },
   {
    "start": "2026-12-19",
    "end": null,
+   "name": "Fun House X-mas edition 2026",
+   "venue": "Westweelde",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
+   "source": "Westweelde",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "22:00",
+   "time_end": "07:00",
+   "website": "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19",
+   "id": "2026-12-19-funhousexmasedition2026"
+  },
+  {
+   "start": "2026-12-19",
+   "end": null,
+   "name": "Hidden Garden presents: Joris Voorn & Bart Skils",
+   "venue": "Klokgebouw",
+   "city": "Eindhoven",
+   "region": "Noord-Brabant",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.klokgebouw.nl/agenda/hidden-garden-presents-joris-voorn-and-bart-skils",
+   "source": "Klokgebouw",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://www.klokgebouw.nl/files/71725",
+   "website": "https://www.klokgebouw.nl/agenda/hidden-garden-presents-joris-voorn-and-bart-skils",
+   "description": "Joris Voorn &amp; Bart Skils in het Klokgebouw!",
+   "sold_out": true,
+   "id": "2026-12-19-hiddengardenpresentsjori"
+  },
+  {
+   "start": "2026-12-19",
    "name": "Luminosity presents This Is Trance!",
    "venue": "Q-Factory",
    "city": "Amsterdam",
@@ -545,7 +728,6 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "14:00",
    "time_end": "23:30",
@@ -564,15 +746,38 @@
    "price": "€43,50",
    "website": "https://luminosity-events.nl",
    "featured": true,
+   "source_url": "https://www.djguide.nl/party.p/551089/luminosity-pres.-this-is-trance-2026",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-19-luminositypresentsthisis",
-   "source_url": "https://www.djguide.nl/party.p/551089/luminosity-pres.-this-is-trance-2026"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-19-luminositypresentsthisis"
   },
   {
    "start": "2026-12-19",
    "end": null,
+   "name": "Maas Indoor Festival Afterparty",
+   "venue": "Annabel",
+   "city": "Rotterdam",
+   "region": "Zuid-Holland",
+   "genres": [
+    "house",
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://annabel.nu/maas-indoor-festival-afterparty/",
+   "source": "Annabel",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "05:00",
+   "image": "https://annabel.nu/wp-content/uploads/2026/11/Maasindoor-mailbanner-lineup-afterparty.jpg",
+   "website": "https://annabel.nu/maas-indoor-festival-afterparty/",
+   "description": "MAAS Indoor Festival Official Afterparty in Annabel Rotterdam – zaterdag 19 december 2026Op zaterdag 19 december neemt MAAS Club Annabel over voor de officiële afterparty van MAAS Indoor Festival. Met Diffrent, Kellar, Jan Koster en Mellon achter de decks gaan we door tot 05:00 uur.Tickets zijn verkrijgbaar vanaf €12,50. De vorige edities waren uitverkocht, dus scoor op tijd je tickets!",
+   "sold_out": true,
+   "id": "2026-12-19-maasindoorfestivalafterp"
+  },
+  {
+   "start": "2026-12-19",
    "name": "Soenda presents: DIØN All Day Long",
    "venue": "KABUL à GoGo",
    "city": "Utrecht",
@@ -580,17 +785,60 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/502214/Soenda-Presents-DION-All-Day-Long/KABUL-a-GoGo/",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-19-soendapresentsdinalldayl",
-   "source_url": "https://www.podiuminfo.nl/concert/502214/Soenda-Presents-DION-All-Day-Long/KABUL-a-GoGo/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-19-soendapresentsdinalldayl"
+  },
+  {
+   "start": "2026-12-19",
+   "end": null,
+   "name": "WAS. x Hiss & Hertz",
+   "venue": "WAS.",
+   "city": "Utrecht",
+   "region": "Utrecht",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.was030.nl/event/was-x-hiss-hertz-3/",
+   "source": "WAS.",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "07:00",
+   "website": "https://www.was030.nl/event/was-x-hiss-hertz-3/",
+   "description": "WAS. x Hiss & Hertz",
+   "sold_out": true,
+   "id": "2026-12-19-wasxhisshertz"
+  },
+  {
+   "start": "2026-12-19",
+   "end": null,
+   "name": "Winterbloesem",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/tt9czr8m",
+   "website": "https://lofi.amsterdam/",
+   "description": "Winterbloesem",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-19-winterbloesem"
   },
   {
    "start": "2026-12-20",
-   "end": null,
    "name": "Thuishaven w/ Mall Grab, Milion, Lucky Done Gone",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -599,17 +847,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/496914/Thuishaven-w-Mall-Grab-Milion-Lucky-Done-Gone/Thuishaven-festivalterrein-/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-20-thuishavenwmallgrabmilio",
-   "source_url": "https://www.podiuminfo.nl/concert/496914/Thuishaven-w-Mall-Grab-Milion-Lucky-Done-Gone/Thuishaven-festivalterrein-/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-20-thuishavenwmallgrabmilio"
   },
   {
    "start": "2026-12-26",
-   "end": null,
    "name": "Christmas Trance Party",
    "venue": "Club Organza",
    "city": "Breukelen",
@@ -617,17 +863,23 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/579260/christmas-trance-party",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-26-christmastranceparty",
-   "source_url": "https://www.djguide.nl/party.p/579260/christmas-trance-party"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://www.cluborganza.nl/event/christmas-trance-classics-party/",
+   "time_start": "15:00",
+   "time_end": "23:00",
+   "address": "Laan van Duuring 1, Breukelen",
+   "tickets": "https://cluborganza.nl",
+   "image": "https://www.cluborganza.nl/wp-content/uploads/2026/10/krst-final.png",
+   "website": "https://www.cluborganza.nl/event/christmas-trance-classics-party/",
+   "description": "CLUB ORGANZA CHRISTMAS PARTY – 2e KERSTDAG!        \n        Hai allemaal!        \n Langzaam maar zeker komt het einde van het jaar weer in zicht… en dat betekent natuurlijk maar één ding!     Tijd voor onze jaarlijkse, oergezellige Christmas Party        \n En zoals jullie van ons gewend zijn, vieren we dit feestje natuurlijk weer op 2e kerstdag, 26 december!     \n Trek je dansschoenen maar vast uit de kast, want we gaan er weer een heerlijke middag en avond van maken vol muzikale herinneringen, gezelligheid, warmte en natuurlijk héél veel Trance Classics!        \n Ben je er al vaker bij geweest? Dan weet je precies wat je kunt verwachten! Maar voor iedereen die het nog niet heeft meegemaakt,",
+   "id": "2026-12-26-christmastranceparty"
   },
   {
    "start": "2026-12-26",
-   "end": null,
    "name": "Superstrings: Back To Earth",
    "venue": "De Vasim",
    "city": "Nijmegen",
@@ -635,17 +887,38 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/576796/superstrings-back-to-earth",
    "region": "Gelderland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-26-superstringsbacktoearth",
-   "source_url": "https://www.djguide.nl/party.p/576796/superstrings-back-to-earth"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-26-superstringsbacktoearth"
   },
   {
    "start": "2026-12-27",
    "end": null,
+   "name": "FSTM with Moodymann",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/gkys9jf2",
+   "website": "https://lofi.amsterdam/",
+   "description": "FSTM with Moodymann",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-27-fstmwithmoodymann"
+  },
+  {
+   "start": "2026-12-27",
    "name": "Housequake's History of House Tour",
    "venue": "Luxor Live",
    "city": "Arnhem",
@@ -653,17 +926,15 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/561977/housequakes-history-of-house-tour-2026",
    "region": "Gelderland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-27-housequakeshistoryofhous",
-   "source_url": "https://www.djguide.nl/party.p/561977/housequakes-history-of-house-tour-2026"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-27-housequakeshistoryofhous"
   },
   {
    "start": "2026-12-29",
-   "end": null,
    "name": "Superstrings & Friends",
    "venue": "TivoliVredenburg",
    "city": "Utrecht",
@@ -671,7 +942,6 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "19:00",
    "time_end": "00:30",
@@ -685,15 +955,15 @@
    "price": "€27,00 + fees",
    "age": "18+",
    "website": "https://www.tivolivredenburg.nl",
+   "source_url": "https://www.djguide.nl/party.p/578643/superstrings-friends",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-29-superstringsfriends",
-   "source_url": "https://www.djguide.nl/party.p/578643/superstrings-friends"
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://www.tivolivredenburg.nl/wp-content/uploads/2025/07/tivoli-vredenburg-by-michiel-ton-lr.jpg",
+   "id": "2026-12-29-superstringsfriends"
   },
   {
    "start": "2026-12-31",
-   "end": null,
    "name": "Free Your Mind x Teletech NYE",
    "venue": "AFAS Live",
    "city": "Amsterdam",
@@ -701,7 +971,6 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
    "time_start": "20:00",
    "time_end": "07:00",
@@ -722,15 +991,17 @@
    "website": "https://freeyourmindfestival.nl",
    "featured": true,
    "sold_out": true,
+   "source_url": "https://www.djguide.nl/party.p/575900/free-your-mind-x-teletech-new-years-eve",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-31-freeyourmindxteletechnye",
-   "source_url": "https://www.djguide.nl/party.p/575900/free-your-mind-x-teletech-new-years-eve"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://www.afaslive.nl/agenda/teletech-new-years",
+   "image": "https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/teletecht-fym-new-years-even-and-day.jpg",
+   "description": "Teletech New Years Day & New Years Eve op 31 december 2026 en 1 januari 2027 in AFAS Live.",
+   "id": "2026-12-31-freeyourmindxteletechnye"
   },
   {
    "start": "2026-12-31",
-   "end": null,
    "name": "NYE: Funky Fabrique x Supertrance",
    "venue": "Nobel",
    "city": "Leiden",
@@ -739,17 +1010,103 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581999/nye-funky-fabrique-x-supertrance",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2026-12-31-nyefunkyfabriquexsupertr",
-   "source_url": "https://www.djguide.nl/party.p/581999/nye-funky-fabrique-x-supertrance"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2026-12-31-nyefunkyfabriquexsupertr"
+  },
+  {
+   "start": "2026-12-31",
+   "end": null,
+   "name": "Palet × Lofi • New Year’s Eve",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/8qdcmxz9",
+   "website": "https://lofi.amsterdam/",
+   "description": "Palet × Lofi • New Year’s Eve",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2026-12-31-paletlofinewyearseve"
+  },
+  {
+   "start": "2026-12-31",
+   "end": null,
+   "name": "Paradigm NYE",
+   "venue": "Paradigm",
+   "city": "Groningen",
+   "region": "Groningen",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://paradigm050.com/events/paradigm-nye-5/",
+   "source": "Paradigm",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://paradigm050.com/wp-content/uploads/2026/10/ParadigmNYE27_FB-Banner-scaled.jpg",
+   "website": "https://paradigm050.com/events/paradigm-nye-5/",
+   "description": "Let’s go out with a bang! Tell your friends! More info soon!",
+   "id": "2026-12-31-paradigmnye"
+  },
+  {
+   "start": "2026-12-31",
+   "end": null,
+   "name": "VERKNIPT NYE EINDHOVEN",
+   "venue": "Klokgebouw",
+   "city": "Eindhoven",
+   "region": "Noord-Brabant",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.klokgebouw.nl/agenda/verknipt-nye-eindhoven-2026",
+   "source": "Klokgebouw",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "20:00",
+   "time_end": "08:00",
+   "image": "https://www.klokgebouw.nl/files/71003",
+   "website": "https://www.klokgebouw.nl/agenda/verknipt-nye-eindhoven-2026",
+   "description": "END &#39;26 AT VERKNIPT NYE EINDHOVEN\r\n\r\nDit jaar brengt Verknipt de NYE celebration naar Eindhoven. Het is tijd om samen met je rave-familie 2027 in te luiden",
+   "id": "2026-12-31-verkniptnyeeindhoven"
+  },
+  {
+   "start": "2026-12-31",
+   "end": null,
+   "name": "WAS. NYE",
+   "venue": "WAS.",
+   "city": "Utrecht",
+   "region": "Utrecht",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.was030.nl/event/was-nye2026/",
+   "source": "WAS.",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "00:30",
+   "time_end": "07:00",
+   "website": "https://www.was030.nl/event/was-nye2026/",
+   "description": "A new year, the same familiar dance floor. Join us for a night shaped by hypnotic grooves, playful rhythms and room for long, slow-building sets.",
+   "sold_out": true,
+   "id": "2026-12-31-wasnye"
   },
   {
    "start": "2027-01-01",
-   "end": null,
    "name": "Free Your Mind x Teletech New Year's Day",
    "venue": "AFAS Live",
    "city": "Amsterdam",
@@ -757,17 +1114,38 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/575901/free-your-mind-x-teletech-new-years-day",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-01-freeyourmindxteletechnew",
-   "source_url": "https://www.djguide.nl/party.p/575901/free-your-mind-x-teletech-new-years-day"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-01-freeyourmindxteletechnew"
+  },
+  {
+   "start": "2027-01-01",
+   "end": null,
+   "name": "Ratherlost – New Year’s Day",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/zatnq2yb",
+   "website": "https://lofi.amsterdam/",
+   "description": "Ratherlost – New Year’s Day",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-01-01-ratherlostnewyearsday"
   },
   {
    "start": "2027-01-09",
-   "end": null,
    "name": "Tegendraads Indoor",
    "venue": "Brabanthallen",
    "city": "Den Bosch",
@@ -776,7 +1154,6 @@
     "hardhouse"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "time_start": "13:00",
    "time_end": "23:00",
@@ -800,15 +1177,14 @@
    "tickets": "https://indoor.wijzijntegendraads.nl/16540e921617424e948fe9861ca3c104/tickets",
    "website": "https://wijzijntegendraads.nl",
    "featured": true,
+   "source_url": "https://www.djguide.nl/party.p/574302/tegendraads-indoor-2027",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-09-tegendraadsindoor",
-   "source_url": "https://www.djguide.nl/party.p/574302/tegendraads-indoor-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-09-tegendraadsindoor"
   },
   {
    "start": "2027-01-15",
-   "end": null,
    "name": "KELLAR all night",
    "venue": "013",
    "city": "Tilburg",
@@ -816,17 +1192,38 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581704/kellar-all-nght",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-15-kellarallnight",
-   "source_url": "https://www.djguide.nl/party.p/581704/kellar-all-nght"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-15-kellarallnight"
   },
   {
    "start": "2027-01-16",
    "end": null,
+   "name": "FLUID",
+   "venue": "WAS.",
+   "city": "Utrecht",
+   "region": "Utrecht",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.was030.nl/event/fluid-12/",
+   "source": "WAS.",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "07:00",
+   "website": "https://www.was030.nl/event/fluid-12/",
+   "description": "FLUID",
+   "sold_out": true,
+   "id": "2027-01-16-fluid"
+  },
+  {
+   "start": "2027-01-16",
    "name": "IOSIO 10HRS",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -835,17 +1232,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/497390/IOSIO-10HRS/Thuishaven-festivalterrein-/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-16-iosio10hrs",
-   "source_url": "https://www.podiuminfo.nl/concert/497390/IOSIO-10HRS/Thuishaven-festivalterrein-/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-16-iosio10hrs"
   },
   {
    "start": "2027-01-16",
-   "end": null,
    "name": "Unregular Invites",
    "venue": "Mezz",
    "city": "Breda",
@@ -853,17 +1248,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/580824/unregular-invites",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-16-unregularinvites",
-   "source_url": "https://www.djguide.nl/party.p/580824/unregular-invites"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-16-unregularinvites"
   },
   {
    "start": "2027-01-17",
-   "end": null,
    "name": "DIØN b2b Alignment",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -871,17 +1264,38 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/504080/DION-b2b-Alignment/Thuishaven-festivalterrein-/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-17-dinb2balignment",
-   "source_url": "https://www.podiuminfo.nl/concert/504080/DION-b2b-Alignment/Thuishaven-festivalterrein-/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-17-dinb2balignment"
   },
   {
    "start": "2027-01-22",
    "end": null,
+   "name": "Anfisa Letyago [all night long]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/fxw5jzeb",
+   "website": "https://lofi.amsterdam/",
+   "description": "Anfisa Letyago [all night long]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-01-22-anfisaletyagoallnightlon"
+  },
+  {
+   "start": "2027-01-22",
    "name": "Hotline presents Azzurro, Kellar, Luca vd Hombergh, KeyKey",
    "venue": "Complex",
    "city": "Maastricht",
@@ -889,17 +1303,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582916/hotline-presents-azzurro-kellar-luca-vd-hombergh-keykey",
    "region": "Limburg",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-22-hotlinepresentsazzurroke",
-   "source_url": "https://www.djguide.nl/party.p/582916/hotline-presents-azzurro-kellar-luca-vd-hombergh-keykey"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-22-hotlinepresentsazzurroke"
   },
   {
    "start": "2027-01-23",
-   "end": null,
    "name": "DJ Rens & Digitalia: Dance and Trance",
    "venue": "Podium 10",
    "city": "Bladel",
@@ -907,17 +1319,15 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582226/dj-rens-digitalia-dance-and-trance",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-23-djrensdigitaliadanceandt",
-   "source_url": "https://www.djguide.nl/party.p/582226/dj-rens-digitalia-dance-and-trance"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-23-djrensdigitaliadanceandt"
   },
   {
    "start": "2027-01-29",
-   "end": null,
    "name": "Luminosity presents Markus Schulz (open to close)",
    "venue": "Westweelde",
    "city": "Amsterdam",
@@ -925,17 +1335,84 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581748/luminosity-pres.-markus-schulz-open-to-close-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-29-luminositypresentsmarkus",
-   "source_url": "https://www.djguide.nl/party.p/581748/luminosity-pres.-markus-schulz-open-to-close-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
+   "time_start": "16:00",
+   "time_end": "23:59",
+   "website": "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29",
+   "id": "2027-01-29-luminositypresentsmarkus"
+  },
+  {
+   "start": "2027-01-29",
+   "end": null,
+   "name": "WAS.",
+   "venue": "WAS.",
+   "city": "Utrecht",
+   "region": "Utrecht",
+   "genres": [
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://www.was030.nl/event/was-palms-trax/",
+   "source": "WAS.",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "07:00",
+   "website": "https://www.was030.nl/event/was-palms-trax/",
+   "description": "Palms Trax returns to WAS. for an extended set. With Lyrae setting the tone for the opening hours, it's promising to be another memorable night.",
+   "sold_out": true,
+   "id": "2027-01-29-was"
   },
   {
    "start": "2027-01-30",
    "end": null,
+   "name": "Analog",
+   "venue": "Paradigm",
+   "city": "Groningen",
+   "region": "Groningen",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://paradigm050.com/events/analog/",
+   "source": "Paradigm",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://paradigm050.com/wp-content/uploads/2026/10/Analog_FB-Banner-scaled.jpg",
+   "website": "https://paradigm050.com/events/analog/",
+   "description": "ANALOG takes us back to the roots of techno, bringing the warm, raw and uncompromising sounds that shaped the scene […]",
+   "id": "2027-01-30-analog"
+  },
+  {
+   "start": "2027-01-30",
+   "end": null,
+   "name": "Cooking with Palms Trax",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/r5fg2fyq",
+   "website": "https://lofi.amsterdam/",
+   "description": "Cooking with Palms Trax",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-01-30-cookingwithpalmstrax"
+  },
+  {
+   "start": "2027-01-30",
    "name": "Full Moon: White Moon",
    "venue": "Gietijzer",
    "city": "Utrecht",
@@ -943,17 +1420,35 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/580761/white-moon",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-30-fullmoonwhitemoon",
-   "source_url": "https://www.djguide.nl/party.p/580761/white-moon"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-30-fullmoonwhitemoon"
   },
   {
    "start": "2027-01-30",
    "end": null,
+   "name": "R² Livebox",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/r%c2%b2-livebox-best/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/R2-Design-2026_JANV3_Feed-819x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/r%c2%b2-livebox-best/",
+   "description": "R² Livebox – Best R² returns on January 30th for a special indoor edition at Livebox in Eindhoven. Upgraded, recharged, and ready to overload your senses. This is not just a concept; this is a statement. THIS IS R²! Get...",
+   "id": "2027-01-30-r2livebox"
+  },
+  {
+   "start": "2027-01-30",
    "name": "Tony Junior presents",
    "venue": "Melkweg",
    "city": "Amsterdam",
@@ -961,17 +1456,107 @@
     "hardhouse"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-01-30-tonyjuniorpresents",
-   "source_url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-01-30-tonyjuniorpresents"
+  },
+  {
+   "start": "2027-01-31",
+   "end": null,
+   "name": "Agrio Club",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://lofi-amsterdam.bash.social/ts/l4WTaN1uomUj?s=HJqfHDkSjD5",
+   "website": "https://lofi.amsterdam/",
+   "description": "Agrio Club",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-01-31-agrioclub"
+  },
+  {
+   "start": "2027-02-05",
+   "end": null,
+   "name": "Contrarium live AV performance [seated]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/8yusgyby",
+   "website": "https://lofi.amsterdam/",
+   "description": "Contrarium live AV performance [seated]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-05-contrariumliveavperforma"
+  },
+  {
+   "start": "2027-02-06",
+   "end": null,
+   "name": "Contrarium x DVS1 [all night long]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/masq876n",
+   "website": "https://lofi.amsterdam/",
+   "description": "Contrarium x DVS1 [all night long]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-06-contrariumxdvs1allnightl"
+  },
+  {
+   "start": "2027-02-07",
+   "end": null,
+   "name": "Contrarium Club show w/ BSS, Benny Rodrigues, HAAi b2b Young Marco, MAKAM",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://club.lofi.amsterdam/ts/wCHwGExZt3n6?s=HJqfHDkSjD5",
+   "website": "https://lofi.amsterdam/",
+   "description": "Contrarium Club show w/ BSS, Benny Rodrigues, HAAi b2b Young Marco, MAKAM",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-07-contrariumclubshowwbssbe"
   },
   {
    "start": "2027-02-13",
-   "end": null,
    "name": "Friends4Trance 5th Anniversary",
    "venue": "The Spot",
    "city": "Bussum",
@@ -979,17 +1564,58 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/558855/friends4trance-5th-anniversary",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-02-13-friends4trance5thanniver",
-   "source_url": "https://www.djguide.nl/party.p/558855/friends4trance-5th-anniversary"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-02-13-friends4trance5thanniver"
+  },
+  {
+   "start": "2027-02-13",
+   "end": null,
+   "name": "The Blessed Madonna",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://lofi-amsterdam.bash.social/ts/KgcH46tCl7jJ?s=HJqfHDkSjD5",
+   "website": "https://lofi.amsterdam/",
+   "description": "The Blessed Madonna",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-13-theblessedmadonna"
+  },
+  {
+   "start": "2027-02-13",
+   "end": null,
+   "name": "TOZA All Day Long",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/toza-adl-eindhoven/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-13-Teletech-Eindhoven-Square-1024x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/toza-adl-eindhoven/",
+   "description": "FYM x Teletech pres. TOZA All Day Long Eindhoven EINDHOVEN WHO IS READY FOR TOZA?! The day has come, where I can share my musical journey in one night. From the music I grew up listening to, to the music...",
+   "id": "2027-02-13-tozaalldaylong"
   },
   {
    "start": "2027-02-14",
-   "end": null,
    "name": "Sam Hofman",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -998,17 +1624,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.podiuminfo.nl/concert/505027/Sam-Hofman/Thuishaven-festivalterrein-/",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-02-14-samhofman",
-   "source_url": "https://www.podiuminfo.nl/concert/505027/Sam-Hofman/Thuishaven-festivalterrein-/"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-02-14-samhofman"
   },
   {
    "start": "2027-02-19",
-   "end": null,
    "name": "Erick E (all night)",
    "venue": "Nobel",
    "city": "Leiden",
@@ -1016,17 +1640,107 @@
     "house"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582001/erick-e-all-night",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-02-19-erickeallnight",
-   "source_url": "https://www.djguide.nl/party.p/582001/erick-e-all-night"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-02-19-erickeallnight"
+  },
+  {
+   "start": "2027-02-19",
+   "end": null,
+   "name": "HOTLINE presents 2HOT2PLAY / NYCO / Coûteux",
+   "venue": "Complex Maastricht",
+   "city": "Maastricht",
+   "region": "Limburg",
+   "genres": [
+    "hardhouse",
+    "trance"
+   ],
+   "genre_zeker": true,
+   "festival": false,
+   "url": "https://complexmaastricht.nl/agenda/hotline-19-02-27",
+   "source": "Complex Maastricht",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "05:00",
+   "address": "Griend 6-7, Maastricht",
+   "image": "https://complexmaastricht.nl/storage/3073/145_JeroenMol_Complex_Festival_Sunday_Web_ZW_20260726-kopie.jpg",
+   "website": "https://complexmaastricht.nl/agenda/hotline-19-02-27",
+   "description": "Maastricht’s hottest party is back! Headlining this edition is one of the standout acts from Complex Festival 2026’s Groove Stage: 2HOT2PLAY! They are coming back to Complex for round three! Get ready for a night packed with the finest Trance, Hard House, Groove, and everything in between.\r\n𝗟𝗜𝗡𝗘 𝗨𝗣 𝗔-𝗭- 2HOT2PLAY- Coûteux- NYCO𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket - €25Regular Ticket - €27Late Ticket - €29\r\nGroup Deal (5/10/15/20 Tickets) - €24 each\r\nTicket link: https://tinyurl.com/HOTLINE-19-02-27Ticket sale starts Saturday, 17 October, at 12:00 sharp. Set your alarm as we expect the majority of tickets to be gone in no time.𝗟𝗢𝗖𝗞𝗘𝗥𝗦Secure your locker online in advance to avoid waiting. Please make sure",
+   "id": "2027-02-19-hotlinepresents2hot2play"
   },
   {
    "start": "2027-02-20",
    "end": null,
+   "name": "AWAKENINGS WEEKENDER",
+   "venue": "Awakenings",
+   "city": null,
+   "region": "Onbekend",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/",
+   "source": "Awakenings",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "07:00",
+   "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/",
+   "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
+   "id": "2027-02-20-awakeningsweekender"
+  },
+  {
+   "start": "2027-02-20",
+   "end": null,
+   "name": "Brighter Days",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/5cwxnuq7",
+   "website": "https://lofi.amsterdam/",
+   "description": "Brighter Days",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-20-brighterdays"
+  },
+  {
+   "start": "2027-02-20",
+   "end": null,
+   "name": "East End Dubs – extENDed",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/ewyqa3x4",
+   "website": "https://lofi.amsterdam/",
+   "description": "East End Dubs – extENDed",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-02-20-eastenddubsextended"
+  },
+  {
+   "start": "2027-02-20",
    "name": "In Trance We Trust Breda",
    "venue": "Mezz",
    "city": "Breda",
@@ -1034,13 +1748,54 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582591/in-trance-we-trust-breda-2027",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-02-20-intrancewetrustbreda",
-   "source_url": "https://www.djguide.nl/party.p/582591/in-trance-we-trust-breda-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-02-20-intrancewetrustbreda"
+  },
+  {
+   "start": "2027-02-20",
+   "end": null,
+   "name": "Samuel Moriero All Night Long",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/samuel-moreiro-all-night-long/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-02-20-Teletech-Zandaam-Square-1024x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/samuel-moreiro-all-night-long/",
+   "description": "FYM x Teletech pres. Samuel Moriero + Friends All Night Long We’re beyond excited to host one of the most exciting acts in the scene right now for his debut all night long, Samuel Moriero is heading to HEMKADE 48...",
+   "id": "2027-02-20-samuelmorieroallnightlon"
+  },
+  {
+   "start": "2027-02-21",
+   "end": null,
+   "name": "AWAKENINGS WEEKENDER",
+   "venue": "Awakenings",
+   "city": null,
+   "region": "Onbekend",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb21-byday/402210/",
+   "source": "Awakenings",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "15:00",
+   "time_end": "00:00",
+   "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb21-byday/402210/",
+   "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
+   "id": "2027-02-21-awakeningsweekender"
   },
   {
    "start": "2027-02-26",
@@ -1052,7 +1807,6 @@
     "trance"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "featured": true,
    "website": "https://festival.astateoftrance.com/ROTTERDAM/",
@@ -1061,15 +1815,79 @@
     "Armin van Buuren"
    ],
    "description": "VIP-weekendtickets zijn uitverkocht (wachtlijst).",
+   "source_url": "https://www.festivalinfo.nl/festival/37130/A-State-of-Trance-Rotterdam/2027/",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-02-26-astateoftrance",
-   "source_url": "https://www.festivalinfo.nl/festival/37130/A-State-of-Trance-Rotterdam/2027/"
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://festival.astateoftrance.com/wp-content/uploads/v2.png",
+   "id": "2027-02-26-astateoftrance"
+  },
+  {
+   "start": "2027-02-26",
+   "end": null,
+   "name": "Drift Theory presents Sem Jacobs",
+   "venue": "Complex Maastricht",
+   "city": "Maastricht",
+   "region": "Limburg",
+   "genres": [
+    "house"
+   ],
+   "genre_zeker": true,
+   "festival": false,
+   "url": "https://complexmaastricht.nl/agenda/drift-theory-26-02-27",
+   "source": "Complex Maastricht",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "23:00",
+   "time_end": "05:00",
+   "address": "Griend 6-7, Maastricht",
+   "image": "https://complexmaastricht.nl/storage/3104/089_JeroenMol_Drift_Theory_Web_ZW_20251109.jpg",
+   "website": "https://complexmaastricht.nl/agenda/drift-theory-26-02-27",
+   "description": "Drift with us on February the 26th as The Drift Theory returns to Complex! Expect a carefully curated selection of house, tech house and groove-driven sounds throughout the night.This time, Sem Jacobs takes the lead, joined by Kim April, Similar Clouds and a b2b set from Loumar and Finnegan.𝗟𝗜𝗡𝗘 𝗨𝗣- Sem Jacobs- Kim April- Similar Clouds- Loumar b2b Finnegan\r\n𝗧𝗜𝗖𝗞𝗘𝗧𝗦Early Bird Ticket- €22Regular Ticket- €24Late Ticket- €26Group Deal (4 Tickets) - €21 each\r\nTicket link: https://tinyurl.com/Drift-Theory-26-02-27\r\n\r\nTicket sale starts Saturday 5 December at 12:00 sharp. Set your alarm!𝗖𝗛𝗔𝗡𝗚𝗘 𝗜𝗡 𝗖𝗟𝗨𝗕 𝗣𝗔𝗬𝗠𝗘𝗡𝗧 𝗦𝗬𝗦𝗧𝗘𝗠Starting November 1st, we're switching to a new payment system in the club. From no",
+   "id": "2027-02-26-drifttheorypresentssemja"
+  },
+  {
+   "start": "2027-02-27",
+   "end": null,
+   "name": "Holy Shit Show x FYM Amsterdam",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/holy-shit-show-x-fym-amsterdam/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/HSS-Amsterdam_1-1-1024x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/holy-shit-show-x-fym-amsterdam/",
+   "description": "Holy Shit Show x FYM Amsterdam HOLY SHIT SHOW IS BACK IN AMSTERDAM! After an unforgettable first edition that sold out completely, HOLY PRIEST and Free Your Mind are joining forces once again for round two in Amsterdam. Expect another...",
+   "sold_out": true,
+   "id": "2027-02-27-holyshitshowxfymamsterda"
+  },
+  {
+   "start": "2027-02-27",
+   "end": null,
+   "name": "Paradigm x ZeeZout",
+   "venue": "Paradigm",
+   "city": "Groningen",
+   "region": "Groningen",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://paradigm050.com/events/paradigm-x-zeezout-4/",
+   "source": "Paradigm",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.35.01.png",
+   "website": "https://paradigm050.com/events/paradigm-x-zeezout-4/",
+   "description": "We’re teaming up again with our friends from ZeeZout! Make sure to join us! Adiel aotp Blawan (DJ-set) Carista Doppelgang […]",
+   "id": "2027-02-27-paradigmxzeezout"
   },
   {
    "start": "2027-03-05",
-   "end": null,
    "name": "BASIS: Oguz (all night long)",
    "venue": "Basis",
    "city": "Utrecht",
@@ -1077,17 +1895,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582114/oguz-all-night-long",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-03-05-basisoguzallnightlong",
-   "source_url": "https://www.djguide.nl/party.p/582114/oguz-all-night-long"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-03-05-basisoguzallnightlong"
   },
   {
    "start": "2027-03-06",
-   "end": null,
    "name": "BASIS: Anouque, CIS, Noimage, Pawlowski",
    "venue": "Basis",
    "city": "Utrecht",
@@ -1095,13 +1911,95 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581193/basis-anouque-cis-noimage-pawlowski",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-03-06-basisanouquecisnoimagepa",
-   "source_url": "https://www.djguide.nl/party.p/581193/basis-anouque-cis-noimage-pawlowski"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-03-06-basisanouquecisnoimagepa"
+  },
+  {
+   "start": "2027-03-13",
+   "end": null,
+   "name": "GUY J – all day long",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/sucscd6q",
+   "website": "https://lofi.amsterdam/",
+   "description": "GUY J – all day long",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-03-13-guyjalldaylong"
+  },
+  {
+   "start": "2027-03-19",
+   "end": null,
+   "name": "Wolvenroedel",
+   "venue": "RADION",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://radion.amsterdam/program/wolvenroedel/",
+   "source": "RADION",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://radion.amsterdam/storage/2026/11/IMG_3405.png",
+   "website": "https://radion.amsterdam/program/wolvenroedel/",
+   "description": "Na een uitverkochte knaller van een eerste editie, komen we op 19 maart 2027 minstens even hard terug voor onze officiële one year anniversary: Wolvenroedel",
+   "id": "2027-03-19-wolvenroedel"
+  },
+  {
+   "start": "2027-03-19",
+   "end": null,
+   "name": "Yoshiko All Night Long",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/yoshiko-all-night-long/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-03-19-Teletech-Eindhoven-Yoshiko-ANL-Recovered-Square-1024x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/yoshiko-all-night-long/",
+   "description": "FYM x Teletech pres. YOSHIKO All Night Long Eindhoven We’re beyond excited to host one of the most exciting acts in the scene right now for her debut Netherlands all night long ‘Yoshiko’ at the Livebox, Eindhoven. Every all night...",
+   "id": "2027-03-19-yoshikoallnightlong"
+  },
+  {
+   "start": "2027-03-20",
+   "end": null,
+   "name": "Tranceheaven",
+   "venue": "Westweelde",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://westweelde.nl/events/tranceheaven-2027-03-20",
+   "source": "Westweelde",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "15:00",
+   "time_end": "00:00",
+   "website": "https://westweelde.nl/events/tranceheaven-2027-03-20",
+   "id": "2027-03-20-tranceheaven"
   },
   {
    "start": "2027-03-26",
@@ -1114,7 +2012,6 @@
     "house"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "featured": true,
    "address": "NDSM-Plein 85, Amsterdam",
@@ -1128,15 +2025,15 @@
     "Future.666"
    ],
    "description": "Vrijdagnacht 22:00–05:00, zaterdag en zondag dagprogramma vanaf 12:00/13:00 plus nachtprogramma tot 05:00.",
+   "source_url": "https://www.technoairlines.com/festival/dgtl-amsterdam-netherlands-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-03-26-dgtl",
-   "source_url": "https://www.technoairlines.com/festival/dgtl-amsterdam-netherlands-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://img.justbleep.it/92094/1718638493-dgtl-ade-24-bg.jpeg?w=512&h=512",
+   "id": "2027-03-26-dgtl"
   },
   {
    "start": "2027-03-27",
-   "end": null,
    "name": "Hotline presents Newtone (all night long)",
    "venue": "Complex",
    "city": "Maastricht",
@@ -1144,17 +2041,15 @@
     "techno"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582866/hotline-presents-newtone-all-night-long",
    "region": "Limburg",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-03-27-hotlinepresentsnewtoneal",
-   "source_url": "https://www.djguide.nl/party.p/582866/hotline-presents-newtone-all-night-long"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-03-27-hotlinepresentsnewtoneal"
   },
   {
    "start": "2027-03-27",
-   "end": null,
    "name": "White Moon: The Indoor Festival",
    "venue": "Geheime locatie",
    "city": "Amsterdam",
@@ -1162,17 +2057,15 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/576642/full-moon-white-moon",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-03-27-whitemoontheindoorfestiv",
-   "source_url": "https://www.djguide.nl/party.p/576642/full-moon-white-moon"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-03-27-whitemoontheindoorfestiv"
   },
   {
    "start": "2027-03-28",
-   "end": null,
    "name": "Luminosity Season Opening",
    "venue": "Fuel",
    "city": "Bloemendaal",
@@ -1180,17 +2073,39 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/575012/luminosity-season-opening-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
    "id": "2027-03-28-luminosityseasonopening",
-   "source_url": "https://www.djguide.nl/party.p/575012/luminosity-season-opening-2027"
+   "url": "https://luminosity-events.nl/events/luminosity-season-opening-2027/",
+   "website": "https://luminosity-events.nl/events/luminosity-season-opening-2027/"
   },
   {
    "start": "2027-04-10",
    "end": null,
+   "name": "Gaskin [extended set]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "website": "https://lofi.amsterdam/",
+   "description": "Gaskin [extended set]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-04-10-gaskinextendedset"
+  },
+  {
+   "start": "2027-04-10",
    "name": "Oblivion Trance: Tropical Edition",
    "venue": "Strandpaviljoen De Banaan",
    "city": "Ooltgensplaat",
@@ -1198,17 +2113,15 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/573624/oblivion-trance-tropical-edition",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-04-10-obliviontrancetropicaled",
-   "source_url": "https://www.djguide.nl/party.p/573624/oblivion-trance-tropical-edition"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-04-10-obliviontrancetropicaled"
   },
   {
    "start": "2027-04-10",
-   "end": null,
    "name": "We Are IT Festival",
    "venue": "Thuishaven",
    "city": "Amsterdam",
@@ -1216,18 +2129,83 @@
     "house"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "time_start": "13:00",
    "time_end": "23:00",
    "price": "€45 + €3,74 servicekosten",
    "tickets": "https://shop.tickets.cm.com/f95c8259-9001-f038-b0ab-c6da94b7957c",
    "description": "Thema: The Golden Age of House 89/05.",
+   "source_url": "https://www.technoairlines.com/festival/we-are-it-festival-amsterdam-netherlands-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-04-10-weareitfestival",
-   "source_url": "https://www.technoairlines.com/festival/we-are-it-festival-amsterdam-netherlands-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-04-10-weareitfestival"
+  },
+  {
+   "start": "2027-04-17",
+   "end": null,
+   "name": "Hernan Cattaneo 6HRS",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/3q2654f9",
+   "website": "https://lofi.amsterdam/",
+   "description": "Hernan Cattaneo 6HRS",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-04-17-hernancattaneo6hrs"
+  },
+  {
+   "start": "2027-04-23",
+   "end": null,
+   "name": "Vault Sessions x SlapFunk | Kenji Hina to Alarico [all night long]",
+   "venue": "Lofi Amsterdam",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://lofi.amsterdam/",
+   "source": "Lofi",
+   "last_seen": "2026-12-04T14:55Z",
+   "address": "Basisweg 63, Amsterdam",
+   "tickets": "https://weeztix.shop/vkdb7wst",
+   "website": "https://lofi.amsterdam/",
+   "description": "Vault Sessions x SlapFunk | Kenji Hina to Alarico [all night long]",
+   "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+   "id": "2027-04-23-vaultsessionsxslapfunkke"
+  },
+  {
+   "start": "2027-04-27",
+   "end": null,
+   "name": "Free Your Mind Kingsday",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/free-your-mind-kingsday/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/05/FYMxOB_B_PreRegister_Feed.jpg",
+   "website": "https://freeyourmindfestival.nl/events/free-your-mind-kingsday/",
+   "description": "Pre-register now for Free Your Mind Kingsday 2027!",
+   "id": "2027-04-27-freeyourmindkingsday"
   },
   {
    "start": "2027-05-15",
@@ -1239,20 +2217,21 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "time_start": "12:00",
    "time_end": "23:00",
    "website": "https://www.awakenings.com/en/events/2027/05/awakenings-upclose-2027/396040/",
+   "source_url": "https://www.technoairlines.com/festival/awakenings-upclose-amsterdam-netherlands-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
    "id": "2027-05-15-awakeningsupclose",
-   "source_url": "https://www.technoairlines.com/festival/awakenings-upclose-amsterdam-netherlands-2027"
+   "url": "https://www.awakenings.com/en/events/2027/05/awakenings-upclose-2027/396040/",
+   "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands"
   },
   {
    "start": "2027-05-15",
-   "end": null,
    "name": "Club Trance",
    "venue": "Bollee Events",
    "city": "Rhenen",
@@ -1260,13 +2239,12 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/582429/club-trance",
    "region": "Utrecht",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-05-15-clubtrance",
-   "source_url": "https://www.djguide.nl/party.p/582429/club-trance"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-05-15-clubtrance"
   },
   {
    "start": "2027-05-15",
@@ -1279,17 +2257,63 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://rts.fm/festivals/lente-kabinet",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
    "id": "2027-05-15-lentekabinet",
-   "source_url": "https://rts.fm/festivals/lente-kabinet"
+   "url": "https://dekmantel.com/events/lente-kabinet-2027",
+   "time_start": "11:00",
+   "time_end": "23:00",
+   "tickets": "https://tickets.lentekabinet.com/c66bf7a1709e46afb188c2e4a20021e4/",
+   "price": "€119,90",
+   "image": "https://dekmantel.com/assets/uploads/918a7aa3-aed6-4ad0-a5ba-7a382f878ef0/lente-kabinet-brand_21b92b6b2e48.jpg",
+   "website": "https://dekmantel.com/events/lente-kabinet-2027",
+   "description": "Lentekabinet returns to Het Twiske for two days over Pentecost weekend 2027."
+  },
+  {
+   "start": "2027-05-29",
+   "end": null,
+   "name": "Planet Paradigm 2027",
+   "venue": "Paradigm",
+   "city": "Groningen",
+   "region": "Groningen",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://paradigm050.com/events/planet-paradigm-2027/",
+   "source": "Paradigm",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://paradigm050.com/wp-content/uploads/2026/10/Planet27_FB-Banner-scaled.jpg",
+   "website": "https://paradigm050.com/events/planet-paradigm-2027/",
+   "description": "A one day festival trip! Tickets will become available again soon!",
+   "id": "2027-05-29-planetparadigm2027"
   },
   {
    "start": "2027-06-05",
    "end": null,
+   "name": "Free Your Mind Festival 2027",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://freeyourmindfestival.nl/events/free-your-mind-festival-2027/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/06/FYM-Festival-27.2-SPLITV1_Story-Split-copy-819x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/free-your-mind-festival-2027/",
+   "description": "Free Your Mind Festival returns to Arnhem on June 5 & 6 2027! You can pre-register now for the early access ticketsale.",
+   "id": "2027-06-05-freeyourmindfestival2027"
+  },
+  {
+   "start": "2027-06-05",
    "name": "Verknipt Festival",
    "venue": "Aquabest",
    "city": "Best",
@@ -1297,17 +2321,33 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581548/verknipt-festival-2027",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-06-05-verkniptfestival",
-   "source_url": "https://www.djguide.nl/party.p/581548/verknipt-festival-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-06-05-verkniptfestival"
+  },
+  {
+   "start": "2027-06-21",
+   "end": null,
+   "name": "Luminosity 20 Year Anniversary (Boat Party)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-boat-party/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-boat-party/",
+   "id": "2027-06-21-luminosity20yearannivers"
   },
   {
    "start": "2027-06-22",
-   "end": null,
    "name": "Luminosity 20 Year Anniversary",
    "venue": "Paradiso",
    "city": "Amsterdam",
@@ -1315,17 +2355,36 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/571387/luminosity-20-year-anniversary",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-06-22-luminosity20yearannivers",
-   "source_url": "https://www.djguide.nl/party.p/571387/luminosity-20-year-anniversary"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
+   "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-paradiso/",
+   "id": "2027-06-22-luminosity20yearannivers"
+  },
+  {
+   "start": "2027-06-23",
+   "end": null,
+   "name": "Luminosity 20 Year Anniversary (Beachclub Fuel)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-beachclub-fuel/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-beachclub-fuel/",
+   "sold_out": true,
+   "id": "2027-06-23-luminosity20yearannivers"
   },
   {
    "start": "2027-06-24",
-   "end": null,
    "name": "Luminosity Beach Festival: 20 Years",
    "venue": "Bernie's Beach Club",
    "city": "Zandvoort",
@@ -1333,13 +2392,66 @@
     "trance"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-06-24-luminositybeachfestival2",
-   "source_url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-06-24-luminositybeachfestival2"
+  },
+  {
+   "start": "2027-06-26",
+   "end": null,
+   "name": "Luminosity 20 Year Anniversary (Saturday Afterparty)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-saturday-afterparty/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-saturday-afterparty/",
+   "id": "2027-06-26-luminosity20yearannivers"
+  },
+  {
+   "start": "2027-06-27",
+   "end": null,
+   "name": "Beach Festival",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/luminosity-beach-festival-2027-20-year-anniversary/",
+   "id": "2027-06-27-beachfestival"
+  },
+  {
+   "start": "2027-06-27",
+   "end": null,
+   "name": "Luminosity 20 Year Anniversary (Sunday Afterparty)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-sunday-afterparty/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/luminosity-20-year-anniversary-sunday-afterparty/",
+   "id": "2027-06-27-luminosity20yearannivers"
   },
   {
    "start": "2027-07-09",
@@ -1351,22 +2463,23 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "featured": true,
    "time_start": "15:00",
    "time_end": "23:00",
    "website": "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
    "tickets": "https://shop.awakenings.com/en/awakenings-festival-2027",
+   "source_url": "https://www.technoairlines.com/festival/awakenings-festival-hilvarenbeek-netherlands-2027",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-07-09-awakeningsfestival",
-   "source_url": "https://www.technoairlines.com/festival/awakenings-festival-hilvarenbeek-netherlands-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "url": "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
+   "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "description": "Official website of Awakenings, the best techno events, all coming from the Netherlands",
+   "id": "2027-07-09-awakeningsfestival"
   },
   {
    "start": "2027-07-10",
-   "end": null,
    "name": "Moonbaze Festival",
    "venue": "De Ven",
    "city": "Velsen-Zuid",
@@ -1374,13 +2487,35 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/571190/full-moon-festival",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-07-10-moonbazefestival",
-   "source_url": "https://www.djguide.nl/party.p/571190/full-moon-festival"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-07-10-moonbazefestival"
+  },
+  {
+   "start": "2027-07-24",
+   "end": null,
+   "name": "Orbit Festival 2027",
+   "venue": "WAS.",
+   "city": "Utrecht",
+   "region": "Utrecht",
+   "genres": [
+    "techno",
+    "house"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://www.was030.nl/event/orbit-festival-2027/",
+   "source": "WAS.",
+   "last_seen": "2026-12-04T14:55Z",
+   "time_start": "13:00",
+   "time_end": "23:00",
+   "website": "https://www.was030.nl/event/orbit-festival-2027/",
+   "description": "Orbit Festival 2027",
+   "sold_out": true,
+   "id": "2027-07-24-orbitfestival2027"
   },
   {
    "start": "2027-07-29",
@@ -1393,22 +2528,25 @@
     "house"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "featured": true,
    "time_start": "11:00",
    "price": "€229,90 (3-daagse bosweekend)",
    "tickets": "https://dekmantel.com/events/dekmantel-festival-2027",
    "website": "https://dekmantelfestival.com/",
+   "source_url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://dekmantel.com/assets/uploads/284c6ce8-1829-4a49-9e28-b3f92403128f/dekmantel-festival-brand_9e309f5bb553.jpg?w=1200",
    "id": "2027-07-29-dekmantelfestival",
-   "source_url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027"
+   "url": "https://dekmantel.com/events/dekmantel-festival-2027",
+   "time_end": "23:59",
+   "description": "Dekmantel Festival 2027 runs from 28 July to 1 August 2027, with the Amsterdamse Bos days from Friday 30 July to Sunday 1 August. Three-day tickets are on sale now. The line-up is announced later.",
+   "sold_out": true
   },
   {
    "start": "2027-07-31",
-   "end": null,
    "name": "Luminosity At The Beach",
    "venue": "Fuel",
    "city": "Bloemendaal",
@@ -1416,13 +2554,34 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/578139/luminosity-at-the-beach-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
    "id": "2027-07-31-luminosityatthebeach",
-   "source_url": "https://www.djguide.nl/party.p/578139/luminosity-at-the-beach-2027"
+   "url": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/",
+   "website": "https://luminosity-events.nl/events/luminosity-at-the-beach-2027/"
+  },
+  {
+   "start": "2027-08-14",
+   "end": null,
+   "name": "Paradigm Festival",
+   "venue": "Paradigm",
+   "city": "Groningen",
+   "region": "Groningen",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": true,
+   "url": "https://paradigm050.com/events/paradigm-festival/",
+   "source": "Paradigm",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://paradigm050.com/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-30-om-22.43.25.png",
+   "website": "https://paradigm050.com/events/paradigm-festival/",
+   "description": "Another year, another adventure!",
+   "id": "2027-08-14-paradigmfestival"
   },
   {
    "start": "2027-08-27",
@@ -1434,15 +2593,14 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "website": "https://www.mysteryland.nl/",
    "description": "Line-up en locatie worden later bekendgemaakt. Ticketverkoop nog niet gestart; vooraanmelden kan via de website.",
+   "source_url": "https://www.technoairlines.com/festival/mysteryland-haarlemmermeer-netherlands-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-08-27-mysteryland",
-   "source_url": "https://www.technoairlines.com/festival/mysteryland-haarlemmermeer-netherlands-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-08-27-mysteryland"
   },
   {
    "start": "2027-09-10",
@@ -1454,22 +2612,20 @@
     "techno"
    ],
    "festival": true,
-   "url": null,
    "source": "handmatig",
    "address": "IJpelareweg 55, Tilburg",
    "time_start": "12:00",
    "time_end": "00:30",
    "price": "€140–160 (weekend)",
    "website": "https://www.draaimolen.nu",
+   "source_url": "https://rts.fm/festivals/draaimolen",
    "region": "Noord-Brabant",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-09-10-draaimolen",
-   "source_url": "https://rts.fm/festivals/draaimolen"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-09-10-draaimolen"
   },
   {
    "start": "2027-09-11",
-   "end": null,
    "name": "Oblivion Trance",
    "venue": "Strandpaviljoen De Banaan",
    "city": "Ooltgensplaat",
@@ -1477,17 +2633,15 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/578438/oblivion-trance-2027",
    "region": "Zuid-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
-   "id": "2027-09-11-obliviontrance",
-   "source_url": "https://www.djguide.nl/party.p/578438/oblivion-trance-2027"
+   "last_seen": "2026-12-04T14:55Z",
+   "id": "2027-09-11-obliviontrance"
   },
   {
    "start": "2027-10-02",
-   "end": null,
    "name": "Luminosity presents The Thrillseekers (open to close)",
    "venue": "Westweelde",
    "city": "Amsterdam",
@@ -1495,13 +2649,127 @@
     "trance"
    ],
    "festival": false,
-   "url": null,
    "source": "handmatig",
+   "source_url": "https://www.djguide.nl/party.p/581749/luminosity-pres.-the-thrillseekers-open-to-close-2027",
    "region": "Noord-Holland",
    "genre_zeker": true,
-   "last_seen": "2026-12-04T14:26Z",
+   "last_seen": "2026-12-04T14:55Z",
    "id": "2027-10-02-luminositypresentsthethr",
-   "source_url": "https://www.djguide.nl/party.p/581749/luminosity-pres.-the-thrillseekers-open-to-close-2027"
+   "url": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/",
+   "time_start": "15:00",
+   "time_end": "00:00",
+   "website": "https://luminosity-events.nl/events/the-thrillseekers-open-to-close/"
+  },
+  {
+   "start": "2027-10-22",
+   "end": null,
+   "name": "This Is Trance! ADE (Day)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/this-is-trance-day/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/this-is-trance-day/",
+   "id": "2027-10-22-thisistranceadeday"
+  },
+  {
+   "start": "2027-10-22",
+   "end": null,
+   "name": "This Is Trance! ADE (Night)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/this-is-trance-night/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/this-is-trance-night/",
+   "id": "2027-10-22-thisistranceadenight"
+  },
+  {
+   "start": "2027-10-23",
+   "end": null,
+   "name": "ADE Rave (Day)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/ade-rave-day/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/ade-rave-day/",
+   "id": "2027-10-23-aderaveday"
+  },
+  {
+   "start": "2027-10-23",
+   "end": null,
+   "name": "ADE Rave (Night)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/ade-rave-night/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/ade-rave-night/",
+   "id": "2027-10-23-aderavenight"
+  },
+  {
+   "start": "2027-10-23",
+   "end": null,
+   "name": "Infinity ADE (Day)",
+   "venue": "Luminosity",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "house",
+    "trance"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://luminosity-events.nl/events/infinity-day/",
+   "source": "Luminosity",
+   "last_seen": "2026-12-04T14:55Z",
+   "website": "https://luminosity-events.nl/events/infinity-day/",
+   "id": "2027-10-23-infinityadeday"
+  },
+  {
+   "start": "2027-11-20",
+   "end": null,
+   "name": "Free Your Mind Groningen Martiniplaza 2027",
+   "venue": "Free Your Mind",
+   "city": "Amsterdam",
+   "region": "Noord-Holland",
+   "genres": [
+    "techno"
+   ],
+   "genre_zeker": false,
+   "festival": false,
+   "url": "https://freeyourmindfestival.nl/events/free-your-mind-groningen-martiniplaza-2027/",
+   "source": "Free Your Mind",
+   "last_seen": "2026-12-04T14:55Z",
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/FYM-Groningen-2027-Martiniplaza-2-1024x1024.png",
+   "website": "https://freeyourmindfestival.nl/events/free-your-mind-groningen-martiniplaza-2027/",
+   "description": "Free Your Mind Groningen Martiniplaza 2027 In November 2027, we return to Martiniplaza in Groningen for the 6th edition of Free Your Mind Groningen Martiniplaza. Pre-register now to stay updated and get access to the first tickets for €35! *Planned...",
+   "id": "2027-11-20-freeyourmindgroningenmar"
   }
  ]
 }

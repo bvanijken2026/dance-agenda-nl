@@ -3,7 +3,7 @@ name: Website publiceren
 on:
   push:
     branches: [main]
-    paths: ["site/**", "scripts/build_site.py", "data/config.json"]
+    paths: ["site/**", "scripts/build_site.py", "data/config.json", "i18n/**"]
   workflow_run:
     workflows: ["Agenda bijwerken"]
     types: [completed]

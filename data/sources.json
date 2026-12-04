@@ -1,5 +1,5 @@
 {
- "_uitleg": "Bronnen die het wekelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren. Optioneel 'detail_patroon': regex voor links naar feestpagina's als die niet in /event/, /agenda/ enz. staan.",
+ "_uitleg": "Bronnen die het dagelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren. Optioneel 'detail_patroon': regex voor links naar feestpagina's als die niet in /event/, /agenda/ enz. staan.",
  "bronnen": [
   {
    "naam": "Thuishaven",
@@ -285,7 +285,7 @@
    "naam": "Westweelde",
    "url": "https://westweelde.nl/",
    "stad": "Amsterdam",
-   "dance_only": true,
+   "dance_only": false,
    "actief": true,
    "genres": [
     "techno",
@@ -485,13 +485,14 @@
    "url": "https://bird-rotterdam.nl/agenda/",
    "stad": "Rotterdam",
    "dance_only": false,
-   "actief": true
+   "actief": false,
+   "opmerking": "vooral jazz en concerten; leverde geen dancefeesten op"
   },
   {
    "naam": "Annabel",
    "url": "https://annabel.nu/agenda/",
    "stad": "Rotterdam",
-   "dance_only": true,
+   "dance_only": false,
    "actief": true,
    "genres": [
     "techno",
