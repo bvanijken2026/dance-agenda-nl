@@ -560,24 +560,33 @@ CONTENT_IMG = re.compile(r'<img\b[^>]*?\s(?:data-src|src)=["\']([^"\']+\.(?:jpe?
 NOT_FLYER = re.compile(r"logo|favicon|icon|avatar|placeholder|default|sprite|badge|payment|flag", re.I)
 
 
-def og_image(page: str, page_url: str) -> str | None:
-    """og:image of twitter:image; anders de eerste grote afbeelding in de pagina (banner van het feest)."""
+def image_candidates(page: str, page_url: str) -> list[str]:
+    """Mogelijke flyers op een pagina: eerst og:image/twitter:image, dan grote afbeeldingen in de pagina."""
+    out: list[str] = []
     for prop in ("og:image:secure_url", "og:image", "twitter:image"):
         v = _meta(page, prop)
         if v and not NOT_FLYER.search(v):
-            u = urllib.parse.urljoin(page_url, v)
-            if u.startswith("https://"):
-                return u
-    body = page[page.lower().find("<body"):] if "<body" in page.lower() else page
+            u = urllib.parse.urljoin(page_url, html.unescape(v))
+            if u.startswith("https://") and u not in out:
+                out.append(u)
+    low = page.lower()
+    body = page[low.find("<body"):] if "<body" in low else page
     for m in CONTENT_IMG.finditer(body):
         u = urllib.parse.urljoin(page_url, html.unescape(m.group(1)))
-        if not u.startswith("https://") or NOT_FLYER.search(u):
+        if not u.startswith("https://") or NOT_FLYER.search(u) or u in out:
             continue
         sz = re.search(r"-(\d{2,4})x(\d{2,4})\.", u)
         if sz and min(int(sz.group(1)), int(sz.group(2))) < 300:
             continue
-        return u
-    return None
+        out.append(u)
+        if len(out) >= 6:
+            break
+    return out
+
+
+def og_image(page: str, page_url: str) -> str | None:
+    c = image_candidates(page, page_url)
+    return c[0] if c else None
 
 
 def enrich_images(events: list[dict], log: list[str]) -> None:

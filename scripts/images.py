@@ -160,6 +160,44 @@ def process(events: list[dict], fetch=download) -> dict:
     return {"stats": stats, "failed": failed, "generic": sorted(generic)}
 
 
+def find_flyers(events: list[dict], max_fetch: int = 250) -> str:
+    """Feesten zonder flyer (of met alleen een algemene clubafbeelding): zoek een afbeelding op de
+    officiële feest-, ticket- of organisatorpagina die niet bij veel andere feesten voorkomt."""
+    import datetime as dt
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import update
+    cache = json.loads(update.IMAGES.read_text()) if update.IMAGES.exists() else {}
+    retry = (dt.date.today() - dt.timedelta(days=14)).isoformat()
+    generic = generic_urls(events)
+    fetched = found = 0
+    for e in events:
+        src = source_of(e)
+        if src and src not in generic:
+            continue
+        pages = [x for x in (e.get("url"), e.get("tickets"), e.get("website")) if x and not update.AGG.search(x)]
+        for u in pages:
+            c = cache.get(u)
+            if c and c.get("v", 1) >= 3 and c.get("checked", "") >= retry:
+                cands = c.get("images") or []
+            else:
+                if fetched >= max_fetch or not update.allowed(u):
+                    continue
+                fetched += 1
+                try:
+                    cands = update.image_candidates(update.fetch(u), u)
+                except Exception:  # noqa: BLE001
+                    cands = []
+                cache[u] = {"images": cands, "image": cands[0] if cands else None, "checked": dt.date.today().isoformat(), "v": 3}
+            pick = next((i for i in cands if i not in generic), None)
+            if pick:
+                e["image"] = pick
+                e.pop("image_src", None)
+                found += 1
+                break
+    update.IMAGES.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    return f"Flyers gezocht: {found} gevonden ({fetched} pagina's bekeken)"
+
+
 def write_review(res: dict) -> None:
     s = res["stats"]
     lines = ["# Nakijken: afbeeldingen", "",
@@ -179,13 +217,7 @@ def write_review(res: dict) -> None:
 def main() -> int:
     data = json.loads(EVENTS.read_text())
     if "--zonder-zoeken" not in sys.argv:
-        # Feesten zonder afbeelding: zoek de og:image op de officiële feest-, ticket- of organisatorpagina.
-        sys.path.insert(0, str(Path(__file__).resolve().parent))
-        import update
-        log: list[str] = []
-        update.MAX_IMAGE_FETCHES = 250
-        update.enrich_images([e for e in data["events"] if not (e.get("image") or e.get("image_src"))], log)
-        print("\n".join(log))
+        print(find_flyers(data["events"]))
     res = process(data["events"])
     EVENTS.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write_review(res)

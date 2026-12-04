@@ -181,6 +181,8 @@ function dd(open){
 }
 function panel(open){
   $('fpanel').hidden=!open;$('fBtn').setAttribute('aria-expanded',open);if(!open)dd(false);
+  /* mobiel: zet de filterbalk bovenaan zodat het hele menu en de knop "Toon" in beeld zijn */
+  if(open&&matchMedia('(max-width:860px)').matches){const bar=$('agenda-bar');const y=bar.getBoundingClientRect().top+scrollY;if(Math.abs(scrollY-y)>2)scrollTo({top:y})}
 }
 function sync(list){
   $('q').value=st.q;
