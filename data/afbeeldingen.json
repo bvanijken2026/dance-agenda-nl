@@ -1,4 +1,36 @@
 {
+ "https://club.lofi.amsterdam/ts/wCHwGExZt3n6?s=HJqfHDkSjD5": {
+  "checked": "2026-12-04",
+  "image": "https://bash.social/images/website/bash-social-preview.png",
+  "images": [
+   "https://bash.social/images/website/bash-social-preview.png"
+  ],
+  "v": 3
+ },
+ "https://lofi-amsterdam.bash.social/ts/KgcH46tCl7jJ?s=HJqfHDkSjD5": {
+  "checked": "2026-12-04",
+  "image": "https://bash.social/images/website/bash-social-preview.png",
+  "images": [
+   "https://bash.social/images/website/bash-social-preview.png"
+  ],
+  "v": 3
+ },
+ "https://lofi-amsterdam.bash.social/ts/l4WTaN1uomUj?s=HJqfHDkSjD5": {
+  "checked": "2026-12-04",
+  "image": "https://bash.social/images/website/bash-social-preview.png",
+  "images": [
+   "https://bash.social/images/website/bash-social-preview.png"
+  ],
+  "v": 3
+ },
+ "https://lofi.amsterdam/": {
+  "checked": "2026-12-04",
+  "image": "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg",
+  "images": [
+   "https://lofi.amsterdam/app/uploads/2022/03/Lofi-SEO.jpg"
+  ],
+  "v": 3
+ },
  "https://luminosity-events.nl": {
   "checked": "2026-12-04",
   "image": "https://www-static.luminosity-events.nl/wp-content/uploads/2026/10/lumi-club-pic-2-768x512.jpg?media=1796140014",
@@ -82,61 +114,241 @@
  "https://shop.tickets.cm.com/f95c8259-9001-f038-b0ab-c6da94b7957c": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/3q2654f9": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/5cs87we3": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/5cwxnuq7": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/8qdcmxz9": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/8yusgyby": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/cre775nu": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/ewyqa3x4": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/fxw5jzeb": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/gkys9jf2": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/masq876n": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/r5fg2fyq": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/sucscd6q": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/tt9czr8m": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/u2u7fj66": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/vkdb7wst": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/ygx3ed3c": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
+ },
+ "https://weeztix.shop/zatnq2yb": {
+  "checked": "2026-12-04",
+  "image": null,
+  "images": [],
+  "v": 3
  },
  "https://westweelde.nl/events/fun-house-x-mas-edition-2026-2026-12-19": {
   "checked": "2026-12-04",
   "image": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-  "v": 2
+  "images": [
+   "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+  ],
+  "v": 3
  },
  "https://westweelde.nl/events/markus-schulz-open-to-close-2027-01-29": {
   "checked": "2026-12-04",
   "image": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-  "v": 2
+  "images": [
+   "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+  ],
+  "v": 3
  },
  "https://westweelde.nl/events/tranceheaven-2027-03-20": {
   "checked": "2026-12-04",
   "image": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
-  "v": 2
+  "images": [
+   "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80",
+   "https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80"
+  ],
+  "v": 3
  },
  "https://wijzijntegendraads.nl": {
   "checked": "2026-12-04",
   "image": "https://wijzijntegendraads.nl/wp-content/uploads/tegendraads-e1779971697757.png",
   "v": 2
  },
+ "https://www.awakenings.com/en/events/2026/12/awakenings-exo-colombia/375067/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/AW-INTERNATIONAL-25IBIZA-1-still_0492_RGB.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20261022_0454_AWAKENINGS_JORDYBRADA_6048.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20261024_Awakenings_BramvBerg_60.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb21-byday/402210/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/ElskeNissen_Awakenings_25102026_183950.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/ElskeNissen_Awakenings_25102026_172740.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.awakenings.com/en/events/2027/05/awakenings-upclose-2027/396040/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_580x326_crop_center-center_none/ElskeNissen_Upclose_260516_183057.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20260516_1641_AWAKENINGS_BRADAMEDIA_2983.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/2026-05-16-Awakenings-UPCLOSE-Stef-van-Oosterhout-live-138.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/2026-05-16-Awakenings-UPCLOSE-Stef-van-Oosterhout-live-98_2026-05-20-095904_bntv.jpg"
+  ],
+  "v": 3
+ },
+ "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/": {
+  "checked": "2026-12-04",
+  "image": "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+  "images": [
+   "https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_580x326_crop_center-center_none/Screenshot-2026-07-20-at-12.29.56.png",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20260712_1921_AWAKENINGS_JORDYBRADA_1996.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/TB_AwakeningsFestival2026_LowRes2770.jpg",
+   "https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20260712_2141_AWAKE_IANMOERINGS_7113.jpg"
+  ],
+  "v": 3
+ },
  "https://www.draaimolen.nu": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.mysteryland.nl/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.was030.nl/event/fluid-12/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.was030.nl/event/orbit-festival-2027/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.was030.nl/event/was-nye2026/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.was030.nl/event/was-palms-trax/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  },
  "https://www.was030.nl/event/was-x-hiss-hertz-3/": {
   "checked": "2026-12-04",
   "image": null,
-  "v": 2
+  "images": [],
+  "v": 3
  }
 }
