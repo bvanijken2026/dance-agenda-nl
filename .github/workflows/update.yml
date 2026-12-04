@@ -33,6 +33,9 @@ jobs:
         run: python scripts/update.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Website-bouw testen
         run: python scripts/build_site.py
+      - name: Resultaat tonen (alleen testruns)
+        if: github.ref != 'refs/heads/main'
+        run: python -c "import json;print('EVENTS_JSON '+json.dumps(json.load(open('site/events.json')),ensure_ascii=False,separators=(',',':')))"
       - name: Diagnose bewaren (alleen testruns)
         if: github.ref != 'refs/heads/main'
         uses: actions/upload-artifact@v4
