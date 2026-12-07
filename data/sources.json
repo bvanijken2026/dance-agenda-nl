@@ -11,7 +11,8 @@
     "house"
    ],
    "actief": true,
-   "soort": "club"
+   "soort": "club",
+   "detail_patroon": "^/\\d{2}-(jan|feb|mrt|apr|mei|jun|jul|aug|sep|okt|nov|dec)-[a-z0-9-]+/?$"
   },
   {
    "naam": "Shelter",
@@ -72,7 +73,7 @@
   },
   {
    "naam": "BASIS",
-   "url": "https://basisutrecht.nl/",
+   "url": "https://clubbasis.nl/",
    "stad": "Utrecht",
    "dance_only": true,
    "genres": [
@@ -122,7 +123,7 @@
   },
   {
    "naam": "Verknipt",
-   "url": "https://verknipt.com/",
+   "url": "https://www.verknipt.org/",
    "stad": null,
    "dance_only": true,
    "genres": [

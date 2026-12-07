@@ -32,7 +32,7 @@ REPORT = ROOT / "data" / "laatste-run.md"
 
 USER_AGENT = "DanceAgendaNL/1.0 (+https://github.com/bvanijken2026/dance-agenda-nl)"
 DELAY = 2.0  # seconden tussen verzoeken naar dezelfde site
-MAX_DETAIL_PAGES = 20  # per bron, als de agenda zelf geen eventdata bevat
+MAX_DETAIL_PAGES = 40  # per bron, als de agenda zelf geen eventdata bevat
 KEEP_DAYS = 28
 AGG = re.compile(r"djguide\.nl|technoairlines\.com|podiuminfo\.nl|festivalinfo\.nl|rts\.fm|trance-family\.com|partyflock\.nl|ra\.co/|residentadvisor")
 ARCHIVE = DATA / "archief.json"  # voorbije feesten: hun pagina blijft bestaan
@@ -259,6 +259,9 @@ def date_from_url(url: str) -> str | None:
     m = re.search(r"(?<!\d)(\d{1,2})-" + _MON + r"-(20\d{2})", path)
     if m:
         return _valid(int(m.group(3)), MONTHS[m.group(2)[:3]], int(m.group(1)))
+    m = re.match(r"/(\d{1,2})-" + _MON.replace("[a-z]*\\.?", "") + r"-", path)  # /05-dec-feestnaam/ (Thuishaven)
+    if m:
+        return _infer_year(MONTHS[m.group(2)[:3]], int(m.group(1)), dt.date.today())
     return None
 
 
