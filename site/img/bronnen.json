@@ -71,6 +71,15 @@
   "ow": 1440,
   "src": "https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp"
  },
+ "2026-12-19-funhousexmasedition2026": {
+  "av": 2,
+  "flags": [
+   "tekst"
+  ],
+  "oh": 628,
+  "ow": 1280,
+  "src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
+ },
  "2026-12-19-hiddengardenpresentsjori": {
   "av": 2,
   "flags": [],
@@ -171,6 +180,15 @@
   "ow": 2048,
   "src": "https://thuishaven.nl/wp-content/uploads/2026/11/17-JAN-2026_POST-scaled.jpg"
  },
+ "2027-01-29-luminositypresentsmarkus": {
+  "av": 2,
+  "flags": [
+   "tekst"
+  ],
+  "oh": 628,
+  "ow": 1280,
+  "src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
+ },
  "2027-01-30-analog": {
   "av": 2,
   "flags": [],
@@ -268,6 +286,15 @@
   "oh": 800,
   "ow": 800,
   "src": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2026/11/2027-03-19-Teletech-Eindhoven-Yoshiko-ANL-Recovered-Square-1024x1024.png"
+ },
+ "2027-03-20-tranceheaven": {
+  "av": 2,
+  "flags": [
+   "tekst"
+  ],
+  "oh": 628,
+  "ow": 1280,
+  "src": "https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80"
  },
  "2027-03-26-dgtl": {
   "av": 2,
@@ -531,13 +558,6 @@
   "oh": 615,
   "ow": 1033,
   "src": "https://toekomstmuziek.nl/wp-content/plugins/under-construction-page/themes/windmill/windmill.png"
- },
- "locatie-westweelde": {
-  "av": 2,
-  "flags": [],
-  "oh": 1371,
-  "ow": 1920,
-  "src": "https://cdn.sanity.io/images/qcf0k7mi/production/00cf41fee16a205047bf447bfa0a2e1f51aef326-770x550.jpg?w=1920&q=90"
  },
  "locatie-wibar": {
   "av": 2,
