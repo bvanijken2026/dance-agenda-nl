@@ -61,6 +61,8 @@ class T(unittest.TestCase):
         self.assertEqual(m["a"]["end"], "2027-02-21")
         a = {"start": "2027-06-24", "end": "2027-06-27", "name": "Luminosity Beach Festival: 20 Years", "venue": "Bernie's"}
         self.assertTrue(same_party(a, {"start": "2027-06-27", "name": "Beach Festival", "source": "Luminosity"}))
+        ade = {"start": "2027-10-20", "end": "2027-10-24", "name": "Amsterdam Dance Event (ADE)", "venue": None}
+        self.assertFalse(same_party(ade, {"start": "2027-10-22", "name": "This Is Trance ADE Day", "source": "Luminosity"}))
 
     def test_finalize(self):
         src = {"naam": "Toffler", "dance_only": True, "genres": ["techno"]}

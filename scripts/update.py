@@ -694,7 +694,8 @@ def same_party(a: dict, b: dict) -> bool:
         return bool(shared) and len(shared) >= max(1, min(len(wa), len(wb)) // 2)
     ea = dt.date.fromisoformat(a.get("end") or a["start"])
     eb = dt.date.fromisoformat(b.get("end") or b["start"])
-    if shared and (da <= db <= ea or db <= da <= eb):  # valt binnen een meerdaags festival
+    inside = (da <= db <= ea and (ea - da).days <= 3) or (db <= da <= eb and (eb - db).days <= 3)
+    if shared and inside and len(shared) / max(1, min(len(wa), len(wb))) >= 0.5:  # valt binnen een meerdaags festival
         return True
     near = abs((da - db).days) <= 1 and (a.get("festival") or b.get("festival") or a.get("end") or b.get("end"))
     return bool(near) and len(shared) / max(1, len(wa | wb)) >= 0.4
