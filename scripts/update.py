@@ -567,7 +567,7 @@ def _words(s: str) -> set[str]:
 
 
 STOP = {"the", "and", "with", "presents", "pres", "festival", "edition", "editie", "live", "night", "nacht", "x", "feat", "all", "long",
-        "day", "dag", "open", "close", "indoor", "outdoor", "club", "party", "afterparty", "more", "2026", "2027", "2028", "new", "years", "year", "nye", "eve"}
+        "day", "dag", "open", "close", "indoor", "outdoor", "club", "party", "afterparty", "more", "kingsday", "koningsdag", "kingsnight", "koningsnacht", "2026", "2027", "2028", "new", "years", "year", "nye", "eve"}
 
 
 def same_party(a: dict, b: dict) -> bool:
