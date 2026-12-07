@@ -513,6 +513,11 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
             genres, sure = list(src.get("genres") or []), False
         else:
             return None
+    if re.search(r"\bnye\b|new year'?s eve|oudejaars", raw["name"], re.I) and raw["start"][5:] not in ("12-31", "01-01"):
+        y = re.search(r"\b(20\d\d)\b", raw["name"])
+        if not y:
+            return None  # oudejaarsfeest met een onbetrouwbare datum
+        raw = {**raw, "start": f"{y.group(1)}-12-31", "end": None}
     end = raw.get("end") if raw.get("end") and raw.get("end") > raw["start"] else None
     if end and (dt.date.fromisoformat(end) - dt.date.fromisoformat(raw["start"])).days == 1 \
             and (raw.get("time_end") or "23:59") < "12:00":
@@ -659,7 +664,8 @@ def main() -> int:
     if OUT.exists():
         for e in json.loads(OUT.read_text()).get("events", []):
             if e.get("source") != "handmatig" and (e.get("end") or e["start"]) >= today and e.get("last_seen", "") >= cutoff:
-                merged.setdefault(key_of(e), e)
+                if not any(m.get("source") == "handmatig" and same_party(m, e) for m in merged.values()):
+                    merged.setdefault(key_of(e), e)
 
     # 3. Nieuwe run.
     new = 0
