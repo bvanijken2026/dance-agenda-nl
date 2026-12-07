@@ -2,10 +2,10 @@
 
 Alle 137 feesten hebben een beeld. Per soort:
 
-- flyer: 63 (46%)
+- flyer: 60 (44%)
 - festival: 5 (4%)
-- organisator: 5 (4%)
-- locatie: 36 (26%)
+- organisator: 6 (4%)
+- locatie: 38 (28%)
 - gegenereerd: 28 (20%)
 
 ## Afgekeurd als flyer of verplaatst
@@ -16,9 +16,12 @@ op festival, organisator, locatie of de gegenereerde posterkaart.
 | Feest | Beeld en reden |
 |---|---|
 | Awakenings EXO (`2026-12-04-awakeningsexo`) | https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png · algemeen beeld van Awakenings, geen flyer |
+| Fun House X-mas edition 2026 (`2026-12-19-funhousexmasedition2026`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · algemeen beeld (bij 3+ feesten) van een andere partij, niet gebruikt |
 | Paradigm NYE (`2026-12-31-paradigmnye`) | https://paradigm050.com/wp-content/uploads/2026/10/ParadigmNYE27_FB-Banner-scaled.jpg · foto van de locatie, geen flyer |
+| Luminosity presents Markus Schulz (open to close) (`2027-01-29-luminositypresentsmarkus`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · algemeen beeld (bij 3+ feesten) van een andere partij, niet gebruikt |
 | AWAKENINGS WEEKENDER (`2027-02-20-awakeningsweekender`) | https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png · algemeen beeld van Awakenings, geen flyer |
 | AWAKENINGS WEEKENDER (`2027-02-21-awakeningsweekender`) | https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png · algemeen beeld van Awakenings, geen flyer |
+| Tranceheaven (`2027-03-20-tranceheaven`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · algemeen beeld (bij 3+ feesten) van een andere partij, niet gebruikt |
 | Awakenings Upclose (`2027-05-15-awakeningsupclose`) | https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png · algemeen beeld van Awakenings, geen flyer |
 | Awakenings Festival (`2027-07-09-awakeningsfestival`) | https://assets.awakenings.com/images/transforms/_1200x630_crop_center-center_none/awakenings_website_facebook.png · algemeen beeld van Awakenings, geen flyer |
 | Awakenings EXO (`2026-12-04-awakeningsexo`) | https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png · logo |
@@ -27,9 +30,9 @@ op festival, organisator, locatie of de gegenereerde posterkaart.
 | Indruipen x Zwolle (`2026-12-05-indruipenxzwolle`) | https://hedon-zwolle.nl/media/Banner%20(1).png?ranchor=center&rmode=crop&format=webp · bestand te groot |
 | Indruipen x Zwolle (`2026-12-05-indruipenxzwolle`) | https://hedon-zwolle.nl/media/DEEP-HEADER-2026.jpg?height=500&width=500&ranchor=left&format=webp&scale=both · smaller dan 600px (500px) |
 | Colorado goes On Trail (`2026-12-19-coloradogoesontrail`) | https://inter-city.nl/media/pages/events/colorado-goes-on-trail/ede55cfc48-1791905612/cc_lineup_1080x1440.webp · vooral tekst (line-up): alleen op de feestpagina |
-| Fun House X-mas edition 2026 (`2026-12-19-funhousexmasedition2026`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · vooral tekst (line-up): alleen op de feestpagina |
+| Fun House X-mas edition 2026 (`2026-12-19-funhousexmasedition2026`) | https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80 · logo |
 | Free Your Mind x Teletech NYE (`2026-12-31-freeyourmindxteletechnye`) | https://www.afaslive.nl/files/Agenda/2026/december/_1200x630_crop_center-center_none/teletecht-fym-new-years-even-and-day.jpg · vooral tekst (line-up): alleen op de feestpagina |
-| Luminosity presents Markus Schulz (open to close) (`2027-01-29-luminositypresentsmarkus`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · vooral tekst (line-up): alleen op de feestpagina |
+| Luminosity presents Markus Schulz (open to close) (`2027-01-29-luminositypresentsmarkus`) | https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80 · logo |
 | Agrio Club (`2027-01-31-agrioclub`) | https://bash.social/images/website/bash-social-preview.png · logo |
 | Contrarium Club show w/ BSS, Benny Rodrigues, HAAi b2b Young Marco, MAKAM (`2027-02-07-contrariumclubshowwbssbe`) | https://bash.social/images/website/bash-social-preview.png · logo |
 | The Blessed Madonna (`2027-02-13-theblessedmadonna`) | https://bash.social/images/website/bash-social-preview.png · logo |
@@ -39,7 +42,7 @@ op festival, organisator, locatie of de gegenereerde posterkaart.
 | AWAKENINGS WEEKENDER (`2027-02-21-awakeningsweekender`) | https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png · logo |
 | AWAKENINGS WEEKENDER (`2027-02-21-awakeningsweekender`) | https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/ElskeNissen_Awakenings_25102026_183950.jpg · smaller dan 600px (285px) |
 | AWAKENINGS WEEKENDER (`2027-02-21-awakeningsweekender`) | https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/ElskeNissen_Awakenings_25102026_172740.jpg · smaller dan 600px (285px) |
-| Tranceheaven (`2027-03-20-tranceheaven`) | https://cdn.sanity.io/images/qcf0k7mi/production/48bcefd2f05d2075e59c5178cac042fe62133805-1280x628.webp?w=1280&q=80 · vooral tekst (line-up): alleen op de feestpagina |
+| Tranceheaven (`2027-03-20-tranceheaven`) | https://cdn.sanity.io/images/qcf0k7mi/production/3a8894e2cba8829143bd9c1572c680d42a5ce191-768x576.jpg?w=1280&q=80 · logo |
 | Awakenings Upclose (`2027-05-15-awakeningsupclose`) | https://assets.awakenings.com/images/transforms/_1024x512_crop_center-center_none/awakenings_website_facebook.png · logo |
 | Awakenings Upclose (`2027-05-15-awakeningsupclose`) | https://assets.awakenings.com/images/transforms/blocks/_580x326_crop_center-center_none/ElskeNissen_Upclose_260516_183057.jpg · smaller dan 600px (580px) |
 | Awakenings Upclose (`2027-05-15-awakeningsupclose`) | https://assets.awakenings.com/images/transforms/blocks/_285x411_crop_center-center_none/20260516_1641_AWAKENINGS_BRADAMEDIA_2983.jpg · smaller dan 600px (285px) |
@@ -55,10 +58,6 @@ op festival, organisator, locatie of de gegenereerde posterkaart.
 | Feest of bron | Bron en fout |
 |---|---|
 | Hedon (`locatie-hedon`) | https://www.hedon-zwolle.nl/media/uploads/Hedon_RaymondvanOlpen.jpg · HTTP Error 404: Not Found |
-| Brabanthallen (`locatie-brabanthallen`) | https://www.brabanthallen.nl/wp-content/uploads/2024/05/MagrietWinterfair_Brabanthallen_1200630.jpg · geen afbeelding (text/html) |
-| Brabanthallen (`locatie-brabanthallen`) | https://www.brabanthallen.nl/wp-content/uploads/2024/05/ShowUP_Brabanthallen_708x708.jpg · geen afbeelding (text/html) |
-| Brabanthallen (`locatie-brabanthallen`) | https://www.brabanthallen.nl/wp-content/uploads/2024/04/mainstage-636x392.webp · geen afbeelding (text/html) |
-| Brabanthallen (`locatie-brabanthallen`) | https://www.brabanthallen.nl/wp-content/uploads/2024/04/1931-congrescentrum-636x392.webp · geen afbeelding (text/html) |
 
 ## Genre onzeker
 
