@@ -354,12 +354,15 @@ DETAIL_RE = r"/(event|events|agenda|programma|program|tickets?|concert|party|eve
 def detail_links(page: str, page_url: str, pattern: str | None = None) -> list[str]:
     p = _PageParser()
     p.feed(page)
-    host = urllib.parse.urlsplit(page_url).netloc
+    def bare(h: str) -> str:
+        return h.lower().removeprefix("www.")
+
+    host = bare(urllib.parse.urlsplit(page_url).netloc)
     out, seen = [], set()
     for href in p.links:
         u = urllib.parse.urljoin(page_url, href).split("#")[0]
         s = urllib.parse.urlsplit(u)
-        if s.netloc != host or u in seen or u.rstrip("/") == page_url.rstrip("/"):
+        if bare(s.netloc) != host or u in seen or u.rstrip("/") == page_url.rstrip("/"):
             continue
         if re.search(r"/(archive|archief|nieuws|news|category|tag)\b", s.path, re.I):
             continue
