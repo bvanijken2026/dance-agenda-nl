@@ -319,6 +319,7 @@ def event_from_html(page: str, page_url: str, today: dt.date | None = None) -> d
         h1 = re.search(r"(?is)<h1[^>]*>(.*?)</h1>", page)
         h1 = html.unescape(re.sub(r"<[^>]+>", " ", h1.group(1))).strip() if h1 else ""
         title = re.sub(r"\s+", " ", h1) if h1 and slug(h1) != slug(site) else title_from_url(page_url, site)
+    title = re.sub(r"^\d{1,2}\s+[A-Za-z]{3}\.?\s*[|:–-]\s*", "", title)  # '13 DEC | Thuishaven w/ ...'
     if not title or len(title) > 140:
         return None
     text = visible_text(page)
