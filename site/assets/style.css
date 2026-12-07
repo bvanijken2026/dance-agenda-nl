@@ -513,3 +513,36 @@ html.noscroll,html.noscroll body{overflow:hidden}
 .collage.n3 .fly.f0{left:0;top:18%}.collage.n3 .fly.f1{left:32%;top:4%;z-index:3}.collage.n3 .fly.f2{left:64%;right:auto;top:20%}
 @media(max-width:899px){.collage{max-width:400px;aspect-ratio:1/1}}
 @media(max-width:860px){body[data-home="1"] .fcount{display:flex;font-size:14px}}
+/* ===== v9: staande flyers heel, labels onder de club, stadstegels met foto, kapotte beelden ===== */
+/* staande flyer: helemaal zichtbaar, op een vervaagde, ingezoomde versie van zichzelf */
+.fit{position:absolute;inset:0;overflow:hidden;display:block;background:#111}
+.fit .fbg{position:absolute;inset:-8%;width:116%;height:116%;object-fit:cover;filter:blur(18px) brightness(.7) saturate(1.2)}
+.fit .ffg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
+.eimg .fit img{position:absolute}
+.ecard .eimg{aspect-ratio:4/5}
+/* lijst: genrelabel onder de club (mobiel), rechts op brede schermen */
+.lrow .rtags{display:none}
+@media(max-width:600px){
+  .lrow,.lrow.has-t{grid-template-columns:48px minmax(0,1fr) auto}
+  .lrow .side .tag{display:none}
+  .lrow .rtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .lrow .rtags .tag{font-size:12px}
+}
+/* stadstegels met een foto van een club */
+.ctile{position:relative;overflow:hidden;min-height:150px;justify-content:flex-end}
+.ctile.hasimg{color:#fff;border:0;background:#1e1f21}
+.ctile.hasimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.ctile.hasimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.72))}
+.ctile.hasimg:hover img{transform:scale(1.05)}
+.ct-in{position:relative;z-index:1;display:flex;flex-direction:column;gap:4px}
+.ctile.hasimg small{color:#fff;opacity:.9}
+@media(min-width:900px){.ctile{min-height:180px}}
+/* afbeelding laadt niet: gegenereerde poster in plaats van een kapot-icoon */
+.th.noimg,.eimg.noimg,.soundcard.noimg{background:linear-gradient(155deg,var(--c,#555),color-mix(in srgb,var(--c,#555) 55%,#101012) 62%,#0d0d0f)}
+.th.noimg::after{content:attr(data-i);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font:800 18px/1 'Inter Tight',Inter,sans-serif}
+.eimg.noimg::after{content:attr(data-n);position:absolute;left:0;right:0;bottom:0;padding:7%;color:#fff;font:700 clamp(18px,4vw,26px)/1.1 'Inter Tight',Inter,sans-serif;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ctile.noimg{color:var(--ink);background:#fff;border:1px solid var(--line)}
+.ctile.noimg::after{display:none}
+.ctile.noimg small{color:var(--mute)}
+.fit.noimg{background:transparent}
+.noimg .fit{display:none}

@@ -520,7 +520,7 @@ def find_images(events: list[dict], max_fetch: int = 250) -> str:
 def write_review(res: dict, events: list[dict]) -> None:
     s = res["stats"]
     n = s["feesten"] or 1
-    lines = ["# Nakijken: afbeeldingen", "",
+    lines = ["# Nakijken: afbeeldingen en genres", "",
              f"Alle {s['feesten']} feesten hebben een beeld. Per soort:", ""]
     lines += [f"- {t}: {s[t]} ({round(100 * s[t] / n)}%)" for t in TYPES]
     lines.append("")
@@ -534,6 +534,15 @@ def write_review(res: dict, events: list[dict]) -> None:
     if res["failed"]:
         lines += ["## Mislukte downloads", "", "| Feest of bron | Bron en fout |", "|---|---|"]
         lines += [f"| {nm} (`{i}`) | {err.replace('|', '/')} |" for i, nm, err in res["failed"]]
+        lines.append("")
+    twijfel = [e for e in events if e.get("genre_zeker") is False]
+    if twijfel:
+        lines += ["## Genre onzeker", "",
+                  "Het genre komt van de club of organisator (genres in data/sources.json) en daarna van de artiesten",
+                  "(data/artiesten.json). Bij deze feesten gaf dat geen zeker antwoord. Klopt het niet? Zet het id in",
+                  "data/overrides.json onder 'correcties' (bijv. {\"genres\": [\"house\"]}) of onder 'verbergen'.", "",
+                  "| Feest | Bron | Genre nu |", "|---|---|---|"]
+        lines += [f"| {e['name'].replace('|', '/')} (`{e['id']}`) | {e.get('source') or ''} | {', '.join(e.get('genres') or [])} |" for e in twijfel]
         lines.append("")
     gen = [e for e in events if e.get("image_type") == "gegenereerd"]
     if gen:

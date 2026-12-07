@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from genres import classify, province  # noqa: E402
-from update import events_from_jsonld, finalize  # noqa: E402
+from update import details_from_page, events_from_jsonld, finalize, merge_multiday, same_party  # noqa: E402
 
 PAGE = """<html><head>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
@@ -48,13 +48,38 @@ class T(unittest.TestCase):
         self.assertEqual(province("'s-Hertogenbosch"), "Noord-Brabant")
         self.assertEqual(province("Antwerpen"), "Onbekend")
 
+    def test_details_and_merge(self):
+        page = "<html><head><meta property='og:description' content='Een lange nacht techno in de oude fabriek met vrienden.'></head>" \
+               "<body><p>Zaterdag 23:00 - 06:00</p><p>Tickets vanaf € 24,50</p><p>Line-up: DVS1, Anfisa Letyago, Polar</p></body></html>"
+        d = details_from_page(page, "https://weeztix.shop/x", {"start": "2027-02-06"})
+        self.assertEqual((d["time_start"], d["time_end"], d["price"]), ("23:00", "06:00", "€24,50"))
+        self.assertEqual(d["lineup"], ["DVS1", "Anfisa Letyago", "Polar"])
+        evs = {"a": {"start": "2027-02-20", "name": "AWAKENINGS WEEKENDER", "source": "Awakenings"},
+               "b": {"start": "2027-02-21", "name": "AWAKENINGS WEEKENDER", "source": "Awakenings"}}
+        m = merge_multiday(evs)
+        self.assertEqual(len(m), 1)
+        self.assertEqual(m["a"]["end"], "2027-02-21")
+        a = {"start": "2027-06-24", "end": "2027-06-27", "name": "Luminosity Beach Festival: 20 Years", "venue": "Bernie's"}
+        self.assertTrue(same_party(a, {"start": "2027-06-27", "name": "Beach Festival", "source": "Luminosity"}))
+
     def test_finalize(self):
         src = {"naam": "Toffler", "dance_only": True, "genres": ["techno"]}
         raw = {"name": "Zaterdagnacht", "start": "2027-03-05", "end": None, "venue": "Toffler",
                "city": "Rotterdam", "url": "u", "text": "", "source": "Toffler"}
         ev = finalize(raw, src, "2026-12-01", "now")
         self.assertEqual(ev["genres"], ["techno"])
-        self.assertFalse(ev["genre_zeker"])
+        self.assertTrue(ev["genre_zeker"])  # club met één genre bepaalt het genre
+        lofi = {"naam": "Lofi", "dance_only": True, "genres": ["techno", "house"], "soort": "club"}
+        ev = finalize({**raw, "name": "Kerri Chandler [extended set]", "lineup": []}, lofi, "2026-12-01", "now")
+        self.assertEqual((ev["genres"], ev["genre_zeker"]), (["house"], True))  # daarna de artiesten
+        ev = finalize({**raw, "name": "Winterbloesem"}, lofi, "2026-12-01", "now")
+        self.assertFalse(ev["genre_zeker"])  # twee mogelijke genres, geen bekende artiest: nakijken
+        org = {"naam": "Luminosity", "dance_only": True, "genres": ["trance"], "soort": "organisator"}
+        ev = finalize({**raw, "name": "Beach Festival", "venue": "Luminosity", "url": "https://luminosity-events.nl/"}, org, "2026-12-01", "now")
+        self.assertIsNone(ev["venue"])  # organisator is geen locatie
+        ev = finalize({**raw, "url": "https://lofi.amsterdam/", "website": "https://lofi.amsterdam/", "tickets": "https://weeztix.shop/x"},
+                      lofi, "2026-12-01", "now")
+        self.assertEqual((ev["url"], ev.get("website")), ("https://weeztix.shop/x", None))  # eigen pagina, geen homepage
         venue = {"naam": "Ahoy", "dance_only": False}
         self.assertIsNone(finalize({**raw, "name": "Kerstconcert"}, venue, "2026-12-01", "now"))
         self.assertIsNone(finalize(raw, src, "2027-04-01", "now"))  # voorbij

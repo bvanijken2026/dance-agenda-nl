@@ -44,7 +44,7 @@ DETAIL_FIELDS = ("url", "ticketswap", "time_start", "time_end", "address", "tick
                  "instagram", "website", "description", "timetable", "age", "sold_out")  # gescrapete feesten die niet meer gezien zijn, zo lang bewaren
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from genres import classify, classify_strict, province  # noqa: E402
+from genres import artist_genres, classify, classify_strict, province  # noqa: E402
 
 
 # ---------------------------------------------------------------- ophalen
@@ -327,7 +327,10 @@ def event_from_html(page: str, page_url: str, today: dt.date | None = None) -> d
         or re.search(r'<time[^>]+datetime=["\'](\d{4}-\d{2}-\d{2}[^"\']*)', page, re.I) \
         or re.search(r'property=["\']event:start_time["\'][^>]+content=["\']([^"\']+)', page, re.I)
     start = _date(m.group(1)) if m else None
-    start = start or date_from_url(page_url) or date_from_text(text[:4000], today)
+    via = "pagina" if start else "url"
+    start = start or date_from_url(page_url)
+    if not start:
+        via, start = "tekst", date_from_text(text[:4000], today)
     if not start:
         return None
     tm = re.search(r"(?<!\d)([01]?\d|2[0-3])[:.]([0-5]\d)\s*(?:-|–|tot|to|till|until)\s*([01]?\d|2[0-3])[:.]([0-5]\d)", text[:6000])
@@ -342,7 +345,7 @@ def event_from_html(page: str, page_url: str, today: dt.date | None = None) -> d
         "sold_out": bool(re.search(r"\b(uitverkocht|sold out)\b", text[:4000], re.I)),
         "lineup": [], "image": urllib.parse.urljoin(page_url, image) if image else None,
         "instagram": None, "description": desc[:700] or None,
-        "text": " ".join([desc[:600], text[:1500]]), "guessed": True,
+        "text": " ".join([desc[:600], text[:1500]]), "guessed": True, "date_via": via,
     }
 
 
@@ -369,7 +372,7 @@ def events_from_tribe(data: dict) -> list[dict]:
 DETAIL_RE = r"/(event|events|agenda|programma|program|tickets?|concert|party|evenement|club|voorstelling)/[^/?]+"
 
 
-def detail_links(page: str, page_url: str, pattern: str | None = None) -> list[str]:
+def detail_links(page: str, page_url: str, pattern: str | None = None, dance_first: bool = False) -> list[str]:
     p = _PageParser()
     p.feed(page)
     def bare(h: str) -> str:
@@ -387,7 +390,38 @@ def detail_links(page: str, page_url: str, pattern: str | None = None) -> list[s
         if re.search(pattern or DETAIL_RE, s.path, re.I):
             seen.add(u)
             out.append(u)
+    if dance_first:  # gemengde zaal: eerst de links die naar een dancefeest klinken
+        out.sort(key=lambda u: not DANCE_HINT.search(urllib.parse.urlsplit(u).path))
     return out[:MAX_DETAIL_PAGES]
+
+
+DANCE_HINT = re.compile(r"techno|house|trance|rave|club|night|nacht|dance|dj|b2b|all-night|allnight|extended|"
+                        r"awakenings|verknipt|dekmantel|monday|tuesday|vroegzat|kiss-all|hardgroove|bounce", re.I)
+
+
+def link_dates(page: str, links: list[str], today: dt.date) -> dict[str, str]:
+    """Datum die op de agendapagina naast de link staat (bijv. '11 / December, 2026' bij Garage Noord)."""
+    out = {}
+    for u in links:
+        path = urllib.parse.urlsplit(u).path
+        i = page.find(path + '"') if path + '"' in page else page.find(path)
+        if i < 0:
+            continue
+        before = visible_text(page[max(0, i - 900):i])[-220:]
+        after = visible_text(page[i:i + 700])[:220]
+        hits = [m for m in re.finditer(r"(?<!\d)(\d{1,2})\s*/?\s*" + _MON + r",?\s*(20\d{2})?", before.lower())]
+        d = None
+        if hits:
+            d = date_from_text(hits[-1].group(0).replace("/", " ").replace(",", " "), today)
+        d = d or date_from_text(after, today)
+        if not d:  # 'FRI 11.12' (RADION): dag.maand zonder jaar
+            m = list(re.finditer(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?![\d.])", before))
+            m = m[-1] if m else re.search(r"(?<![\d.])(\d{1,2})\.(\d{1,2})(?![\d.])", after)
+            if m and 1 <= int(m.group(2)) <= 12:
+                d = _infer_year(int(m.group(2)), int(m.group(1)), today)
+        if d:
+            out[u] = d
+    return out
 
 
 def scrape_source(src: dict, log: list[str]) -> list[dict]:
@@ -416,7 +450,9 @@ def scrape_source(src: dict, log: list[str]) -> list[dict]:
     if not events:
         via = "detailpagina's"
         guessed = 0
-        for link in detail_links(page, url, src.get("detail_patroon")):
+        links = detail_links(page, url, src.get("detail_patroon"), dance_first=not src.get("dance_only"))
+        hints = link_dates(page, links, dt.date.today())
+        for link in links:
             if not allowed(link):
                 continue
             try:
@@ -426,15 +462,18 @@ def scrape_source(src: dict, log: list[str]) -> list[dict]:
             found = events_from_jsonld(detail, link)
             if not found:
                 ev = event_from_html(detail, link)
+                if ev and ev.pop("date_via", "") == "tekst" and hints.get(link):
+                    ev["start"] = hints[link]  # datum naast de link op de agenda is betrouwbaarder
+                    ev["date_via_agenda"] = True
                 found = [ev] if ev else []
                 guessed += len(found)
             events += found
         if guessed:
             via += f", {guessed} zonder eventgegevens"
-            dates = [e["start"] for e in events if e.get("guessed")]
+            dates = [e["start"] for e in events if e.get("guessed") and not e.get("date_via_agenda")]
             bad = {d for d in set(dates) if dates.count(d) >= 3}
             if bad:  # veel feesten op dezelfde datum: die datum komt van de pagina zelf, niet van het feest
-                events = [e for e in events if not (e.get("guessed") and e["start"] in bad)]
+                events = [e for e in events if not (e.get("guessed") and not e.get("date_via_agenda") and e["start"] in bad)]
                 via += f", {len(dates) - sum(1 for e in events if e.get('guessed'))} zonder betrouwbare datum overgeslagen"
     if not events and "tribe-events" in page:  # WordPress The Events Calendar heeft een openbare API
         api = urllib.parse.urljoin(url, "/wp-json/tribe/events/v1/events?per_page=50")
@@ -448,8 +487,11 @@ def scrape_source(src: dict, log: list[str]) -> list[dict]:
     for e in events:
         e["source"] = src["naam"]
         e["city"] = e.get("city") or src.get("stad")
+        e.pop("date_via_agenda", None)
+        e.pop("date_via", None)
         if e.pop("guessed", False):
-            e["venue"] = e.get("venue") or src["naam"]
+            if src.get("soort", "club") == "club":
+                e["venue"] = e.get("venue") or src["naam"]
             e["onzeker"] = True
             if not src.get("dance_only"):  # gemengde zaal: genre alleen uit titel en omschrijving
                 e["text"] = e.get("description") or ""
@@ -521,16 +563,11 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
     """Bepaal genre en regio. Geeft None als het geen house/hard house/trance/techno is."""
     if raw["name"].strip().lower() in JUNK_TITLES or abroad(raw):
         return None
-    if src and not src.get("dance_only"):
-        genres, sure = classify_strict(raw["name"], raw.get("text") or "")
-    else:
-        genres, sure = classify(f"{raw['name']} {raw.get('venue') or ''} {raw.get('text') or ''}")
-    sure = sure and not raw.get("onzeker")
+    genres, sure = decide_genre(raw, src)
     if not genres:
-        if src and src.get("dance_only") and genres is not None:
-            genres, sure = list(src.get("genres") or []), False
-        else:
-            return None
+        return None
+    raw = {**raw, "venue": None} if organiser_as_venue(raw.get("venue"), src) else raw
+    raw = own_page_links(raw, src)
     if re.search(r"\bnye\b|new year'?s eve|oudejaars", raw["name"], re.I) and raw["start"][5:] not in ("12-31", "01-01"):
         y = re.search(r"\b(20\d\d)\b", raw["name"])
         if not y:
@@ -552,6 +589,80 @@ def finalize(raw: dict, src: dict | None, today: str, now: str) -> dict | None:
         "url": raw.get("url"), "source": raw.get("source"), "last_seen": now,
         **{k: raw[k] for k in DETAIL_FIELDS if raw.get(k)},
     }
+
+
+def decide_genre(raw: dict, src: dict | None) -> tuple[list[str] | None, bool]:
+    """Genre in deze volgorde: genrewoord in de feestnaam, dan het genre van de club of organisator
+    (sources.json), dan de artiesten in de line-up. Onzeker (genre_zeker false) komt in nakijken.md."""
+    name, text, lineup = raw["name"], raw.get("text") or "", raw.get("lineup") or []
+    by_name, _ = classify(name)
+    if by_name is None:
+        return None, False  # hardstyle, hardcore enz. in de naam
+    by_artist = artist_genres(lineup, name, text)
+    src_genres = list((src or {}).get("genres") or [])
+    if by_name:
+        return by_name, True
+    if src_genres:  # club of organisator met een vast genre
+        both = [g for g in by_artist if g in src_genres]
+        if both:
+            return both, True
+        if by_artist:  # artiesten wijzen naar een ander genre dan de club: artiesten tellen, maar nakijken
+            return by_artist[:2], False
+        if src and not src.get("dance_only"):
+            strict, _ = classify_strict(name, text)
+            return (strict, False) if strict else (None, False)
+        return src_genres, len(src_genres) == 1
+    if src and not src.get("dance_only"):  # gemengde zaal zonder vast genre
+        strict, sure = classify_strict(name, text)
+        if strict is None and len(by_artist) and len(lineup) and not re.search(r"\b(band|live|concert|tour)\b", name, re.I):
+            return by_artist[:2], False
+        if not strict:
+            return None, False
+        sure = (sure or bool(set(strict) & set(by_artist))) and not raw.get("onzeker")
+        return strict, sure
+    found, sure = classify(f"{name} {raw.get('venue') or ''} {text}")
+    if by_artist and not found:
+        return by_artist[:2], False
+    if found and by_artist and set(found) & set(by_artist):
+        sure = True
+    return found, sure and not raw.get("onzeker")
+
+
+def organiser_as_venue(venue: str | None, src: dict | None) -> bool:
+    """'Luminosity' of 'Awakenings' als locatie: dat is de organisator, geen plek."""
+    if not venue or not src or src.get("soort", "club") == "club":
+        return False
+    names = {slug(src["naam"]), *(slug(a) for a in src.get("alias") or [])}
+    return slug(venue) in names
+
+
+def _is_home(u: str | None) -> bool:
+    return bool(u) and urllib.parse.urlsplit(u).path.strip("/") in ("", "events", "agenda", "program", "programma", "en", "nl")
+
+
+def own_page_links(raw: dict, src: dict | None) -> dict:
+    """Link nooit naar de homepage of agenda van de club als het feest een eigen (ticket)pagina heeft."""
+    raw = dict(raw)
+    for k in ("url", "website"):
+        if _is_home(raw.get(k)):
+            raw[k] = raw.get("tickets") if k == "url" else None
+    return raw
+
+
+def merge_multiday(events: dict[str, dict]) -> dict[str, dict]:
+    """'AWAKENINGS WEEKENDER' op 20 en 21 februari uit dezelfde bron: één meerdaags feest."""
+    out: dict[str, dict] = {}
+    for k, e in sorted(events.items(), key=lambda kv: kv[1]["start"]):
+        prev = next((p for p in out.values() if p.get("source") == e.get("source") and slug(p["name"]) == slug(e["name"])
+                     and 0 < (dt.date.fromisoformat(e["start"]) - dt.date.fromisoformat(p.get("end") or p["start"])).days <= 1), None)
+        if prev and e.get("source") != "handmatig":
+            prev["end"] = e.get("end") or e["start"]
+            prev["festival"] = True
+            for f in DETAIL_FIELDS:
+                prev.setdefault(f, e.get(f)) if e.get(f) else None
+            continue
+        out[k] = e
+    return out
 
 
 def clean_links(e: dict) -> dict:
@@ -581,6 +692,10 @@ def same_party(a: dict, b: dict) -> bool:
         return bool(shared) or not wa or not wb
     if da == db:
         return bool(shared) and len(shared) >= max(1, min(len(wa), len(wb)) // 2)
+    ea = dt.date.fromisoformat(a.get("end") or a["start"])
+    eb = dt.date.fromisoformat(b.get("end") or b["start"])
+    if shared and (da <= db <= ea or db <= da <= eb):  # valt binnen een meerdaags festival
+        return True
     near = abs((da - db).days) <= 1 and (a.get("festival") or b.get("festival") or a.get("end") or b.get("end"))
     return bool(near) and len(shared) / max(1, len(wa | wb)) >= 0.4
 
@@ -650,6 +765,92 @@ def enrich_images(events: list[dict], log: list[str]) -> None:
                f"{sum(1 for e in events if e.get('image'))} van {len(events)} feesten hebben er een")
 
 
+DETAILS = DATA / "details-cache.json"  # cache: officiële feest- of ticketpagina -> tijden, prijs, line-up
+MAX_DETAIL_FETCHES = 120
+# Openbare feest- en ticketpagina's (Weeztix, Eventix, Paylogic...) lezen we één keer per week, met respect voor robots.txt.
+# Ticketmaster, Eventbrite en RA (arep.co) bewust niet: hun voorwaarden verbieden het uitlezen.
+NO_READ = re.compile(r"eventbrite|ticketmaster|arep\.co|instagram\.com|facebook\.com", re.I)
+_PRICE = re.compile(r"€\s?(\d{1,3}(?:[.,]\d{2})?)|(\d{1,3}[.,]\d{2})\s?(?:eur|euro)\b", re.I)
+_TIMES = re.compile(r"(?<!\d)([01]?\d|2[0-3])[:.]([0-5]\d)\s*(?:-|–|tot|to|till|until)\s*([01]?\d|2[0-3])[:.]([0-5]\d)")
+
+
+def details_from_page(page: str, page_url: str, e: dict) -> dict:
+    """Tijden, prijs, line-up en omschrijving van een feest- of ticketpagina."""
+    out: dict = {}
+    evs = events_from_jsonld(page, page_url)
+    ev = next((x for x in evs if x["start"] == e["start"]), evs[0] if len(evs) == 1 else None)
+    if ev:
+        for f in ("time_start", "time_end", "price", "lineup", "description", "image", "address"):
+            if ev.get(f):
+                out[f] = ev[f]
+        if ev.get("sold_out"):
+            out["sold_out"] = True
+    text = visible_text(page)[:8000]
+    if "time_start" not in out:
+        m = _TIMES.search(text)
+        if m:
+            out["time_start"] = f"{int(m.group(1)):02d}:{m.group(2)}"
+            out["time_end"] = f"{int(m.group(3)):02d}:{m.group(4)}"
+    if "price" not in out:
+        prices = []
+        for m in _PRICE.finditer(text):
+            try:
+                v = float((m.group(1) or m.group(2)).replace(",", "."))
+            except ValueError:
+                continue
+            if 5 <= v <= 400:
+                prices.append(v)
+        if prices:
+            out["price"] = (f"€{min(prices):.2f}").replace(".", ",")
+    if "description" not in out:
+        d = _meta(page, "og:description") or _meta(page, "description")
+        if d and len(d) > 40:
+            out["description"] = d[:700]
+    if "lineup" not in out:
+        m = re.search(r"(?is)\b(?:line-?up|met|with)\s*[:\-–]\s*(.{10,400}?)(?:\n|tickets|€|$)", text)
+        if m:
+            names = [x.strip(" .") for x in re.split(r",|\s+&\s+|\s+b2b\s+|\s+x\s+|\|", m.group(1)) if 2 < len(x.strip()) < 40]
+            if 2 <= len(names) <= 30:
+                out["lineup"] = names
+    return out
+
+
+def enrich_details(events: list[dict], log: list[str]) -> None:
+    """Zodra er een ticketlink is: line-up, prijs en tijden van de officiële feestpagina of het ticketplatform."""
+    cache = json.loads(DETAILS.read_text()) if DETAILS.exists() else {}
+    fresh = (dt.date.today() - dt.timedelta(days=7)).isoformat()
+    fetched = filled = 0
+    for e in events:
+        if not e.get("tickets") and not e.get("url"):
+            continue
+        need = [f for f in ("time_start", "price", "lineup") if not e.get(f)]
+        if not need:
+            continue
+        pages = [u for u in dict.fromkeys([e.get("url"), e.get("website"), e.get("tickets")])
+                 if u and not AGG.search(u) and not NO_READ.search(u) and not _is_home(u)]
+        for u in pages:
+            c = cache.get(u)
+            if not c or c.get("checked", "") < fresh:
+                if fetched >= MAX_DETAIL_FETCHES or not allowed(u):
+                    continue
+                fetched += 1
+                try:
+                    c = {"d": details_from_page(fetch(u), u, e), "checked": dt.date.today().isoformat()}
+                except Exception:  # noqa: BLE001
+                    c = {"d": {}, "checked": dt.date.today().isoformat()}
+                cache[u] = c
+            got = False
+            for f, v in (c.get("d") or {}).items():
+                if v and not e.get(f):
+                    e[f] = v
+                    got = True
+            filled += got
+            if all(e.get(f) for f in need):
+                break
+    DETAILS.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+    log.append(f"- Details van feest- en ticketpagina's: {filled} feesten aangevuld ({fetched} pagina's bekeken)")
+
+
 def archive_past(today: str) -> None:
     """Bewaar feesten uit de vorige run die nu voorbij zijn, zodat hun pagina blijft bestaan."""
     if not OUT.exists():
@@ -708,6 +909,9 @@ def main() -> int:
                 k = key_of(ev)
                 new += k not in merged
                 merged.setdefault(k, ev)
+
+    merged = merge_multiday(merged)
+    enrich_details(list(merged.values()), log)
 
     # 4. Correcties van de beheerder.
     for k, o in overrides.get("correcties", {}).items():

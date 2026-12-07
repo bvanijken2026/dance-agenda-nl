@@ -35,7 +35,8 @@
     "techno"
    ],
    "actief": true,
-   "soort": "club"
+   "soort": "club",
+   "detail_patroon": "^/program/[a-z0-9-]+/?$"
   },
   {
    "naam": "Garage Noord",
@@ -46,7 +47,8 @@
     "techno"
    ],
    "actief": true,
-   "soort": "club"
+   "soort": "club",
+   "detail_patroon": "^/club/[a-z0-9-]+/?$"
   },
   {
    "naam": "Toffler",
@@ -225,7 +227,8 @@
    "stad": "Amsterdam",
    "dance_only": false,
    "actief": true,
-   "soort": "club"
+   "soort": "club",
+   "detail_patroon": "^/nl/agenda/[a-z0-9-]+-\\d{2}-\\d{2}-\\d{4}/?$"
   },
   {
    "naam": "Paradiso",
@@ -297,7 +300,8 @@
    "stad": "Rotterdam",
    "dance_only": false,
    "actief": true,
-   "soort": "club"
+   "soort": "club",
+   "detail_patroon": "^/agenda/[a-z0-9-]+/?$"
   },
   {
    "naam": "Het Sieraad",
@@ -662,7 +666,8 @@
    "genres": [
     "techno"
    ],
-   "soort": "organisator"
+   "soort": "club",
+   "detail_patroon": "^/events/[a-z0-9-]+/?$"
   },
   {
    "naam": "Escape",

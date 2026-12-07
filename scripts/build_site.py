@@ -197,6 +197,7 @@ def page(lang: str, path: str, alt: str, title: str, body: str, *, desc: str, ac
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}assets/style.css">
+{IMGFAIL_JS}
 {head}
 </head>
 <body data-root="{root}" data-lang="{lang}" data-alt="{root}{alt}" data-preset='{e_(json.dumps(preset))}' data-home="{1 if active == 'weekend' and app is not None else 0}">
@@ -275,19 +276,39 @@ def poster(e: dict, lang: str, small: bool = False) -> str:
             f'<small class="pm">{e_(poster_date(e, lang))}{"<br>" + e_(where) if where else ""}</small></span></span>')
 
 
+ONERR = ""  # kapotte afbeelding: IMGFAIL_JS vangt de fout op en toont de gegenereerde poster
+IMGFAIL_JS = ("<script>document.addEventListener('error',function(v){var i=v.target;if(!i||i.tagName!=='IMG')return;"
+              "var p=i.closest('.th,.eimg,.soundcard,.ctile');if(!p)return;p.classList.add('noimg');"
+              "p.querySelectorAll('img').forEach(function(x){x.remove()})},true)</script>")
+
+
+def initials(e: dict) -> str:
+    return "".join(w[0] for w in re.findall(r"[A-Za-z0-9À-ÿ]+", e["name"])[:2]).upper() or "•"
+
+
+def portrait(e: dict) -> bool:
+    return e.get("image_h", 0) > e.get("image_w", 1) * 1.08
+
+
 def thumb(e: dict, root: str, lang: str = "nl") -> str:
-    img = (f'<img src="{root}{e_(e.get("thumb") or e["image"])}" alt="" width="56" height="56" loading="lazy" decoding="async">'
+    img = (f'<img src="{root}{e_(e.get("thumb") or e["image"])}" alt="" width="56" height="56" loading="lazy" decoding="async"{ONERR}>'
            if has_img(e) else poster(e, lang, small=True))
-    return f'<span class="th" style="--c:var(--{g0(e)})" aria-hidden="true">{img}</span>'
+    return (f'<span class="th pg-{g0(e)} pv{variant(e)}" style="--c:var(--{g0(e)})" data-i="{e_(initials(e))}" '
+            f'aria-hidden="true">{img}</span>')
 
 
 def cover(e: dict, root: str, alt: str = "", lang: str = "nl", full: bool = False) -> str:
     """Beeld voor kaarten (16:10-uitsnede) of de feestpagina (volledig); anders de posterkaart."""
     if has_img(e):
+        if not full and (portrait(e) or e.get("image_type") in ("flyer", "festival")):  # flyer heel tonen, op een vervaagde versie van zichzelf
+            bg = e.get("card") if e.get("card") and (SRC / e["card"]).exists() else e["image"]
+            return (f'<span class="fit"><img class="fbg" src="{root}{e_(bg)}" alt="" aria-hidden="true" loading="lazy" decoding="async"{ONERR}>'
+                    f'<img class="ffg" src="{root}{e_(e["image"])}" alt="{e_(alt)}" width="{e.get("image_w", 800)}" '
+                    f'height="{e.get("image_h", 1000)}" loading="lazy" decoding="async"{ONERR}></span>')
         if not full and e.get("card") and (SRC / e["card"]).exists():
-            return (f'<img src="{root}{e_(e["card"])}" alt="{e_(alt)}" width="640" height="400" loading="lazy" decoding="async">')
+            return (f'<img src="{root}{e_(e["card"])}" alt="{e_(alt)}" width="640" height="400" loading="lazy" decoding="async"{ONERR}>')
         return (f'<img src="{root}{e_(e["image"])}" alt="{e_(alt)}" width="{e.get("image_w", 800)}" '
-                f'height="{e.get("image_h", 500)}" loading="lazy" decoding="async">')
+                f'height="{e.get("image_h", 500)}" loading="lazy" decoding="async"{ONERR}>')
     return poster(e, lang)
 
 
@@ -311,7 +332,7 @@ def static_row(e: dict, lang: str, root: str, show_date: bool = True) -> str:
         act = f'<a class="tk" href="{e_(tk)}" target="_blank" rel="noopener">{T(lang, "tickets_btn")}</a>' if tk else ""
     return (f'<div class="lrow">{thumb(e, root, lang)}'
             f'<a class="main" href="{root}{P(lang, "event", e["id"])}"><b>{e_(e["name"])}</b>'
-            f'<span class="meta">{" · ".join(b for b in bits if b)}</span></a>'
+            f'<span class="meta">{" · ".join(b for b in bits if b)}</span><span class="rtags">{tags}</span></a>'
             f'<div class="side">{tags}{act}</div></div>')
 
 
@@ -338,7 +359,7 @@ def card(e: dict, lang: str, root: str, day: bool = False, home: bool = False) -
         when += f' – {x.day} {L[lang]["months"][x.month - 1]}'
     g = g0(e)
     tag = f'<span class="tag" style="--c:var(--{g})">{L[lang]["genres"][g]}</span>' if g in GENRE_KEYS else ""
-    return (f'<a class="ecard" href="{root}{P(lang, "event", e["id"])}"><span class="eimg" style="--c:var(--{g})">{poster(e, lang) if home and not good_img(e) else cover(e, root, lang=lang)}'
+    return (f'<a class="ecard" href="{root}{P(lang, "event", e["id"])}"><span class="eimg pg-{g} pv{variant(e)}" style="--c:var(--{g})" data-n="{e_(e["name"])}">{poster(e, lang) if home and not good_img(e) else cover(e, root, lang=lang)}'
             f'{"<span class=so>" + T(lang, "soldout") + "</span>" if e.get("sold_out") else ""}</span>'
             f'<span class="ebody"><small>{e_(when)}</small><b>{e_(e["name"])}</b>'
             f'<span class="meta">{", ".join(e_(x) for x in [e.get("venue"), e.get("city")] if x)}</span>{tag}</span></a>')
@@ -606,6 +627,27 @@ def best_images(items: list[dict], n: int) -> list[dict]:
     return withimg[:n]
 
 
+def sound_image(items: list[dict], g: str, used: set) -> dict | None:
+    """Beste beeld voor een genretegel: een staande flyer van een komend feest met dit als hoofdgenre,
+    dan een flyer of festivalbeeld met dit genre, dan een foto van de club. Nooit een logo of tekstbeeld."""
+    rank = {"flyer": 0, "festival": 1, "locatie": 2}
+    c = [e for e in items if good_img(e) and e.get("image_type") in rank and e["image"] not in used]
+    c.sort(key=lambda e: (rank[e["image_type"]], g0(e) != g, not portrait(e), len(e.get("genres", [])) > 1, e["start"]))
+    return c[0] if c else None
+
+
+def city_image(items: list[dict]) -> dict | None:
+    """Foto van een club in de stad (locatiebeeld), anders de beste flyer van een feest daar."""
+    loc = [e for e in items if has_img(e) and e.get("image_type") == "locatie"]
+    if loc:
+        from collections import Counter
+        top = Counter(e["image"] for e in loc).most_common(1)[0][0]
+        return next(e for e in loc if e["image"] == top)
+    fl = [e for e in items if good_img(e) and e.get("image_type") in ("flyer", "festival")]
+    fl.sort(key=lambda e: (not e.get("featured"), e["start"]))
+    return fl[0] if fl else None
+
+
 def collage_pick(events: list[dict], today: dt.date) -> list[dict]:
     """4-5 flyers of festivalbeelden (3 als er minder dan 4 goede zijn): liefst staand en van dit of
     volgend weekend; nooit twee keer hetzelfde beeld."""
@@ -650,11 +692,13 @@ def landing_body(lang: str, root: str, events: list[dict], wk: list[dict], nc: i
   <div class="cgrid">{"".join(card(e, lang, root, day=True, home=True) for e in pick)}</div>
 </div></section>''' if pick else ""
     # c. kies je sound
-    gcards = ""
+    gcards, used = "", set()
     for g in GENRE_KEYS:
         items = [e for e in events if g in e["genres"]]
-        bg = next((e for e in best_images([e for e in items if e.get("genres", [""])[0] == g] or items, 1)), None)
-        img = f'<img src="{root}{e_(bg["image"])}" alt="" loading="lazy" decoding="async">' if bg else ""
+        bg = sound_image(items, g, used)
+        if bg:
+            used.add(bg["image"])
+        img = f'<img src="{root}{e_(bg["image"])}" alt="" loading="lazy" decoding="async"{ONERR}>' if bg else ""
         gcards += (f'<a class="soundcard" href="{root}{P(lang, "genre", g)}" style="--c:var(--{g})">{img}'
                    f'<span class="sc-in"><b>{L[lang]["genres"][g]}</b><small>{T(lang, "n_upcoming", n=len(items))}</small></span></a>')
     sound = f'''<section class="lsec soft"><div class="wrap">
@@ -669,8 +713,13 @@ def landing_body(lang: str, root: str, events: list[dict], wk: list[dict], nc: i
 </div></section>''' if fests else ""
     # e. steden
     top = sorted(CITIES.items(), key=lambda kv: -len(kv[1]))[:8]
-    tiles = "".join(f'<a class="ctile" href="{root}{P(lang, "city", k)}"><b>{e_(v[0]["city"])}</b><small>{T(lang, "n_upcoming", n=len(v))}</small></a>'
-                    for k, v in top)
+    tiles = ""
+    for k, v in top:
+        ci = city_image(v)
+        bg = (f'<img src="{root}{e_(ci.get("card") if ci.get("card") and (SRC / ci["card"]).exists() else ci["image"])}" alt="" '
+              f'loading="lazy" decoding="async"{ONERR}>') if ci else ""
+        tiles += (f'<a class="ctile{" hasimg" if ci else ""}" href="{root}{P(lang, "city", k)}">{bg}<span class="ct-in">'
+                  f'<b>{e_(v[0]["city"])}</b><small>{T(lang, "n_upcoming", n=len(v))}</small></span></a>')
     cities = f'''<section class="lsec soft"><div class="wrap">
   <div class="head"><h2>{T(lang, "sec_cities")}</h2><a class="more-link" href="{root}{P(lang, "cities")}">{T(lang, "all_cities")}</a></div>
   <div class="ctiles">{tiles}</div>

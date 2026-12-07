@@ -305,7 +305,8 @@
   "festival": true,
   "source": "handmatig",
   "website": "https://www.instagram.com/joy_official_nl/",
-  "source_url": "https://www.technoairlines.com/festival/joy-indoor-festival-eindhoven-netherlands-2026"
+  "source_url": "https://www.technoairlines.com/festival/joy-indoor-festival-eindhoven-netherlands-2026",
+  "venue": "Locatie volgt"
  },
  {
   "start": "2026-12-12",
@@ -408,7 +409,9 @@
   "website": "http://www.dagcollege.nl/",
   "time_start": "12:00",
   "time_end": "23:00",
-  "source_url": "https://www.technoairlines.com/festival/dagcollege-indoor-festival-leeuwarden-netherlands-2026"
+  "source_url": "https://www.technoairlines.com/festival/dagcollege-indoor-festival-leeuwarden-netherlands-2026",
+  "venue": "WTC Expo",
+  "address": "Heliconweg 52, 8914 AT Leeuwarden"
  },
  {
   "start": "2026-12-19",
@@ -872,6 +875,20 @@
   "source_url": "https://www.djguide.nl/party.p/582591/in-trance-we-trust-breda-2027"
  },
  {
+  "start": "2027-02-20",
+  "end": "2027-02-21",
+  "name": "Awakenings Weekender",
+  "venue": "Sugarfactory",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/",
+  "description": "Weekender met dag- en nachtprogramma op 20 en 21 februari (nacht 20 feb 23:00–07:00)."
+ },
+ {
   "start": "2027-02-26",
   "end": "2027-02-27",
   "name": "A State of Trance",
@@ -1221,8 +1238,10 @@
   ],
   "festival": true,
   "source": "handmatig",
-  "website": "https://toffler.nl",
-  "source_url": "https://www.technoairlines.com/festival/toffler-festival-rotterdam-netherlands-2027"
+  "website": "https://www.toffler.nl/festival-2/",
+  "source_url": "https://www.technoairlines.com/festival/toffler-festival-rotterdam-netherlands-2027",
+  "venue": "Roel Langerakpark",
+  "address": "Energieweg 2, 3041 JC Rotterdam"
  },
  {
   "start": "2027-06-05",
@@ -1349,7 +1368,7 @@
  {
   "start": "2027-06-24",
   "name": "Luminosity Beach Festival: 20 Years",
-  "venue": "Bernie's Beach Club",
+  "venue": "Beachclub Bernie's",
   "city": "Zandvoort",
   "genres": [
    "trance"
@@ -1359,7 +1378,10 @@
   "source_url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary",
   "url": "https://luminosity-events.nl/luminosity-beach-festival-2027-20-years-anniversary/",
   "tickets": "https://luminosity-events.nl/cevent/luminosity-beach-festival-2027-20-year-anniversary/",
-  "website": "https://www.luminositybeachfestival.com/"
+  "website": "https://www.luminositybeachfestival.com/",
+  "end": "2027-06-27",
+  "time_start": "12:00",
+  "time_end": "23:00"
  },
  {
   "start": "2027-06-26",
