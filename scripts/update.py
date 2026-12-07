@@ -294,6 +294,18 @@ def visible_text(page: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body))).strip()
 
 
+def title_from_url(url: str, site: str = "") -> str:
+    """'/13-dec-thuishaven-w-gaskin-joss-dean-more-hou/' -> 'Gaskin Joss Dean More'."""
+    seg = [p for p in urllib.parse.urlsplit(url).path.split("/") if p]
+    if not seg:
+        return ""
+    t = re.sub(r"^\d{1,2}-[a-z]{3}-", "", seg[-1].lower())
+    t = re.sub(r"-(hou|tec|tra|hte|mel|nacht|mi?n)$", "", t)
+    if site:
+        t = re.sub(r"^" + re.escape(slug(site)) + r"-(w-|with-|x-|presents-)?", "", t)
+    return " ".join(w.capitalize() if len(w) > 2 else w.upper() if w in ("dj", "mc") else w for w in t.split("-")).strip()
+
+
 def event_from_html(page: str, page_url: str, today: dt.date | None = None) -> dict | None:
     """Terugval voor feestpagina's zonder schema.org Event: titel, datum en tijden uit de pagina zelf."""
     today = today or dt.date.today()
@@ -302,6 +314,11 @@ def event_from_html(page: str, page_url: str, today: dt.date | None = None) -> d
         m = re.search(r"(?is)<title[^>]*>(.*?)</title>", page)
         title = html.unescape(m.group(1)).strip() if m else ""
     title = re.split(r"\s+[|–—-]\s+|\s+\|\s*", title)[0].strip() if title else ""
+    site = _meta(page, "og:site_name") or urllib.parse.urlsplit(page_url).netloc.removeprefix("www.").split(".")[0]
+    if not title or slug(title) == slug(site):  # titel is alleen de clubnaam: neem de kop of het webadres
+        h1 = re.search(r"(?is)<h1[^>]*>(.*?)</h1>", page)
+        h1 = html.unescape(re.sub(r"<[^>]+>", " ", h1.group(1))).strip() if h1 else ""
+        title = re.sub(r"\s+", " ", h1) if h1 and slug(h1) != slug(site) else title_from_url(page_url, site)
     if not title or len(title) > 140:
         return None
     text = visible_text(page)
@@ -550,7 +567,7 @@ def _words(s: str) -> set[str]:
 
 
 STOP = {"the", "and", "with", "presents", "pres", "festival", "edition", "editie", "live", "night", "nacht", "x", "feat", "all", "long",
-        "day", "dag", "open", "close", "2026", "2027", "2028", "new", "years", "year", "nye", "eve"}
+        "day", "dag", "open", "close", "indoor", "outdoor", "club", "party", "afterparty", "more", "2026", "2027", "2028", "new", "years", "year", "nye", "eve"}
 
 
 def same_party(a: dict, b: dict) -> bool:
