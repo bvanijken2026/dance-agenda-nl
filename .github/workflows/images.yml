@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}
   push:
     branches-ignore: [main]
-    paths: ["scripts/images.py", "scripts/update.py", ".github/workflows/images.yml"]
+    paths: ["scripts/images.py", "scripts/update.py", "data/sources.json", "data/manual.json", ".github/workflows/images.yml"]
 
 permissions:
   contents: write
@@ -24,13 +24,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow numpy
       - name: Afbeeldingen ophalen
         run: python scripts/images.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Opslaan
         run: |
           git config user.name "dance-agenda-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/events.json site/img data/nakijken.md data/afbeeldingen.json
+          git add site/events.json site/img data/nakijken.md data/afbeeldingen.json data/beeld-statistiek.json
           git diff --cached --quiet || git commit -m "Afbeeldingen bijgewerkt"
           git push

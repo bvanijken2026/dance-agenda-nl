@@ -92,9 +92,22 @@ const ok=u=>u&&!AGG.test(u)?u:null;
 const ticketUrl=e=>ok(e.tickets)||(e.url!==e.website?ok(e.url):null);
 const swapUrl=e=>e.ticketswap||'https://www.ticketswap.com/search?query='+encodeURIComponent(e.name);
 const page=e=>ROOT+PATHS.event+e.id+'/';
-const img=e=>e.image?`<img src="${esc(ROOT+e.image)}" alt="" width="${e.image_w||800}" height="${e.image_h||500}" loading="lazy" decoding="async">`:'';
-const thumbImg=e=>e.thumb?`<img src="${esc(ROOT+e.thumb)}" alt="" width="56" height="56" loading="lazy" decoding="async">`:'';
 const g0=e=>esc((e.genres||[])[0]||'techno');
+/* gegenereerde posterkaart (zelfde opmaak als build_site.poster): genrekleur, patroon per genre, variant per feest */
+const variant=e=>[...(e.id||'')].reduce((s,c)=>s+c.charCodeAt(0),0)%3;
+const dayName=d=>cap(d.toLocaleDateString(I.locale,{weekday:'long'}));
+function poster(e,small){
+  const cls=`poster pg-${g0(e)} pv${variant(e)}`;
+  if(small){const ini=(e.name.match(/[A-Za-z0-9\u00C0-\u00FF]+/g)||['•']).slice(0,2).map(w=>w[0]).join('').toUpperCase();return `<span class="${cls} sm" aria-hidden="true"><b>${esc(ini)}</b></span>`}
+  const d=pd(e.start),where=e.venue||e.city||'';
+  return `<span class="${cls}" role="img" aria-label="${esc(e.name)}"><span class="pbox"><b class="pn">${esc(e.name)}</b><small class="pm">${esc(dayName(d)+' '+d.getDate()+' '+MN[d.getMonth()])}${where?'<br>'+esc(where):''}</small></span></span>`;
+}
+const OE='';  // kapotte afbeelding: de foutvanger in <head> toont de poster
+const tall=e=>(e.image_h||0)>(e.image_w||1)*1.08;
+const img=e=>!e.image?poster(e):(tall(e)||e.image_type==='flyer'||e.image_type==='festival')?`<span class="fit"><img class="fbg" src="${esc(ROOT+(e.card||e.image))}" alt="" aria-hidden="true" loading="lazy" decoding="async"${OE}><img class="ffg" src="${esc(ROOT+e.image)}" alt="" width="${e.image_w||800}" height="${e.image_h||1000}" loading="lazy" decoding="async"${OE}></span>`
+  :`<img src="${esc(ROOT+(e.card||e.image))}" alt="" width="${e.card?640:e.image_w||800}" height="${e.card?400:e.image_h||500}" loading="lazy" decoding="async"${OE}>`;
+const thumbImg=e=>e.thumb||e.image?`<img src="${esc(ROOT+(e.thumb||e.image))}" alt="" width="56" height="56" loading="lazy" decoding="async"${OE}>`:poster(e,true);
+const ini=e=>((e.name.match(/[A-Za-z0-9À-ÿ]+/g)||[]).slice(0,2).map(w=>w[0]).join('').toUpperCase()||'•');
 function action(e){
   if(e.sold_out)return `<a class="so" href="${esc(swapUrl(e))}" target="_blank" rel="noopener">${t('soldout_short')}</a>`;
   const tk=ticketUrl(e);
@@ -106,12 +119,12 @@ function row(e){
   const names=(e.lineup||[]).slice(0,3).map(a=>String(a).replace(/\s*\(.*?\)/g,'')).filter(a=>!e.name.includes(a)).join(', ');
   const bits=[e.time_start?esc(e.time_start):'',where,de?t('until')+' '+de.getDate()+' '+MN[de.getMonth()].slice(0,3):'',esc(names),e.price&&!e.sold_out?`<span class="pricebit">${esc(e.price)}</span>`:''].filter(Boolean).join(' · ');
   const tags=e.genres.map(g=>G[g]?`<span class="tag" style="--c:var(--${g})">${G[g]}</span>`:'').join('');
-  return `<div class="lrow"><span class="th" style="--c:var(--${g0(e)})" aria-hidden="true">${thumbImg(e)}</span><a class="main" href="${esc(page(e))}"><b>${e.featured?`<span class="star" title="${t('featured')}">★ </span>`:''}${esc(e.name)}</b><span class="meta">${bits}</span></a><div class="side">${tags}${e.festival?`<span class="tag f">${t('festival')}</span>`:''}${action(e)}</div></div>`;
+  return `<div class="lrow"><span class="th pg-${g0(e)} pv${variant(e)}" style="--c:var(--${g0(e)})" data-i="${esc(ini(e))}" aria-hidden="true">${thumbImg(e)}</span><a class="main" href="${esc(page(e))}"><b>${e.featured?`<span class="star" title="${t('featured')}">★ </span>`:''}${esc(e.name)}</b><span class="meta">${bits}</span><span class="rtags">${tags}${e.festival?`<span class="tag f">${t('festival')}</span>`:''}</span></a><div class="side">${tags}${e.festival?`<span class="tag f">${t('festival')}</span>`:''}${action(e)}</div></div>`;
 }
 function card(e){
   const d=pd(e.start),de=e.end?pd(e.end):null;
   const when=d.getDate()+(de&&de.getMonth()!==d.getMonth()?' '+MN[d.getMonth()].slice(0,3):'')+(de?'–'+de.getDate():'')+' '+MN[(de||d).getMonth()].slice(0,3);
-  return `<a class="ecard" href="${esc(page(e))}"><span class="eimg" style="--c:var(--${g0(e)})">${img(e)}${e.sold_out?`<span class="so">${t('soldout')}</span>`:''}</span><span class="ebody"><small>${esc(when)}</small><b>${esc(e.name)}</b><span class="meta">${[e.venue,e.city].filter(Boolean).map(esc).join(', ')}</span></span></a>`;
+  return `<a class="ecard" href="${esc(page(e))}"><span class="eimg pg-${g0(e)} pv${variant(e)}" style="--c:var(--${g0(e)})" data-n="${esc(e.name)}">${img(e)}${e.sold_out?`<span class="so">${t('soldout')}</span>`:''}</span><span class="ebody"><small>${esc(when)}</small><b>${esc(e.name)}</b><span class="meta">${[e.venue,e.city].filter(Boolean).map(esc).join(', ')}</span></span></a>`;
 }
 function dayList(list){
   let out='',cur='';
@@ -136,7 +149,12 @@ function render(){
   const list=sortFeat(E.filter(e=>match(e)));
   const place=st.place?st.place.slice(2):'';
   $('resTitle').textContent=(st.type==='fest'?t('festivals'):t('r_'+st.when))+(place?t('in_place',{p:place}):'');
-  if(!list.length){
+  const dayMode=HOME&&!st.q&&st.when==='weekend';
+  const selDay=dayMode?pd(st.day||days()[0]):null;
+  if(!list.length&&dayMode){
+    $('list').innerHTML=`<p class="empty">${t('empty_day',{day:dayName(selDay).toLowerCase()})} <a class="clear" href="${ROOT+PATHS.agenda}?wanneer=next">${t('see_next_weekend')}</a></p>`;
+    $('moreBtn').hidden=true;
+  }else if(!list.length){
     const alt=E.filter(e=>match(e,'all')).length;
     const narrow=st.when!=='all';
     $('list').innerHTML=`<p class="empty">${t('empty')}${narrow?t('empty_period'):''}. ${alt&&narrow?`<a class="clear" href="${ROOT+PATHS.agenda}${location.search}">${t('show_all',{n:alt})}</a>`:`<button class="clear" type="button" data-reset>${t('clear')}</button>`}</p>`;
@@ -144,11 +162,12 @@ function render(){
   }else{
     const shown=list.slice(0,st.shown);
     $('list').innerHTML=st.type==='fest'?monthGrid(shown):dayList(shown);
-    $('moreBtn').hidden=list.length<=st.shown;
-    $('moreBtn').textContent=t('more',{n:list.length-st.shown});
+    const rest=Math.max(0,list.length-shown.length);
+    $('moreBtn').hidden=rest<=0;
+    $('moreBtn').textContent=rest>0?t('more',{n:rest}):'';
   }
   if(HOME)renderDays();
-  sync(list);writeUrl();
+  sync(list,selDay);writeUrl();
 }
 function renderDays(){
   const ds=days(),sel=st.day||ds[0];
@@ -184,7 +203,7 @@ function panel(open){
   /* mobiel: zet de filterbalk bovenaan zodat het hele menu en de knop "Toon" in beeld zijn */
   if(open&&matchMedia('(max-width:860px)').matches){const bar=$('agenda-bar');const y=bar.getBoundingClientRect().top+scrollY;if(Math.abs(scrollY-y)>2)scrollTo({top:y})}
 }
-function sync(list){
+function sync(list,selDay){
   $('q').value=st.q;
   renderPlaces();
   pressed('#when [data-w]',b=>b.dataset.w===st.when);
@@ -195,9 +214,11 @@ function sync(list){
   $('fBtn').classList.toggle('on',n>0);
   const extra=(st.place&&st.place!==(PRESET.place||''))||[...st.g].join()!==(PRESET.g||[]).join()||(st.type||'')!==(PRESET.type||'')||st.q||st.when!==(PRESET.when||'weekend');
   $('clearBtn').hidden=!extra;
-  $('count').textContent=nF(list.length);$('showBtn').textContent=t('show_n',{n:nF(list.length)});
+  $('count').textContent=selDay?t('n_on_day',{n:nF(list.length),day:dayName(selDay).toLowerCase()}):nF(list.length);
+  $('showBtn').textContent=t('show_n',{n:nF(list.length)});
   const x='<span class="x" aria-hidden="true">×</span>';
-  const pills=[`<button type="button" class="pill on" data-open>${t('w_'+st.when)}</button>`];
+  /* op de weekendpagina kiezen de dagtabs de periode: dan geen aparte periodepil */
+  const pills=HOME&&st.when==='weekend'?[]:[`<button type="button" class="pill on" data-open>${t('w_'+st.when)}</button>`];
   if(st.place)pills.push(`<button type="button" class="pill on" data-x="place">${esc(placeLabel(st.place))} ${x}</button>`);
   st.g.forEach(g=>pills.push(`<button type="button" class="pill g" aria-pressed="true" data-x="g:${g}" style="--c:var(--${g})">${G[g]} ${x}</button>`));
   if(st.type)pills.push(`<button type="button" class="pill on" data-x="type">${st.type==='fest'?t('festivals'):t('clubnights')} ${x}</button>`);

@@ -1,5 +1,5 @@
 {
- "_uitleg": "Bronnen die het dagelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren. Optioneel 'detail_patroon': regex voor links naar feestpagina's als die niet in /event/, /agenda/ enz. staan.",
+ "_uitleg": "Bronnen die het dagelijkse script afloopt. dance_only=true: elk feest van deze bron telt mee en krijgt 'genres' als het genre niet uit de tekst blijkt. dance_only=false: alleen feesten waarvan het genre uit naam/omschrijving blijkt. Voeg gerust bronnen toe of zet 'actief' op false. Nieuwe bronnen zijn een eerste gok van het webadres; de laatste run (data/laatste-run.md) laat zien welke echt feesten opleveren. Optioneel 'detail_patroon': regex voor links naar feestpagina's als die niet in /event/, /agenda/ enz. staan. 'soort' is club, organisator of festival: dat bepaalt welk beeld een feest krijgt als er geen flyer is (festival -> organisator -> locatie). Optioneel 'image': URL van een officieel beeld dat voorgaat op wat het script zelf vindt. Optioneel 'alias': andere namen waaronder de club of organisator in feestnamen of locaties voorkomt. Bronnen met 'alleen_beeld': true worden niet afgelopen voor feesten (actief false), alleen gebruikt voor het beeld.",
  "bronnen": [
   {
    "naam": "Thuishaven",
@@ -10,7 +10,9 @@
     "techno",
     "house"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "detail_patroon": "^/\\d{2}-(jan|feb|mrt|apr|mei|jun|jul|aug|sep|okt|nov|dec)-[a-z0-9-]+/?$"
   },
   {
    "naam": "Shelter",
@@ -21,7 +23,8 @@
     "techno",
     "house"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "RADION",
@@ -31,7 +34,9 @@
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "detail_patroon": "^/program/[a-z0-9-]+/?$"
   },
   {
    "naam": "Garage Noord",
@@ -41,7 +46,9 @@
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "detail_patroon": "^/club/[a-z0-9-]+/?$"
   },
   {
    "naam": "Toffler",
@@ -51,7 +58,8 @@
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Now&Wow",
@@ -62,17 +70,23 @@
     "techno",
     "hardhouse"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "BASIS",
-   "url": "https://basisutrecht.nl/",
+   "url": "https://clubbasis.nl/",
    "stad": "Utrecht",
    "dance_only": true,
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "alias": [
+    "Basis Utrecht"
+   ],
+   "site": "https://clubbasis.nl/"
   },
   {
    "naam": "Awakenings",
@@ -82,7 +96,8 @@
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "organisator"
   },
   {
    "naam": "DGTL",
@@ -93,7 +108,8 @@
     "techno",
     "house"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "festival"
   },
   {
    "naam": "Dekmantel",
@@ -104,17 +120,20 @@
     "techno",
     "house"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "organisator"
   },
   {
    "naam": "Verknipt",
-   "url": "https://verknipt.com/",
+   "url": "https://www.verknipt.org/",
    "stad": null,
    "dance_only": true,
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "organisator",
+   "site": "https://www.verknipt.org/"
   },
   {
    "naam": "ALDA",
@@ -126,7 +145,8 @@
     "house"
    ],
    "actief": false,
-   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda"
+   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda",
+   "soort": "organisator"
   },
   {
    "naam": "A State of Trance",
@@ -136,7 +156,11 @@
    "genres": [
     "trance"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "festival",
+   "alias": [
+    "ASOT"
+   ]
   },
   {
    "naam": "Draaimolen",
@@ -146,7 +170,8 @@
    "genres": [
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "festival"
   },
   {
    "naam": "Lentekabinet",
@@ -158,7 +183,12 @@
     "techno"
    ],
    "actief": false,
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "festival",
+   "alias": [
+    "Lente Kabinet"
+   ],
+   "site": "https://www.lentekabinet.com/"
   },
   {
    "naam": "Mysteryland",
@@ -169,7 +199,8 @@
     "house",
     "techno"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "festival"
   },
   {
    "naam": "Housequake",
@@ -179,84 +210,98 @@
    "genres": [
     "house"
    ],
-   "actief": true
+   "actief": true,
+   "soort": "organisator"
   },
   {
    "naam": "TivoliVredenburg",
    "url": "https://www.tivolivredenburg.nl/agenda/",
    "stad": "Utrecht",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Melkweg",
    "url": "https://www.melkweg.nl/nl/agenda/",
    "stad": "Amsterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "detail_patroon": "^/nl/agenda/[a-z0-9-]+-\\d{2}-\\d{2}-\\d{4}/?$"
   },
   {
    "naam": "Paradiso",
    "url": "https://www.paradiso.nl/",
    "stad": "Amsterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "013",
    "url": "https://www.013.nl/programma",
    "stad": "Tilburg",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Effenaar",
    "url": "https://www.effenaar.nl/agenda",
    "stad": "Eindhoven",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "AFAS Live",
    "url": "https://www.afaslive.nl/agenda",
    "stad": "Amsterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Ziggo Dome",
    "url": "https://www.ziggodome.nl/agenda",
    "stad": "Amsterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Ahoy",
    "url": "https://www.ahoy.nl/agenda",
    "stad": "Rotterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Luxor Live",
    "url": "https://www.luxorlive.nl/agenda",
    "stad": "Arnhem",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Doornroosje",
    "url": "https://www.doornroosje.nl/agenda/",
    "stad": "Nijmegen",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Maassilo",
    "url": "https://maassilo.com/agenda/",
    "stad": "Rotterdam",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "detail_patroon": "^/agenda/[a-z0-9-]+/?$"
   },
   {
    "naam": "Het Sieraad",
@@ -267,6 +312,10 @@
    "genres": [
     "techno",
     "house"
+   ],
+   "soort": "club",
+   "alias": [
+    "Sieraad"
    ]
   },
   {
@@ -279,7 +328,8 @@
     "house",
     "techno"
    ],
-   "opmerking": "site is afgeschermd (alleen inlogpagina)"
+   "opmerking": "site is afgeschermd (alleen inlogpagina)",
+   "soort": "club"
   },
   {
    "naam": "Westweelde",
@@ -290,7 +340,8 @@
    "genres": [
     "techno",
     "trance"
-   ]
+   ],
+   "soort": "club"
   },
   {
    "naam": "Q-Factory",
@@ -298,7 +349,8 @@
    "stad": "Amsterdam",
    "dance_only": false,
    "actief": false,
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "club"
   },
   {
    "naam": "BRET",
@@ -308,7 +360,8 @@
    "actief": true,
    "genres": [
     "techno"
-   ]
+   ],
+   "soort": "club"
   },
   {
    "naam": "Club John Doe",
@@ -318,7 +371,8 @@
    "actief": true,
    "genres": [
     "techno"
-   ]
+   ],
+   "soort": "club"
   },
   {
    "naam": "Parallel",
@@ -330,7 +384,8 @@
     "techno",
     "house"
    ],
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "club"
   },
   {
    "naam": "Doka",
@@ -341,7 +396,8 @@
    "genres": [
     "techno"
    ],
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "club"
   },
   {
    "naam": "Lofi",
@@ -352,6 +408,10 @@
    "genres": [
     "techno",
     "house"
+   ],
+   "soort": "club",
+   "alias": [
+    "Lofi Amsterdam"
    ]
   },
   {
@@ -364,7 +424,8 @@
     "house",
     "techno"
    ],
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "club"
   },
   {
    "naam": "Gietijzer",
@@ -375,28 +436,32 @@
    "genres": [
     "techno"
    ],
-   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda"
+   "opmerking": "site toont alleen een taalkeuzepagina, geen agenda",
+   "soort": "club"
   },
   {
    "naam": "Club Organza",
    "url": "https://cluborganza.nl/",
    "stad": "Breukelen",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Mezz",
    "url": "https://www.mezz.nl/",
    "stad": "Breda",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Nobel",
    "url": "https://nobel.nl/agenda",
    "stad": "Leiden",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Wibar",
@@ -406,21 +471,27 @@
    "actief": true,
    "genres": [
     "techno"
-   ]
+   ],
+   "soort": "club"
   },
   {
    "naam": "Hedon",
    "url": "https://www.hedon-zwolle.nl/",
    "stad": "Zwolle",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Complex Maastricht",
    "url": "https://complexmaastricht.nl/",
    "stad": "Maastricht",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club",
+   "alias": [
+    "Complex"
+   ]
   },
   {
    "naam": "De Vasim",
@@ -428,14 +499,16 @@
    "stad": "Nijmegen",
    "dance_only": false,
    "actief": false,
-   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)"
+   "opmerking": "Geen bereikbare eigen agenda gevonden (testrun 4 dec 2026)",
+   "soort": "club"
   },
   {
    "naam": "De Graanfabriek",
    "url": "https://degraanfabriek.nl/",
    "stad": "Groningen",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Luminosity",
@@ -445,7 +518,8 @@
    "actief": true,
    "genres": [
     "trance"
-   ]
+   ],
+   "soort": "organisator"
   },
   {
    "naam": "Free Your Mind",
@@ -455,7 +529,13 @@
    "actief": true,
    "genres": [
     "techno"
-   ]
+   ],
+   "soort": "organisator",
+   "alias": [
+    "FYM"
+   ],
+   "image": "https://freeyourmindfestival.nl/preview/wp-content/uploads/2023/01/share-image-fym.jpg",
+   "site": "https://freeyourmindfestival.nl/"
   },
   {
    "naam": "Tegendraads",
@@ -466,7 +546,9 @@
    "genres": [
     "techno",
     "hardhouse"
-   ]
+   ],
+   "soort": "organisator",
+   "site": "https://wijzijntegendraads.nl/"
   },
   {
    "naam": "Mono",
@@ -478,7 +560,8 @@
     "techno",
     "house"
    ],
-   "opmerking": "stadspagina bestaat niet meer (404)"
+   "opmerking": "stadspagina bestaat niet meer (404)",
+   "soort": "club"
   },
   {
    "naam": "BIRD",
@@ -486,7 +569,8 @@
    "stad": "Rotterdam",
    "dance_only": false,
    "actief": false,
-   "opmerking": "vooral jazz en concerten; leverde geen dancefeesten op"
+   "opmerking": "vooral jazz en concerten; leverde geen dancefeesten op",
+   "soort": "club"
   },
   {
    "naam": "Annabel",
@@ -498,7 +582,8 @@
     "techno",
     "house"
    ],
-   "detail_patroon": "^/(?!agenda|info|vacatures|verhuur|annas-terras|wp-)[a-z0-9-]+/?$"
+   "detail_patroon": "^/(?!agenda|info|vacatures|verhuur|annas-terras|wp-)[a-z0-9-]+/?$",
+   "soort": "club"
   },
   {
    "naam": "NAR",
@@ -506,14 +591,16 @@
    "stad": "Utrecht",
    "dance_only": false,
    "actief": false,
-   "opmerking": "stadspagina niet bereikbaar"
+   "opmerking": "stadspagina niet bereikbaar",
+   "soort": "club"
   },
   {
    "naam": "EKKO",
    "url": "https://ekko.nl/agenda/",
    "stad": "Utrecht",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "WAS.",
@@ -524,7 +611,8 @@
    "genres": [
     "techno",
     "house"
-   ]
+   ],
+   "soort": "club"
   },
   {
    "naam": "PIP",
@@ -536,7 +624,8 @@
     "techno",
     "house"
    ],
-   "opmerking": "stadspagina weigert bezoek (403)"
+   "opmerking": "stadspagina weigert bezoek (403)",
+   "soort": "club"
   },
   {
    "naam": "Pixl Club",
@@ -548,7 +637,8 @@
     "techno",
     "house"
    ],
-   "opmerking": "alleen stadspagina, geen agenda"
+   "opmerking": "alleen stadspagina, geen agenda",
+   "soort": "club"
   },
   {
    "naam": "Area 51",
@@ -556,14 +646,16 @@
    "stad": "Eindhoven",
    "dance_only": false,
    "actief": false,
-   "opmerking": "alleen stadspagina, geen agenda"
+   "opmerking": "alleen stadspagina, geen agenda",
+   "soort": "club"
   },
   {
    "naam": "Klokgebouw",
    "url": "https://www.klokgebouw.nl/agenda",
    "stad": "Eindhoven",
    "dance_only": false,
-   "actief": true
+   "actief": true,
+   "soort": "club"
   },
   {
    "naam": "Paradigm",
@@ -573,6 +665,121 @@
    "actief": true,
    "genres": [
     "techno"
+   ],
+   "soort": "club",
+   "detail_patroon": "^/events/[a-z0-9-]+/?$"
+  },
+  {
+   "naam": "Escape",
+   "url": "https://escape.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club"
+  },
+  {
+   "naam": "Soulkitchen",
+   "url": "https://soulkitchenamsterdam.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club",
+   "alias": [
+    "Soulkitchen Amsterdam"
+   ]
+  },
+  {
+   "naam": "Inter-City",
+   "url": "https://www.inter-city.nl/",
+   "stad": "Den Haag",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club"
+  },
+  {
+   "naam": "KABUL à GoGo",
+   "url": "https://www.kabulagogo.nl/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club"
+  },
+  {
+   "naam": "Brabanthallen",
+   "url": "https://www.brabanthallen.nl/",
+   "stad": "Den Bosch",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club"
+  },
+  {
+   "naam": "NDSM",
+   "url": "https://www.ndsm.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "club",
+   "alias": [
+    "NDSM Docklands",
+    "NDSM-werf"
+   ]
+  },
+  {
+   "naam": "HRMNY",
+   "url": "https://www.hrmny.nl/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "organisator"
+  },
+  {
+   "naam": "Soenda",
+   "url": "https://www.soenda.net/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "organisator"
+  },
+  {
+   "naam": "The Beginning of House",
+   "url": "https://www.thebeginningofhouse.nl/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "organisator",
+   "alias": [
+    "Winter of Love"
+   ]
+  },
+  {
+   "naam": "Superstrings",
+   "url": "https://www.superstrings2000.com/",
+   "stad": "Utrecht",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "organisator"
+  },
+  {
+   "naam": "Full Moon",
+   "url": "https://www.full-moon.events/",
+   "stad": "Amsterdam",
+   "dance_only": false,
+   "actief": false,
+   "alleen_beeld": true,
+   "soort": "organisator",
+   "alias": [
+    "White Moon",
+    "Moonbaze"
    ]
   }
  ]

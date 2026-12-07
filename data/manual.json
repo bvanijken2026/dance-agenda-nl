@@ -33,7 +33,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/579119/houserules"
+  "source_url": "https://www.djguide.nl/party.p/579119/houserules",
+  "url": "https://escape.nl/en/2026-12-04_houserules/",
+  "tickets": "https://tickets.escape.nl/"
  },
  {
   "start": "2026-12-04",
@@ -95,7 +97,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.technoairlines.com/event/sam-alfred-all-night-shelter-2026-12-04"
+  "source_url": "https://www.technoairlines.com/event/sam-alfred-all-night-shelter-2026-12-04",
+  "url": "https://www.fourvenues.com/shelter-amsterdam/35BK",
+  "tickets": "https://www.fourvenues.com/shelter-amsterdam/35BK"
  },
  {
   "start": "2026-12-04",
@@ -155,7 +159,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/574518/indruipen-x-zwolle"
+  "source_url": "https://www.djguide.nl/party.p/574518/indruipen-x-zwolle",
+  "url": "https://www.hedon-zwolle.nl/voorstelling/33105/indruipen",
+  "tickets": "https://www.hedon-zwolle.nl/voorstelling/33105/indruipen"
  },
  {
   "start": "2026-12-05",
@@ -167,7 +173,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/579770/ponyclub-w-janis-zielinski-jessie-dols"
+  "source_url": "https://www.djguide.nl/party.p/579770/ponyclub-w-janis-zielinski-jessie-dols",
+  "tickets": "https://wibar.stager.co/shop/wibar-ticketshop/events/111659768"
  },
  {
   "start": "2026-12-05",
@@ -203,7 +210,9 @@
    "neska",
    "Zeynep"
   ],
-  "source_url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05"
+  "source_url": "https://www.technoairlines.com/event/05-dec-thuishaven-with-bart-skils-5hrs-thuishaven-2026-12-05",
+  "url": "https://thuishaven.nl/05-dec-bart-skils-5hrs-tec/",
+  "tickets": "https://thuishaven.nl/05-dec-bart-skils-5hrs-tec/"
  },
  {
   "start": "2026-12-05",
@@ -215,7 +224,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols"
+  "source_url": "https://www.djguide.nl/party.p/578741/transcend-ft.-vladimir-dubyshkin-jessie-dols",
+  "url": "https://www.luxorlive.nl/agenda/transcend-ft-vladimir-dubyshkin-jessie-dols/",
+  "tickets": "https://www.luxorlive.nl/agenda/transcend-ft-vladimir-dubyshkin-jessie-dols/"
  },
  {
   "start": "2026-12-05",
@@ -248,18 +259,6 @@
  },
  {
   "start": "2026-12-11",
-  "name": "Hotline presents Kyle Starkey (all night long)",
-  "venue": "Complex",
-  "city": "Maastricht",
-  "genres": [
-   "techno"
-  ],
-  "festival": false,
-  "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long"
- },
- {
-  "start": "2026-12-11",
   "name": "HRMNY presents: Rose Ringed (all night)",
   "venue": "TivoliVredenburg",
   "city": "Utrecht",
@@ -273,6 +272,18 @@
  },
  {
   "start": "2026-12-11",
+  "name": "Hotline presents Kyle Starkey (all night long)",
+  "venue": "Complex",
+  "city": "Maastricht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "source": "handmatig",
+  "source_url": "https://www.djguide.nl/party.p/567870/hotline-presents-kyle-starkey-all-night-long"
+ },
+ {
+  "start": "2026-12-11",
   "name": "Toffler presents: Trancemaster Krause (3hr set)",
   "venue": "Toffler",
   "city": "Rotterdam",
@@ -281,7 +292,21 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/582319/toffler-presents-trancemaster-krause-3hr-set-trias-kinetica-lizzy"
+  "source_url": "https://www.djguide.nl/party.p/582319/toffler-presents-trancemaster-krause-3hr-set-trias-kinetica-lizzy",
+  "tickets": "https://shop.paylogic.com/fb454faa6d49414fb05267e0d27ff41e"
+ },
+ {
+  "start": "2026-12-12",
+  "name": "JOY Indoor Festival",
+  "city": "Eindhoven",
+  "genres": [
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.instagram.com/joy_official_nl/",
+  "source_url": "https://www.technoairlines.com/festival/joy-indoor-festival-eindhoven-netherlands-2026",
+  "venue": "Locatie volgt"
  },
  {
   "start": "2026-12-12",
@@ -367,7 +392,26 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/"
+  "source_url": "https://www.podiuminfo.nl/concert/498740/Colorado-goes-On-Trail/Inter-City/",
+  "url": "https://inter-city.nl/events/colorado-goes-on-trail",
+  "tickets": "https://weeztix.shop/95ac8stq"
+ },
+ {
+  "start": "2026-12-19",
+  "name": "Dagcollege Indoor Festival",
+  "city": "Leeuwarden",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "http://www.dagcollege.nl/",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/dagcollege-indoor-festival-leeuwarden-netherlands-2026",
+  "venue": "WTC Expo",
+  "address": "Heliconweg 52, 8914 AT Leeuwarden"
  },
  {
   "start": "2026-12-19",
@@ -400,6 +444,22 @@
  },
  {
   "start": "2026-12-19",
+  "name": "SOENDA x Club No Wifi",
+  "venue": "Zeefgebouw",
+  "city": "Groningen",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "source": "handmatig",
+  "website": "https://www.soenda.net/event/soenda-groningen-club-no-wifi/",
+  "time_start": "15:00",
+  "time_end": "00:00",
+  "tickets": "https://www.soenda.net/tickets/",
+  "source_url": "https://www.soenda.net/event/soenda-groningen-club-no-wifi/"
+ },
+ {
+  "start": "2026-12-19",
   "name": "Soenda presents: DIØN All Day Long",
   "venue": "KABUL à GoGo",
   "city": "Utrecht",
@@ -421,7 +481,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/496914/Thuishaven-w-Mall-Grab-Milion-Lucky-Done-Gone/Thuishaven-festivalterrein-/"
+  "source_url": "https://www.podiuminfo.nl/concert/496914/Thuishaven-w-Mall-Grab-Milion-Lucky-Done-Gone/Thuishaven-festivalterrein-/",
+  "url": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
+  "tickets": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/"
  },
  {
   "start": "2026-12-26",
@@ -445,7 +507,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/576796/superstrings-back-to-earth"
+  "source_url": "https://www.djguide.nl/party.p/576796/superstrings-back-to-earth",
+  "url": "https://www.superstrings2000.com/back-to-earth",
+  "website": "https://www.superstrings2000.com/"
  },
  {
   "start": "2026-12-27",
@@ -457,7 +521,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/561977/housequakes-history-of-house-tour-2026"
+  "source_url": "https://www.djguide.nl/party.p/561977/housequakes-history-of-house-tour-2026",
+  "url": "https://www.luxorlive.nl/agenda/sundaypeople-xxl-8/",
+  "tickets": "https://luxorlive.stager.co/shop/luxor-live/events/111550940"
  },
  {
   "start": "2026-12-29",
@@ -525,7 +591,38 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/581999/nye-funky-fabrique-x-supertrance"
+  "source_url": "https://www.djguide.nl/party.p/581999/nye-funky-fabrique-x-supertrance",
+  "url": "https://nobel.nl/agenda/nye-funky-fabrique-x-supertrance-31-dec-2026"
+ },
+ {
+  "start": "2026-12-31",
+  "name": "Soenda presents: New Years Eve",
+  "venue": "Gietijzer",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "source": "handmatig",
+  "website": "https://www.soenda.net/event/soenda-new-years-eve/",
+  "time_start": "00:30",
+  "time_end": "07:00",
+  "tickets": "https://www.soenda.net/tickets/",
+  "source_url": "https://www.soenda.net/event/soenda-new-years-eve/"
+ },
+ {
+  "start": "2027-01-01",
+  "name": "De Nieuwjaarsdans w/ Tjade & Friends",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "trance",
+   "house"
+  ],
+  "festival": false,
+  "source": "handmatig",
+  "website": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
+  "source_url": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/"
  },
  {
   "start": "2027-01-01",
@@ -537,7 +634,28 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/575901/free-your-mind-x-teletech-new-years-day"
+  "source_url": "https://www.djguide.nl/party.p/575901/free-your-mind-x-teletech-new-years-day",
+  "url": "https://freeyourmindfestival.nl/events/fym-x-teletech-new-years/",
+  "tickets": "https://shop.tickets.cm.com/b2e2956b-665b-ae5a-e8fe-16b21a2ea786",
+  "website": "https://freeyourmindfestival.nl/"
+ },
+ {
+  "start": "2027-01-09",
+  "name": "De Nieuwjaarsborrel",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "genres": [
+   "trance",
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://appic.shop/nieuwjaarsborrel-2027",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "description": "Acid, rave, trance, techno en house classics.",
+  "source_url": "https://www.technoairlines.com/festival/de-nieuwjaarsborrel-amsterdam-netherlands-2027"
  },
  {
   "start": "2027-01-09",
@@ -584,7 +702,9 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/581704/kellar-all-nght"
+  "source_url": "https://www.djguide.nl/party.p/581704/kellar-all-nght",
+  "url": "https://www.013.nl/programma/163277/kellar-all-night",
+  "tickets": "https://shop.celebratix.io/?c=36dpb"
  },
  {
   "start": "2027-01-16",
@@ -597,7 +717,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/497390/IOSIO-10HRS/Thuishaven-festivalterrein-/"
+  "source_url": "https://www.podiuminfo.nl/concert/497390/IOSIO-10HRS/Thuishaven-festivalterrein-/",
+  "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/"
  },
  {
   "start": "2027-01-16",
@@ -609,7 +730,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/580824/unregular-invites"
+  "source_url": "https://www.djguide.nl/party.p/580824/unregular-invites",
+  "url": "https://www.mezz.nl/programma/unregular-invites/"
  },
  {
   "start": "2027-01-17",
@@ -621,7 +743,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/504080/DION-b2b-Alignment/Thuishaven-festivalterrein-/"
+  "source_url": "https://www.podiuminfo.nl/concert/504080/DION-b2b-Alignment/Thuishaven-festivalterrein-/",
+  "url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/"
  },
  {
   "start": "2027-01-22",
@@ -681,7 +804,24 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/"
+  "source_url": "https://www.podiuminfo.nl/concert/504405/Tony-Junior/Melkweg/",
+  "url": "https://www.melkweg.nl/en/agenda/tony-junior-presents-30-01-2027/"
+ },
+ {
+  "start": "2027-02-06",
+  "name": "Soenda presents: X CLUB.",
+  "venue": "Gietijzer",
+  "city": "Utrecht",
+  "genres": [
+   "techno"
+  ],
+  "festival": false,
+  "source": "handmatig",
+  "website": "https://www.soenda.net/event/soenda-presents-x-club/",
+  "time_start": "16:00",
+  "time_end": "23:30",
+  "tickets": "https://www.soenda.net/tickets/",
+  "source_url": "https://www.soenda.net/event/soenda-presents-x-club/"
  },
  {
   "start": "2027-02-13",
@@ -706,7 +846,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.podiuminfo.nl/concert/505027/Sam-Hofman/Thuishaven-festivalterrein-/"
+  "source_url": "https://www.podiuminfo.nl/concert/505027/Sam-Hofman/Thuishaven-festivalterrein-/",
+  "url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/"
  },
  {
   "start": "2027-02-19",
@@ -718,7 +859,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/582001/erick-e-all-night"
+  "source_url": "https://www.djguide.nl/party.p/582001/erick-e-all-night",
+  "url": "https://nobel.nl/agenda/erick-e-all-night-19-feb-2027"
  },
  {
   "start": "2027-02-20",
@@ -731,6 +873,20 @@
   "festival": false,
   "source": "handmatig",
   "source_url": "https://www.djguide.nl/party.p/582591/in-trance-we-trust-breda-2027"
+ },
+ {
+  "start": "2027-02-20",
+  "end": "2027-02-21",
+  "name": "Awakenings Weekender",
+  "venue": "Sugarfactory",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.awakenings.com/en/events/2027/02/awakenings-weekender-feb20-bynight/402154/",
+  "description": "Weekender met dag- en nachtprogramma op 20 en 21 februari (nacht 20 feb 23:00–07:00)."
  },
  {
   "start": "2027-02-26",
@@ -762,7 +918,23 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/582114/oguz-all-night-long"
+  "source_url": "https://www.djguide.nl/party.p/582114/oguz-all-night-long",
+  "url": "https://clubbasis.nl/event/basis-oguz-all-night-long/",
+  "website": "https://clubbasis.nl/"
+ },
+ {
+  "start": "2027-03-05",
+  "name": "Verknipt Ziggo Dome",
+  "venue": "Ziggo Dome",
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "hardhouse"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.verknipt.org/",
+  "source_url": "https://www.festivalinfo.nl/festival/37116/Verknipt-Ziggo-Dome/2027/"
  },
  {
   "start": "2027-03-06",
@@ -774,7 +946,22 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/581193/basis-anouque-cis-noimage-pawlowski"
+  "source_url": "https://www.djguide.nl/party.p/581193/basis-anouque-cis-noimage-pawlowski",
+  "url": "https://clubbasis.nl/event/basis-anouque-cis-noimage-pawlowski/",
+  "website": "https://clubbasis.nl/"
+ },
+ {
+  "start": "2027-03-06",
+  "name": "Don't Let Daddy Know",
+  "venue": "Ziggo Dome",
+  "city": "Amsterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://dldk.com/",
+  "source_url": "https://www.technoairlines.com/festival/dont-let-daddy-know-amsterdam-netherlands-2027"
  },
  {
   "start": "2027-03-26",
@@ -812,7 +999,8 @@
   ],
   "festival": false,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/582866/hotline-presents-newtone-all-night-long"
+  "source_url": "https://www.djguide.nl/party.p/582866/hotline-presents-newtone-all-night-long",
+  "url": "https://complexmaastricht.nl/agenda/hotline-27-03-27"
  },
  {
   "start": "2027-03-27",
@@ -868,6 +1056,122 @@
   "source_url": "https://www.technoairlines.com/festival/we-are-it-festival-amsterdam-netherlands-2027"
  },
  {
+  "start": "2027-04-10",
+  "name": "Winter Garden Festival",
+  "venue": "Haarlemmermeerse Bos",
+  "city": "Haarlemmermeer",
+  "genres": [
+   "techno",
+   "trance",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.wintergardenfestival.nl",
+  "source_url": "https://www.technoairlines.com/festival/winter-garden-festival-haarlemmermeer-netherlands-2027"
+ },
+ {
+  "start": "2027-04-27",
+  "name": "DE REACTIE",
+  "venue": "Universiteit Twente",
+  "city": "Enschede",
+  "genres": [
+   "techno",
+   "house",
+   "trance"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.dereactie.nl/",
+  "source_url": "https://www.technoairlines.com/festival/de-reactie-enschede-netherlands-2027"
+ },
+ {
+  "start": "2027-04-27",
+  "name": "KRAFT Kingsday Festival",
+  "venue": "Lagerwal",
+  "city": "Amsterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://kraftevents.nl/",
+  "source_url": "https://www.technoairlines.com/festival/kraft-kingsday-festival-amsterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-04-27",
+  "name": "Kingdance",
+  "venue": "Wijthmenerplas",
+  "city": "Zwolle",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.kingdance.nl/",
+  "tickets": "https://www.kingdance.nl/tickets",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/kingdance-zwolle-netherlands-2027"
+ },
+ {
+  "start": "2027-04-27",
+  "name": "Oranje Zoet",
+  "venue": "'t Zoet",
+  "city": "Breda",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://oranjezoet.nl/",
+  "source_url": "https://www.technoairlines.com/festival/oranje-zoet-breda-netherlands-2027"
+ },
+ {
+  "start": "2027-05-01",
+  "name": "Geheime Liefde",
+  "venue": "Fort bij Vechten",
+  "city": "Bunnik",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://geheimeliefde.nl/geheime-liefde",
+  "tickets": "https://geheimeliefde.nl/tickets",
+  "source_url": "https://www.technoairlines.com/festival/geheime-liefde-bunnik-netherlands-2027"
+ },
+ {
+  "start": "2027-05-01",
+  "end": "2027-05-02",
+  "name": "Music On Festival",
+  "venue": "Meerpark",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.musiconfestival.nl/",
+  "source_url": "https://www.technoairlines.com/festival/music-on-festival-amsterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-05-08",
+  "name": "Geheime Liefde",
+  "venue": "Fort bij Vechten",
+  "city": "Bunnik",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://geheimeliefde.nl/geheime-liefde",
+  "tickets": "https://geheimeliefde.nl/tickets",
+  "source_url": "https://www.technoairlines.com/festival/geheime-liefde-bunnik-netherlands-2027"
+ },
+ {
   "start": "2027-05-15",
   "end": "2027-05-16",
   "name": "Awakenings Upclose",
@@ -907,7 +1211,102 @@
   ],
   "festival": true,
   "source": "handmatig",
-  "source_url": "https://rts.fm/festivals/lente-kabinet"
+  "source_url": "https://rts.fm/festivals/lente-kabinet",
+  "tickets": "https://lentekabinet.com/tickets"
+ },
+ {
+  "start": "2027-05-29",
+  "name": "Soenda Festival",
+  "venue": "Ruigenhoekse Polder",
+  "city": "Utrecht",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.soenda.net/event/soenda-festival-2027/",
+  "tickets": "https://www.soenda.net/tickets/",
+  "source_url": "https://www.soenda.net/event/soenda-festival-2027/"
+ },
+ {
+  "start": "2027-05-29",
+  "name": "Toffler Festival",
+  "city": "Rotterdam",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.toffler.nl/festival-2/",
+  "source_url": "https://www.technoairlines.com/festival/toffler-festival-rotterdam-netherlands-2027",
+  "venue": "Roel Langerakpark",
+  "address": "Energieweg 2, 3041 JC Rotterdam"
+ },
+ {
+  "start": "2027-06-05",
+  "end": "2027-06-06",
+  "name": "909 Festival",
+  "venue": "Amsterdamse Bos (Land van Bosse)",
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://909.nl/",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/909-festival-amsterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-06-05",
+  "end": "2027-06-06",
+  "name": "Amsterdam Open Air",
+  "venue": "Gaasperpark",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.amsterdamopenair.nl/en",
+  "lineup": [
+   "Marlon Hoffstadt"
+  ],
+  "source_url": "https://www.technoairlines.com/festival/amsterdam-open-air-amsterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-06-05",
+  "end": "2027-06-06",
+  "name": "Free Your Mind Festival",
+  "venue": "Stadsblokken",
+  "city": "Arnhem",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://freeyourmindfestival.nl/events/free-your-mind-festival-2027/",
+  "source_url": "https://www.technoairlines.com/festival/free-your-mind-festival-arnhem-netherlands-2027"
+ },
+ {
+  "start": "2027-06-05",
+  "name": "The Crave Festival",
+  "venue": "Zuiderpark",
+  "city": "Den Haag",
+  "genres": [
+   "techno",
+   "trance",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://thecrave.nl/",
+  "source_url": "https://www.technoairlines.com/festival/the-crave-festival-the-hague-netherlands-2027"
  },
  {
   "start": "2027-06-05",
@@ -919,7 +1318,40 @@
   ],
   "festival": true,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/581548/verknipt-festival-2027"
+  "source_url": "https://www.djguide.nl/party.p/581548/verknipt-festival-2027",
+  "url": "https://www.verknipt.org/festival-2027/",
+  "tickets": "https://www.verknipt.org/verknipt/tickets/",
+  "website": "https://www.verknipt.org/"
+ },
+ {
+  "start": "2027-06-12",
+  "name": "Boothstock Festival",
+  "venue": "Kralingse Bos",
+  "city": "Rotterdam",
+  "genres": [
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://boothstock.nl/",
+  "time_start": "14:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/boothstock-festival-rotterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-06-19",
+  "end": "2027-06-20",
+  "name": "Mystic Garden Festival",
+  "venue": "Sloterpark",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.mysticgardenfestival.nl/",
+  "source_url": "https://www.technoairlines.com/festival/mystic-garden-festival-amsterdam-netherlands-2027"
  },
  {
   "start": "2027-06-22",
@@ -936,14 +1368,65 @@
  {
   "start": "2027-06-24",
   "name": "Luminosity Beach Festival: 20 Years",
-  "venue": "Bernie's Beach Club",
+  "venue": "Beachclub Bernie's",
   "city": "Zandvoort",
   "genres": [
    "trance"
   ],
   "festival": true,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary"
+  "source_url": "https://www.djguide.nl/party.p/571884/luminosity-beach-festival-2027-20-years-anniversary",
+  "url": "https://luminosity-events.nl/luminosity-beach-festival-2027-20-years-anniversary/",
+  "tickets": "https://luminosity-events.nl/cevent/luminosity-beach-festival-2027-20-year-anniversary/",
+  "website": "https://www.luminositybeachfestival.com/",
+  "end": "2027-06-27",
+  "time_start": "12:00",
+  "time_end": "23:00"
+ },
+ {
+  "start": "2027-06-26",
+  "name": "BURST Festival",
+  "venue": "Meerpark",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://loveland.nl/burst/",
+  "time_start": "12:00",
+  "source_url": "https://www.technoairlines.com/event/burst-festival-2027-meerpark-2027-06-26"
+ },
+ {
+  "start": "2027-07-03",
+  "name": "Ploegendienst",
+  "venue": "Galderse Meren",
+  "city": "Breda",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://ploegendienst.nl/",
+  "source_url": "https://www.technoairlines.com/festival/ploegendienst-breda-netherlands-2027"
+ },
+ {
+  "start": "2027-07-08",
+  "end": "2027-07-11",
+  "name": "Wildeburg",
+  "venue": "Bossen bij Kraggenburg",
+  "city": "Kraggenburg",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://wildeburg.nl/en/",
+  "description": "Vierdaags festival in de bossen. Kaartverkoop start 14 december om 20:00.",
+  "source_url": "https://www.technoairlines.com/festival/wildeburg-kraggenburg-netherlands-2027"
  },
  {
   "start": "2027-07-09",
@@ -973,7 +1456,53 @@
   ],
   "festival": true,
   "source": "handmatig",
-  "source_url": "https://www.djguide.nl/party.p/571190/full-moon-festival"
+  "source_url": "https://www.djguide.nl/party.p/571190/full-moon-festival",
+  "url": "https://www.full-moon.events/festival/",
+  "website": "https://www.fullmoonfestival.events/"
+ },
+ {
+  "start": "2027-07-24",
+  "end": "2027-07-25",
+  "name": "Complex Festival",
+  "city": "Maastricht",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://complexmaastricht.nl/",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/complex-festival-maastricht-netherlands-2027"
+ },
+ {
+  "start": "2027-07-24",
+  "name": "Orbit Festival",
+  "venue": "Fort Vechten",
+  "city": "Bunnik",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://orbitfestival.nl/",
+  "source_url": "https://www.technoairlines.com/festival/orbit-festival-bunnik-netherlands-2027"
+ },
+ {
+  "start": "2027-07-24",
+  "name": "Tuinen van Geluk",
+  "venue": "De Middengaarde",
+  "city": "Nieuwegein",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://geheimeliefde.nl/tuinen-van-geluk",
+  "source_url": "https://www.technoairlines.com/festival/tuinen-van-geluk-nieuwegein-netherlands-2027"
  },
  {
   "start": "2027-07-29",
@@ -995,6 +1524,20 @@
   "source_url": "https://www.technoairlines.com/festival/dekmantel-festival-amsterdam-netherlands-2027"
  },
  {
+  "start": "2027-07-29",
+  "end": "2027-08-01",
+  "name": "Solar Weekend",
+  "city": "Roermond",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://solarweekend.com/",
+  "source_url": "https://www.technoairlines.com/festival/solar-weekend-roermond-netherlands-2027"
+ },
+ {
   "start": "2027-07-31",
   "name": "Luminosity At The Beach",
   "venue": "Fuel",
@@ -1005,6 +1548,50 @@
   "festival": false,
   "source": "handmatig",
   "source_url": "https://www.djguide.nl/party.p/578139/luminosity-at-the-beach-2027"
+ },
+ {
+  "start": "2027-08-14",
+  "name": "Dance Valley",
+  "venue": "Spaarnwoude",
+  "city": "Velsen-Zuid",
+  "genres": [
+   "house",
+   "techno",
+   "trance"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.dancevalley.com",
+  "source_url": "https://www.technoairlines.com/festival/dance-valley-festival-spaarnwoude-netherlands-2027"
+ },
+ {
+  "start": "2027-08-14",
+  "end": "2027-08-15",
+  "name": "Loveland Festival",
+  "venue": "Sloterpark",
+  "city": "Amsterdam",
+  "genres": [
+   "techno",
+   "house"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://loveland.nl/festival/",
+  "address": "President Allendelaan 3, Amsterdam",
+  "source_url": "https://loveland.nl/festival/travel/"
+ },
+ {
+  "start": "2027-08-14",
+  "end": "2027-08-15",
+  "name": "Paradigm Festival",
+  "city": "Groningen",
+  "genres": [
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.paradigmfestival.com",
+  "source_url": "https://www.technoairlines.com/festival/paradigm-festival-groningen-netherlands-2027"
  },
  {
   "start": "2027-08-27",
@@ -1020,6 +1607,69 @@
   "website": "https://www.mysteryland.nl/",
   "description": "Line-up en locatie worden later bekendgemaakt. Ticketverkoop nog niet gestart; vooraanmelden kan via de website.",
   "source_url": "https://www.technoairlines.com/festival/mysteryland-haarlemmermeer-netherlands-2027"
+ },
+ {
+  "start": "2027-08-28",
+  "name": "Audio Obscura Festival",
+  "venue": "Van Nelle Fabriek",
+  "city": "Rotterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://audio-obscura.com/",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/audio-obscura-festival-rotterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-08-28",
+  "name": "ZeeZout Festival",
+  "venue": "Tuinen van West",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.zeezout.info/",
+  "time_start": "13:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/zeezout-festival-amsterdam-netherlands-2027"
+ },
+ {
+  "start": "2027-09-04",
+  "end": "2027-09-05",
+  "name": "Hullabaloo Festival",
+  "venue": "Stadspark",
+  "city": "Groningen",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.hullabaloofestival.nl/",
+  "source_url": "https://www.technoairlines.com/festival/hullabaloo-festival-groningen-netherlands-2027"
+ },
+ {
+  "start": "2027-09-04",
+  "name": "Lief Festival",
+  "venue": "Strijkviertel",
+  "city": "Utrecht",
+  "genres": [
+   "house",
+   "techno"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.lieffestival.nl/",
+  "time_start": "12:00",
+  "time_end": "23:00",
+  "source_url": "https://www.technoairlines.com/festival/lief-festival-utrecht-netherlands-2027"
  },
  {
   "start": "2027-09-10",
@@ -1062,5 +1712,21 @@
   "festival": false,
   "source": "handmatig",
   "source_url": "https://www.djguide.nl/party.p/581749/luminosity-pres.-the-thrillseekers-open-to-close-2027"
+ },
+ {
+  "start": "2027-10-20",
+  "end": "2027-10-24",
+  "name": "Amsterdam Dance Event (ADE)",
+  "city": "Amsterdam",
+  "genres": [
+   "house",
+   "techno",
+   "trance"
+  ],
+  "festival": true,
+  "source": "handmatig",
+  "website": "https://www.amsterdam-dance-event.nl/",
+  "description": "Vijf dagen clubnachten en events door heel Amsterdam.",
+  "source_url": "https://www.technoairlines.com/festival/amsterdam-dance-event-amsterdam-netherlands-2027"
  }
 ]

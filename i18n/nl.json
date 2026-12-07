@@ -224,6 +224,11 @@
   "no_match": "Niets gevonden",
   "credit": "Beeld: {src}",
   "whole_weekend": "Hele weekend",
-  "open_filters": "Filters openen"
+  "open_filters": "Filters openen",
+  "credit_loc": "Beeld: {src} (locatie)",
+  "image_of": "Beeld bij {name}",
+  "n_on_day": "{n} op {day}",
+  "empty_day": "Nog geen feesten bekend op {day}.",
+  "see_next_weekend": "Bekijk volgend weekend →"
  }
 }

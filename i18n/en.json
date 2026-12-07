@@ -224,6 +224,11 @@
   "no_match": "Nothing found",
   "credit": "Image: {src}",
   "whole_weekend": "Whole weekend",
-  "open_filters": "Open filters"
+  "open_filters": "Open filters",
+  "credit_loc": "Image: {src} (venue)",
+  "image_of": "Image for {name}",
+  "n_on_day": "{n} on {day}",
+  "empty_day": "No parties known yet on {day}.",
+  "see_next_weekend": "See next weekend →"
  }
 }

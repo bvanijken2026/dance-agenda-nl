@@ -15,7 +15,7 @@ GENRES = ("house", "hardhouse", "trance", "techno")
 WORDS: dict[str, list[str]] = {
     "hardhouse": [
         "hard house", "hardhouse", "hard groove", "hardgroove", "hard bounce",
-        "vieze asbak", "japau", "sam hofman", "iosio", "kruelty",
+        "vieze asbak", "obscuur", "japau", "sam hofman", "iosio", "kruelty",
     ],
     "trance": [
         "trance", "tranceheaven", "a state of trance", "asot", "luminosity", "dreamstate", "transmission",
@@ -117,3 +117,33 @@ _CITY = {_norm(c): prov for prov, cities in CITY_TO_PROVINCE.items() for c in ci
 
 def province(city: str | None) -> str:
     return _CITY.get(_norm(city or "").strip(), "Onbekend")
+
+
+# ---------------------------------------------------------------- artiesten
+
+def _load_artists() -> dict[str, list[str]]:
+    import json
+    from pathlib import Path
+    p = Path(__file__).resolve().parent.parent / "data" / "artiesten.json"
+    try:
+        d = json.loads(p.read_text())
+    except (OSError, ValueError):
+        return {}
+    return {g: [_norm(a) for a in d.get(g, [])] for g in GENRES}
+
+
+ARTISTS = _load_artists()
+
+
+def artist_genres(lineup: list[str], name: str = "", text: str = "") -> list[str]:
+    """Genres van bekende artiesten, meest genoemde eerst. Korte namen ('Lucy', 'Function') tellen
+    alleen als losse line-upregel of in de feestnaam, niet in lopende tekst."""
+    items = [_norm(x).strip() for x in lineup or [] if x]
+    n, t = _norm(name), _norm(text)
+    count: dict[str, int] = {}
+    for g, names in ARTISTS.items():
+        for a in names:
+            hit = any(a == it or _has(it, a) for it in items) or _has(n, a) or (" " in a and len(a) > 8 and _has(t, a))
+            if hit:
+                count[g] = count.get(g, 0) + 1
+    return sorted(count, key=lambda g: -count[g])
